@@ -78,12 +78,12 @@ export function Hero({ pmrEnabled }: { pmrEnabled: boolean }) {
       {/* Contenu */}
       <div className="mx-auto flex w-full max-w-7xl flex-1 flex-col justify-start px-5 pb-10 pt-[76vw] sm:px-8 sm:pt-[66vw] md:justify-center md:pb-36 md:pt-32">
         <div className="max-w-2xl">
-          <p className="reveal libre-light flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.28em] text-ink-300" style={{ ["--rd" as string]: "2.2s" }}>
+          <p className="reveal libre-light flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.1em] text-ink-300" style={{ ["--rd" as string]: "2.2s" }}>
             <span className="libre-dot size-1.5 rounded-full bg-libre" />
             Taxi libre · Paris & Île-de-France
           </p>
 
-          <h1 className="reveal mt-6 font-display text-[3.1rem] leading-[0.98] text-white sm:text-7xl lg:text-[5.6rem]" style={{ ["--rd" as string]: "1.5s" }}>
+          <h1 className="reveal mt-6 font-display text-[2.6rem] leading-[1.02] text-white sm:text-6xl lg:text-[4.6rem]" style={{ ["--rd" as string]: "1.5s" }}>
             Votre van taxi parisien, <em className="text-gold-400">7/8 places</em>
           </h1>
 
@@ -116,7 +116,7 @@ export function Hero({ pmrEnabled }: { pmrEnabled: boolean }) {
             <div key={l} className="px-3 py-4 text-center sm:px-6 sm:py-6 md:text-left">
               <dt className="sr-only">{l}</dt>
               <dd className="font-display text-2xl text-gold-400 sm:text-4xl">{v}</dd>
-              <dd className="mt-1 text-[9px] font-semibold uppercase tracking-[0.2em] text-ink-400 sm:text-[10px]">{l}</dd>
+              <dd className="mt-1 text-[9px] font-semibold uppercase tracking-[0.1em] text-ink-400 sm:text-[10px]">{l}</dd>
             </div>
           ))}
         </dl>

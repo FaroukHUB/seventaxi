@@ -44,7 +44,7 @@ export default async function Home() {
           <ol className="grid gap-x-10 sm:grid-cols-2">
             {atouts.map(([t, d], i) => (
               <li key={t} className="in-view border-t border-white/[0.09] py-7" style={{ transitionDelay: `${i * 60}ms` }}>
-                <span className="text-[11px] font-semibold tracking-[0.2em] text-gold-600">0{i + 1}</span>
+                <span className="text-[11px] font-semibold tracking-[0.1em] text-gold-600">0{i + 1}</span>
                 <h3 className="mt-2 text-[13px] font-bold uppercase tracking-[0.14em] text-white">{t}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-ink-400">{d}</p>
               </li>
@@ -76,7 +76,7 @@ export default async function Home() {
               ))}
             </dl>
             <a href={SITE.phoneHref} className="group mt-12 block">
-              <span className="text-[10px] font-semibold uppercase tracking-[0.28em] text-ink-400">Course immédiate</span>
+              <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400">Course immédiate</span>
               <span className="mt-1 flex items-center gap-3 font-display text-4xl text-gold-400 group-hover:text-gold-300">
                 <IconPhone size={26} /> {SITE.phoneDisplay}
               </span>
@@ -95,7 +95,7 @@ export default async function Home() {
             <p className="kicker">Services</p>
             <h2 id="titre-services" className="mt-5 font-display text-4xl text-white sm:text-5xl">Un van, toutes vos courses</h2>
           </div>
-          <Link href="/services" className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-400 hover:text-gold-300">
+          <Link href="/services" className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.1em] text-gold-400 hover:text-gold-300">
             Tous les services <IconArrow size={14} />
           </Link>
         </div>
@@ -103,7 +103,7 @@ export default async function Home() {
           {services.map(([t, d, href], i) => (
             <li key={t} className="in-view">
               <Link href={href} className="group grid items-baseline gap-2 border-t border-white/[0.09] py-8 transition-colors hover:bg-ink-900 sm:grid-cols-[80px_1fr_1.4fr_40px] sm:gap-8 sm:px-4">
-                <span className="text-[11px] font-semibold tracking-[0.2em] text-gold-600">0{i + 1}</span>
+                <span className="text-[11px] font-semibold tracking-[0.1em] text-gold-600">0{i + 1}</span>
                 <h3 className="font-display text-3xl text-white transition-colors group-hover:text-gold-300">{t}</h3>
                 <p className="text-sm leading-relaxed text-ink-400">{d}</p>
                 <IconArrow size={18} className="hidden text-gold-500 transition-transform group-hover:translate-x-1 sm:block" />
@@ -146,7 +146,7 @@ export default async function Home() {
               Prix fixés par la Préfecture de Police, bagages inclus, quel que soit le trafic.
               Supplément de {eur(s.tariffs.extraPassenger)} par passager à partir du 5e.
             </p>
-            <Link href="/tarifs" className="mt-8 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-400 hover:text-gold-300">
+            <Link href="/tarifs" className="mt-8 inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.1em] text-gold-400 hover:text-gold-300">
               Tarifs et moyens de paiement <IconArrow size={14} />
             </Link>
           </div>
@@ -183,7 +183,7 @@ export default async function Home() {
               <figure key={i} className="in-view bg-ink-900 p-8" style={{ transitionDelay: `${i * 80}ms` }}>
                 <p className="font-display text-5xl leading-none text-gold-600">“</p>
                 <blockquote className="mt-2 font-display text-xl leading-snug text-white">{t}</blockquote>
-                <figcaption className="mt-6 text-[10px] font-semibold uppercase tracking-[0.22em] text-ink-400">{a} · exemple</figcaption>
+                <figcaption className="mt-6 text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400">{a} · exemple</figcaption>
               </figure>
             ))}
           </div>

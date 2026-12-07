@@ -23,7 +23,7 @@ export function Logo({ className = "", compact = false }: { className?: string; 
       <span className="leading-none">
         <span className="block text-[15px] font-bold uppercase tracking-[0.14em] text-gold-400">Seven Taxi</span>
         {!compact && (
-          <span className="mt-1 block text-[9px] font-medium uppercase tracking-[0.32em] text-ink-300">Your Paris Ride</span>
+          <span className="mt-1 block text-[9px] font-medium uppercase tracking-[0.1em] text-ink-300">Your Paris Ride</span>
         )}
       </span>
     </span>

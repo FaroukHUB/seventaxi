@@ -36,7 +36,7 @@ export function Header() {
             <Link
               key={n.href}
               href={n.href}
-              className={`relative py-2 text-[11px] font-semibold uppercase tracking-[0.2em] transition-colors hover:text-gold-300 ${
+              className={`relative py-2 text-[13px] font-bold tracking-[0.02em] transition-colors hover:text-gold-300 ${
                 path === n.href ? "text-gold-400" : "text-ink-300"
               }`}
             >

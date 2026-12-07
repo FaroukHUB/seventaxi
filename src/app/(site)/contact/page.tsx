@@ -21,15 +21,15 @@ export default async function Contact() {
       <section className="mx-auto grid max-w-7xl gap-6 px-4 py-14 sm:px-6 lg:grid-cols-3">
         <a href={SITE.phoneHref} className="in-view card group flex items-center gap-4 p-6 hover:border-gold-500/40">
           <span className="grid size-14 place-items-center border border-gold-600 text-gold-400"><IconPhone size={24} /></span>
-          <span><span className="block text-[10px] font-semibold uppercase tracking-[0.22em] text-ink-400">Appel 24/7</span><span className="font-display text-3xl text-white">{SITE.phoneDisplay}</span></span>
+          <span><span className="block text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400">Appel 24/7</span><span className="font-display text-3xl text-white">{SITE.phoneDisplay}</span></span>
         </a>
         <a href={whatsappLink("Bonjour Seven Taxi,")} target="_blank" rel="noopener" className="in-view card flex items-center gap-4 p-6 hover:border-[#25D366]/40">
           <span className="grid size-14 place-items-center border border-gold-600 text-gold-400"><IconWhatsApp size={26} /></span>
-          <span><span className="block text-[10px] font-semibold uppercase tracking-[0.22em] text-ink-400">WhatsApp Business</span><span className="font-display text-3xl text-white">Écrire</span></span>
+          <span><span className="block text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400">WhatsApp Business</span><span className="font-display text-3xl text-white">Écrire</span></span>
         </a>
         <a href={`mailto:${s.company.email}`} className="in-view card flex items-center gap-4 p-6 hover:border-gold-400/40">
           <span className="grid size-14 place-items-center border border-gold-600 text-gold-400"><IconMail size={24} /></span>
-          <span className="min-w-0"><span className="block text-[10px] font-semibold uppercase tracking-[0.22em] text-ink-400">E-mail</span><span className="block truncate font-display text-3xl text-white">{s.company.email}</span></span>
+          <span className="min-w-0"><span className="block text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400">E-mail</span><span className="block truncate font-display text-3xl text-white">{s.company.email}</span></span>
         </a>
       </section>
 

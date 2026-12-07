@@ -26,7 +26,7 @@ export function PayBadge({ status }: { status: string }) {
 export function Kpi({ label, value, delta, hint, href }: { label: string; value: string; delta?: number | null; hint?: string; href?: string }) {
   const body = (
     <>
-      <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-ink-400">{label}</p>
+      <p className="text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400">{label}</p>
       <p className="mt-3 font-display text-[2.1rem] leading-none text-white">{value}</p>
       <p className="mt-2 flex items-center gap-2 text-xs text-ink-400">
         {delta != null && Number.isFinite(delta) && (
@@ -49,7 +49,7 @@ export function Section({ title, action, children, className = "" }: { title: st
   return (
     <section className={`card ${className}`}>
       <div className="flex items-center justify-between border-b border-white/[0.07] px-5 py-3.5">
-        <h2 className="text-[11px] font-semibold uppercase tracking-[0.2em] text-ink-300">{title}</h2>
+        <h2 className="text-[11px] font-semibold uppercase tracking-[0.1em] text-ink-300">{title}</h2>
         {action}
       </div>
       {children}

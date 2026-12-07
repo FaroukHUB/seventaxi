@@ -16,7 +16,7 @@ export function Footer({ company }: { company: Settings["company"] }) {
             </p>
           </div>
           <a href={SITE.phoneHref} className="group">
-            <span className="block text-[10px] font-semibold uppercase tracking-[0.28em] text-ink-400">Réservation 24/7</span>
+            <span className="block text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400">Réservation 24/7</span>
             <span className="mt-1 block font-display text-4xl text-gold-400 transition-colors group-hover:text-gold-300 sm:text-5xl">{SITE.phoneDisplay}</span>
           </a>
         </div>

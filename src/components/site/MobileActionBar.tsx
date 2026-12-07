@@ -36,7 +36,7 @@ export function FloatingCall() {
     >
       <IconPhone size={20} className="text-gold-400 group-hover:text-ink-950" />
       <span className="leading-tight">
-        <span className="block text-[9px] font-semibold uppercase tracking-[0.24em] text-ink-400 group-hover:text-ink-950/70">Appel direct 24/7</span>
+        <span className="block text-[9px] font-semibold uppercase tracking-[0.1em] text-ink-400 group-hover:text-ink-950/70">Appel direct 24/7</span>
         <span className="text-[15px] font-semibold tracking-wide text-white group-hover:text-ink-950">{SITE.phoneDisplay}</span>
       </span>
     </a>

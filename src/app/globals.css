@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-nunito), ui-rounded, ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fredoka), ui-rounded, sans-serif;
 
   /* Noirs chauds */
   --color-ink-950: #0a0a09;
@@ -46,13 +46,16 @@ body {
 
 .font-display {
   font-family: var(--font-display);
-  font-weight: 500;
-  letter-spacing: -0.01em;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+}
+.font-display em {
+  font-style: normal;
 }
 
 /* Petit sur-titre façon éditorial : « 01 — Réservation » */
 @utility kicker {
-  @apply flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.28em] text-gold-400;
+  @apply flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.16em] text-gold-400;
   &::before {
     content: "";
     width: 28px;
@@ -83,7 +86,7 @@ select option {
 
 /* ---------- Boutons : angles nets, capitales espacées, pas d'effets ---------- */
 @utility btn {
-  @apply inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-[12px] font-semibold uppercase tracking-[0.16em] transition-colors duration-200 disabled:opacity-50;
+  @apply inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-[12px] font-bold uppercase tracking-[0.08em] transition-colors duration-200 disabled:opacity-50;
 }
 @utility btn-call {
   @apply btn bg-gold-500 text-ink-950 hover:bg-gold-300;
