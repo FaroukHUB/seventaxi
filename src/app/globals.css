@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-cormorant), Georgia, serif;
+
+  /* Noirs chauds */
+  --color-ink-950: #0a0a09;
+  --color-ink-900: #111110;
+  --color-ink-850: #161614;
+  --color-ink-800: #1c1b19;
+  --color-ink-700: #2a2926;
+  --color-ink-600: #3d3b37;
+  --color-ink-400: #98928a;
+  --color-ink-300: #c8c1b6;
+
+  /* Or du logo */
+  --color-gold-300: #ead39a;
+  --color-gold-400: #d8b467;
+  --color-gold-500: #c49a45;
+  --color-gold-600: #a07c32;
+  --color-gold-700: #7a5e25;
+
+  /* Vert « taxi libre » (uniquement le petit voyant) */
+  --color-libre: #3ccf6e;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: var(--color-ink-950);
+  color: #ece6dc;
+}
+
+::selection {
+  background: var(--color-gold-500);
+  color: #0a0a09;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+/* Petit sur-titre façon éditorial : « 01 — Réservation » */
+@utility kicker {
+  @apply flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[0.28em] text-gold-400;
+  &::before {
+    content: "";
+    width: 28px;
+    height: 1px;
+    background: currentColor;
+  }
+}
+
+/* ---------- Champs de formulaire ---------- */
+@utility field {
+  @apply w-full border border-white/12 bg-ink-900 px-4 py-3 text-[15px] text-white placeholder:text-ink-400 outline-none transition-colors focus:border-gold-500;
+}
+@utility field-sm {
+  @apply w-full border border-white/12 bg-ink-900 px-3 py-2 text-sm text-white placeholder:text-ink-400 outline-none transition-colors focus:border-gold-500;
+}
+select.field,
+select.field-sm {
+  @apply appearance-none bg-no-repeat pr-9;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23c49a45' stroke-width='1.5'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");
+  background-position: right 0.75rem center;
+}
+select option {
+  background: #111110;
+}
+@utility label {
+  @apply mb-2 block text-[10px] font-semibold uppercase tracking-[0.2em] text-ink-400;
+}
+
+/* ---------- Boutons : angles nets, capitales espacées, pas d'effets ---------- */
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2.5 px-6 py-3.5 text-[12px] font-semibold uppercase tracking-[0.16em] transition-colors duration-200 disabled:opacity-50;
+}
+@utility btn-call {
+  @apply btn bg-gold-500 text-ink-950 hover:bg-gold-300;
+}
+@utility btn-primary {
+  @apply btn border border-gold-500 text-gold-300 hover:bg-gold-500 hover:text-ink-950;
+}
+@utility btn-ghost {
+  @apply btn border border-white/20 text-white hover:border-white/60;
+}
+@utility btn-sm {
+  @apply inline-flex items-center justify-center gap-1.5 border border-white/15 px-3 py-1.5 text-xs font-medium transition-colors hover:border-gold-500 hover:text-gold-300 disabled:opacity-50;
+}
+
+@utility card {
+  @apply border border-white/[0.08] bg-ink-900;
+}
+
+/* Filet or */
+.rule-gold {
+  height: 1px;
+  background: linear-gradient(90deg, var(--color-gold-600), transparent);
+}
+
+/* ============================================================
+   HERO IMMERSIF — le van sort de la nuit
+   ============================================================ */
+.hero-scene {
+  --p: 0; /* progression du scroll 0 → 1 */
+}
+
+/* Traînées lumineuses (pose longue) */
+.light-trail {
+  position: absolute;
+  height: 2px;
+  border-radius: 999px;
+  filter: blur(0.5px);
+  opacity: 0;
+  animation: trail var(--d, 2.8s) linear var(--delay, 0s) infinite;
+}
+@keyframes trail {
+  0% { transform: translateX(110vw) scaleX(0.4); opacity: 0; }
+  10% { opacity: var(--o, 0.8); }
+  85% { opacity: var(--o, 0.8); }
+  100% { transform: translateX(-60vw) scaleX(1.4); opacity: 0; }
+}
+
+/* Le van : de l'obscurité à la lumière, il avance vers nous */
+.van-wrap {
+  transform:
+    translate3d(calc(var(--p) * -6%), calc(var(--p) * 4%), 0)
+    scale(calc(1 + var(--p) * 0.18));
+  transition: transform 0.1s linear;
+}
+.van-img {
+  mask-image: radial-gradient(ellipse 58% 52% at 46% 60%, #000 45%, transparent 95%);
+  -webkit-mask-image: radial-gradient(ellipse 58% 52% at 46% 60%, #000 45%, transparent 95%);
+  animation: van-arrive 2.6s cubic-bezier(0.16, 1, 0.3, 1) 0.9s both;
+}
+@keyframes van-arrive {
+  0% { filter: brightness(0) blur(14px); transform: scale(0.72) translate3d(14%, -4%, 0); opacity: 0; }
+  25% { opacity: 1; }
+  60% { filter: brightness(0.55) blur(2px); }
+  100% { filter: brightness(0.8) contrast(1.15) saturate(0.85) blur(0); transform: scale(1) translate3d(0, 0, 0); opacity: 1; }
+}
+
+/* Phares : appel de phares puis allumage */
+.headlight {
+  position: absolute;
+  width: 34%;
+  aspect-ratio: 1;
+  translate: -50% -50%;
+  border-radius: 999px;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  background:
+    radial-gradient(circle, #fff 0 3%, rgba(255, 246, 225, 0.9) 6%, rgba(255, 228, 170, 0.32) 18%, rgba(216, 180, 103, 0.08) 38%, transparent 60%);
+  animation: flash 3.4s ease-out 0.35s both;
+}
+.headlight::after {
+  /* éclat horizontal type lens flare */
+  content: "";
+  position: absolute;
+  left: -60%;
+  right: -60%;
+  top: 50%;
+  height: 2px;
+  translate: 0 -50%;
+  background: linear-gradient(90deg, transparent, rgba(255, 236, 190, 0.9), transparent);
+  filter: blur(1px);
+}
+@keyframes flash {
+  0% { opacity: 0; transform: scale(0.3); }
+  8% { opacity: 1; transform: scale(1.1); }
+  14% { opacity: 0.1; }
+  22% { opacity: 1; transform: scale(1.25); }
+  40% { opacity: 0.9; transform: scale(1); }
+  100% { opacity: 0.9; transform: scale(0.8); }
+}
+
+/* Faisceau projeté au sol */
+.beam {
+  position: absolute;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 50% 0%, rgba(255, 230, 180, 0.16), transparent 70%);
+  filter: blur(18px);
+  animation: beam-in 2s ease-out 1.1s both;
+}
+@keyframes beam-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Reflet sur l'asphalte mouillé */
+.wet-road {
+  background:
+    linear-gradient(180deg, transparent, rgba(7, 8, 10, 0.6) 30%, #07080a 85%),
+    repeating-linear-gradient(90deg, rgba(196, 154, 69, 0.04) 0 1px, transparent 1px 120px);
+}
+
+/* Lumineux taxi « LIBRE » */
+.libre-light {
+  animation: libre 1.2s steps(1) 2.4s both;
+}
+@keyframes libre {
+  0% { opacity: 0.25; }
+  20% { opacity: 1; }
+  35% { opacity: 0.3; }
+  50%, 100% { opacity: 1; }
+}
+.libre-dot {
+  box-shadow: 0 0 0 4px rgba(60, 207, 110, 0.15), 0 0 18px 2px rgba(60, 207, 110, 0.7);
+  animation: pulse-dot 2s ease-in-out infinite;
+}
+@keyframes pulse-dot {
+  50% { box-shadow: 0 0 0 7px rgba(60, 207, 110, 0.05), 0 0 26px 4px rgba(60, 207, 110, 0.9); }
+}
+
+/* Révélation du texte */
+.reveal {
+  animation: reveal 1s cubic-bezier(0.16, 1, 0.3, 1) var(--rd, 0s) both;
+}
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(22px); filter: blur(8px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+
+/* Révélation au scroll */
+.in-view {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.in-view.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001s !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001s !important;
+  }
+  .light-trail { display: none; }
+  .in-view { opacity: 1; transform: none; }
+}
+
+/* Impression des factures */
+@media print {
+  body { background: #fff !important; color: #111 !important; }
+  .no-print { display: none !important; }
+}

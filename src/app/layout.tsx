@@ -1,0 +1,48 @@
+import type { Metadata, Viewport } from "next";
+import { Cormorant_Garamond, Montserrat } from "next/font/google";
+import { SITE } from "@/lib/site";
+import "./globals.css";
+
+const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat", display: "swap" });
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
+  variable: "--font-cormorant",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  metadataBase: new URL(SITE.url),
+  title: {
+    default: "Seven Taxi – Taxi Van 7/8 places Paris, Bezons, La Défense | 24h/24",
+    template: "%s | Seven Taxi – Taxi Van 7/8 places",
+  },
+  description:
+    "Taxi van 7/8 places à Paris, Bezons et La Défense. Transferts aéroports Roissy CDG, Orly, Beauvais et gares pour groupes et familles avec bagages. Véhicule hydrogène zéro émission. 24h/24 – 07 64 32 64 32.",
+  keywords: [
+    "taxi van 7 places Paris", "taxi van Bezons", "taxi groupe Roissy CDG",
+    "taxi La Défense 8 places", "taxi 8 places Orly", "taxi PMR Paris", "taxi PMR Bezons",
+  ],
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    siteName: SITE.name,
+    images: [{ url: "/images/van-avant.jpg", width: 1280, height: 960, alt: "Van taxi Seven Taxi Peugeot e-Expert Hydrogen" }],
+  },
+  alternates: { canonical: "/" },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#07080a",
+  width: "device-width",
+  initialScale: 1,
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="fr" className={`${montserrat.variable} ${cormorant.variable}`}>
+      <body className="min-h-dvh font-sans antialiased">{children}</body>
+    </html>
+  );
+}

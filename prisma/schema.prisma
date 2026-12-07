@@ -1,0 +1,141 @@
+// Seven Taxi — modèle de données
+// Base PostgreSQL (Neon). En local comme en production :
+// renseigner DATABASE_URL puis lancer `npx prisma db push`.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Customer {
+  id        String    @id @default(cuid())
+  type      String    @default("PARTICULIER") // PARTICULIER | HOTEL | ENTREPRISE
+  name      String
+  company   String?
+  phone     String?
+  email     String?
+  address   String?
+  siret     String?
+  vatNumber String?
+  notes     String?
+  createdAt DateTime  @default(now())
+  bookings  Booking[]
+  invoices  Invoice[]
+
+  @@index([phone])
+  @@index([email])
+}
+
+model Booking {
+  id            String    @id @default(cuid())
+  ref           String    @unique
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  // NOUVELLE | CONFIRMEE | EN_COURS | TERMINEE | ANNULEE
+  status        String    @default("NOUVELLE")
+  // SITE | HOTEL | TELEPHONE | WHATSAPP | AUTRE
+  source        String    @default("SITE")
+  priority      Boolean   @default(false)
+
+  customerId    String?
+  customer      Customer? @relation(fields: [customerId], references: [id])
+  name          String
+  phone         String
+  email         String?
+  hotelName     String?
+  roomNumber    String?
+
+  pickup        String
+  dropoff       String
+  date          DateTime
+  passengers    Int       @default(1)
+  luggage       Int       @default(0)
+  flightNumber  String?
+  pmr           Boolean   @default(false)
+  childSeat     Boolean   @default(false)
+  nameBoard     Boolean   @default(false)
+  notes         String?
+  internalNotes String?
+
+  // EN_LIGNE | A_BORD
+  paymentMode   String    @default("A_BORD")
+  // FORFAIT | COMPTEUR | DEVIS
+  priceType     String?
+  estimate      Float?
+  price         Float?
+  // NON_PAYE | LIEN_ENVOYE | PAYE
+  paymentStatus String    @default("NON_PAYE")
+  // CB | ESPECES | EN_LIGNE | VIREMENT
+  paymentMethod String?
+  paymentLink   String?
+  paidAt        DateTime?
+  distanceKm    Float?
+
+  invoices      Invoice[]
+
+  @@index([date])
+  @@index([status])
+}
+
+model Invoice {
+  id            String    @id @default(cuid())
+  number        String    @unique
+  kind          String    @default("FACTURE") // FACTURE | RECU
+  issuedAt      DateTime  @default(now())
+  dueDate       DateTime?
+  bookingId     String?
+  booking       Booking?  @relation(fields: [bookingId], references: [id])
+  customerId    String?
+  customer      Customer? @relation(fields: [customerId], references: [id])
+  clientName    String
+  clientCompany String?
+  clientAddress String?
+  clientEmail   String?
+  clientSiret   String?
+  lines         String // JSON : [{ label, qty, unitTTC }]
+  vatRate       Float     @default(10)
+  totalHT       Float
+  totalVAT      Float
+  totalTTC      Float
+  status        String    @default("EMISE") // EMISE | PAYEE | ANNULEE
+  paymentMethod String?
+  paidAt        DateTime?
+  notes         String?
+
+  @@index([issuedAt])
+}
+
+model Expense {
+  id        String   @id @default(cuid())
+  date      DateTime
+  // HYDROGENE | ENTRETIEN | ASSURANCE | PEAGE_PARKING | LAVAGE | LICENCE | TELEPHONE | AUTRE
+  category  String
+  label     String?
+  amount    Float
+  kg        Float? // kg d'hydrogène
+  odometer  Int? // kilométrage compteur au moment du plein
+  createdAt DateTime @default(now())
+
+  @@index([date])
+}
+
+model ContactMessage {
+  id        String   @id @default(cuid())
+  createdAt DateTime @default(now())
+  kind      String   @default("CONTACT") // CONTACT | PARTENAIRE
+  name      String
+  company   String?
+  phone     String?
+  email     String?
+  message   String
+  read      Boolean  @default(false)
+}
+
+model Setting {
+  key   String @id
+  value String
+}
