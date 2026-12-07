@@ -182,7 +182,7 @@ export const MAG: MagArticle[] = [
     intro:
       "Vous atterrissez à Roissy-Charles de Gaulle à 5, 6 ou 8 personnes avec des valises ? L'aéroport se trouve à environ 25 km au nord-est de Paris. Voici les options pour rejoindre la capitale, comparées honnêtement, et comment choisir la plus simple pour un groupe.",
     image: "/images/mag/aeroport-arrivees.jpg",
-    imageAlt: "Hall des arrivées d'un aéroport avec des voyageurs et leurs valises",
+    imageAlt: "Hall des arrivées d'un aéroport avec un chariot de valises",
     readingMinutes: 6,
     publishedAt: "2026-12-07",
     keywords: ["taxi groupe Roissy CDG", "taxi van CDG Paris", "taxi 8 places aéroport Charles de Gaulle", "transfert aéroport CDG famille", "forfait taxi Roissy Paris", "RER B ou taxi"],
@@ -225,7 +225,7 @@ export const MAG: MagArticle[] = [
             ["Roissy-CDG ↔ Paris rive gauche", "{{cdgRiveGauche}}", "{{extraPassenger}}"],
           ],
         },
-        image: { src: "/images/mag/van-bagages.jpg", alt: "Voyageurs chargeant leurs valises dans un van à l'aéroport", caption: "Un seul véhicule pour le groupe et toutes les valises (image d'illustration)." },
+        image: { src: "/images/mag/van-bagages.jpg", alt: "Van noir chargé de valises devant un terminal d'aéroport", caption: "Un seul véhicule pour le groupe et toutes les valises (image d'illustration)." },
       },
       {
         title: "Nos conseils pour une arrivée sans stress",
@@ -309,7 +309,7 @@ export const MAG: MagArticle[] = [
     intro:
       "Disneyland Paris se trouve à Marne-la-Vallée, à une quarantaine de kilomètres à l'est de Paris. En famille, avec des poussettes et des valises, le trajet direct en van évite les correspondances et permet d'arriver reposé.",
     image: "/images/mag/famille-resort.jpg",
-    imageAlt: "Famille avec enfants et valises arrivant à un hôtel de vacances illuminé",
+    imageAlt: "Feu d'artifice au-dessus d'un hôtel illuminé, valises à l'entrée",
     readingMinutes: 5,
     publishedAt: "2026-12-07",
     keywords: ["taxi Disneyland Paris", "taxi van Disneyland famille", "transfert CDG Disneyland", "taxi 8 places Disneyland", "aller à Disneyland depuis Paris", "Marne-la-Vallée taxi"],
@@ -334,7 +334,7 @@ export const MAG: MagArticle[] = [
       },
       {
         title: "Check-list pour la journée",
-        image: { src: "/images/mag/van-famille.jpg", alt: "Famille avec enfants dans un van spacieux", caption: "En van, les enfants voyagent assis avec toute la famille (image d'illustration)." },
+        image: { src: "/images/mag/van-famille.jpg", alt: "Intérieur d'un van spacieux avec siège enfant et sacs", caption: "En van, toute la famille voyage ensemble avec ses affaires (image d'illustration)." },
         list: [
           "Billets et réservations d'attractions téléchargés sur le téléphone.",
           "Poussette pliable, vêtements de pluie, gourdes.",
@@ -449,7 +449,7 @@ export const MAG: MagArticle[] = [
       {
         title: "Un seul véhicule pour toute l'équipe",
         paragraphs: ["Pour emmener une délégation à l'aéroport avec ses bagages, ou enchaîner plusieurs rendez-vous, un van 8 places évite de commander plusieurs voitures et de perdre du monde en route."],
-        image: { src: "/images/mag/equipe-affaires.jpg", alt: "Équipe de collaborateurs avec valises dans le hall d'une tour de bureaux", caption: "Séminaires et délégations : un seul véhicule pour toute l'équipe (image d'illustration)." },
+        image: { src: "/images/mag/equipe-affaires.jpg", alt: "Hall d'une tour de bureaux avec des valises à roulettes", caption: "Séminaires et délégations : un seul véhicule pour toute l'équipe (image d'illustration)." },
       },
       {
         title: "Pour les hôtels et entreprises",
@@ -503,7 +503,7 @@ export const MAG: MagArticle[] = [
             ["Austerlitz", "Centre de la France, trains de nuit"],
           ],
         },
-        image: { src: "/images/mag/train-quai.jpg", alt: "Train à grande vitesse à quai avec des voyageurs", caption: "Les TGV partent notamment des gares du Nord, de l'Est, de Lyon et Montparnasse (image d'illustration)." },
+        image: { src: "/images/mag/train-quai.jpg", alt: "Train à grande vitesse à quai", caption: "Les TGV partent notamment des gares du Nord, de l'Est, de Lyon et Montparnasse (image d'illustration)." },
       },
       {
         title: "Arriver à l'heure avec ses bagages",
@@ -535,7 +535,7 @@ export const MAG: MagArticle[] = [
     intro:
       "Pour une personne en fauteuil roulant, un taxi accessible change tout : pas de transfert pénible du fauteuil au siège, et les proches voyagent dans le même véhicule. Voici comment cela fonctionne et comment bien préparer le trajet.",
     image: "/images/mag/pmr-paris.jpg",
-    imageAlt: "Femme en fauteuil roulant sur un trottoir parisien avec une accompagnatrice",
+    imageAlt: "Van noir avec rampe d'accès déployée et fauteuil roulant sur un trottoir parisien",
     readingMinutes: 5,
     publishedAt: "2026-12-07",
     keywords: ["taxi PMR Paris", "taxi PMR Bezons", "taxi fauteuil roulant Paris", "taxi accessible aéroport", "transport PMR Île-de-France", "taxi rampe fauteuil"],
@@ -555,7 +555,7 @@ export const MAG: MagArticle[] = [
           "Au départ comme à l'arrivée, nous prenons le temps nécessaire.",
         ],
         ordered: true,
-        image: { src: "/images/mag/pmr-fixation.jpg", alt: "Passager en fauteuil roulant arrimé à l'intérieur d'un van accessible", caption: "Le fauteuil est arrimé et le passager attaché avant le départ (image d'illustration)." },
+        image: { src: "/images/mag/pmr-fixation.jpg", alt: "Fauteuil roulant arrimé au plancher d'un van accessible", caption: "Le fauteuil est arrimé au plancher avant le départ (image d'illustration)." },
       },
       {
         title: "Bien réserver",
