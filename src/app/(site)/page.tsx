@@ -168,28 +168,6 @@ export default async function Home() {
         </div>
       </section>
 
-      {/* Avis */}
-      <section className="border-t border-white/[0.07] bg-ink-900 py-24" aria-labelledby="titre-avis">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <p className="kicker">Avis clients</p>
-          <h2 id="titre-avis" className="mt-5 font-display text-4xl text-white sm:text-5xl">Ils ont voyagé avec nous</h2>
-          {/* À remplacer par les vrais avis Google Business Profile */}
-          <div className="mt-12 grid gap-px bg-white/[0.08] md:grid-cols-3">
-            {[
-              ["Arrivée à CDG à 6 personnes avec 7 valises : un seul van, pancarte à notre nom, tout le monde ensemble.", "Famille, Roissy-CDG"],
-              ["Réservé par la réception de notre hôtel à La Défense pour un groupe de clients. Ponctuel et très propre.", "Hôtel partenaire"],
-              ["Transfert vers Disneyland avec la poussette. Van spacieux, paiement par carte à bord sans souci.", "Famille, Disneyland"],
-            ].map(([t, a], i) => (
-              <figure key={i} className="in-view bg-ink-900 p-8" style={{ transitionDelay: `${i * 80}ms` }}>
-                <p className="font-display text-5xl leading-none text-gold-600">“</p>
-                <blockquote className="mt-2 font-display text-xl leading-snug text-white">{t}</blockquote>
-                <figcaption className="mt-6 text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400">{a} · exemple</figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Appel final */}
       <section className="border-t border-gold-700/40 py-24">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-10 px-5 sm:px-8 lg:flex-row lg:items-end">

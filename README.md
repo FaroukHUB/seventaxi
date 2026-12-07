@@ -9,7 +9,7 @@ Site vitrine (taxi van 7/8 places, Paris · Bezons · La Défense) et tableau de
 
 | URL | Contenu |
 |---|---|
-| `/` | Hero animé (le van sort de la nuit, phares), atouts, réservation, services, véhicule, forfaits, avis |
+| `/` | Hero animé (le van sort de la nuit, phares), atouts, réservation, services, véhicule, forfaits |
 | `/services` | Aéroports & gares, hôtels & entreprises, excursions, PMR (masquable) |
 | `/vehicule` | Peugeot e-Expert Hydrogen, galerie, équipements |
 | `/tarifs` | Forfaits aéroports officiels, supplément passagers, moyens de paiement |
