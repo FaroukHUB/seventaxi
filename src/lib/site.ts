@@ -4,7 +4,7 @@ export const SITE = {
   phoneDisplay: "07 64 32 64 32",
   phoneHref: "tel:+33764326432",
   whatsappNumber: "33764326432",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.seventaxi.fr",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://seventaxi.fr",
   areas: ["Paris", "Bezons", "La Défense", "Île-de-France"],
   vehicle: "Peugeot e-Expert Hydrogen",
 };
@@ -19,5 +19,6 @@ export const NAV = [
   { href: "/services", label: "Services" },
   { href: "/vehicule", label: "Le véhicule" },
   { href: "/tarifs", label: "Tarifs & paiement" },
+  { href: "/mag", label: "Le Mag" },
   { href: "/contact", label: "Contact & hôtels" },
 ];

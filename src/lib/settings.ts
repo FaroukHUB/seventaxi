@@ -39,10 +39,10 @@ export type Settings = {
 
 export const DEFAULT_SETTINGS: Settings = {
   company: {
-    legalName: "Seven Taxi",
+    legalName: "Seven Taxi – Entrepreneur individuel (EI)",
     tradeName: "Seven Taxi",
-    address: "Bezons (95870), France",
-    siret: "",
+    address: "13 rue de Maldegem, 95120 Ermont, France",
+    siret: "484 037 585 00011",
     vatNumber: "",
     licence: "",
     email: "contact@seventaxi.fr",

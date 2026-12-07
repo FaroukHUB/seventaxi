@@ -14,10 +14,9 @@ export default async function Page() {
       <PageHeader kicker="Informations légales" title="Mentions légales" />
       <Prose>
         <h2>Éditeur du site</h2>
-        <p>{c.legalName} — {c.tradeName}<br />Adresse : {c.address}<br />SIRET : {todo(c.siret)}<br />N° TVA intracommunautaire : {todo(c.vatNumber)}<br />Autorisation de stationnement / carte professionnelle : {todo(c.licence)}<br />Téléphone : {c.phone} — E-mail : {c.email}</p>
-        <p>Commune de rattachement : Paris. Activité de taxi parisien soumise à la réglementation de la Préfecture de Police de Paris.</p>
+        <p>{c.tradeName} — entrepreneur individuel (EI)<br />Siège : {c.address}<br />SIREN : {c.siret ? c.siret.replace(/\s/g, "").slice(0, 9).replace(/(\d{3})(?=\d)/g, "$1 ") : todo("")}<br />SIRET : {todo(c.siret)}<br />Code APE : 49.32Z — Transports de voyageurs par taxis<br />Inscrite au répertoire SIRENE depuis le 8 août 2005<br />N° TVA intracommunautaire : {todo(c.vatNumber)}<br />Autorisation de stationnement / carte professionnelle : {todo(c.licence)}<br />Téléphone : {c.phone} — E-mail : {c.email}</p>
         <h2>Directeur de la publication</h2>
-        <p>{c.legalName}</p>
+        <p>L&apos;exploitant de l&apos;entreprise {c.tradeName}, joignable au {c.phone} ou à {c.email}.</p>
         <h2>Hébergement</h2>
         <p>Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis — vercel.com</p>
         <h2>Propriété intellectuelle</h2>

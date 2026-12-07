@@ -1,6 +1,6 @@
 export function PageHeader({ kicker, title, text }: { kicker: string; title: string; text?: string }) {
   return (
-    <section className="border-b border-white/[0.07] pb-14 pt-32 sm:pt-40">
+    <section className="theme-dark relative overflow-hidden border-b border-gold-700/40 pb-14 pt-32 sm:pt-40">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <p className="reveal kicker">{kicker}</p>
         <h1 className="reveal mt-5 max-w-4xl font-display text-[2.7rem] leading-[1.02] text-white sm:text-7xl" style={{ ["--rd" as string]: ".1s" }}>{title}</h1>

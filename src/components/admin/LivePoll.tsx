@@ -22,7 +22,7 @@ export function LivePoll({ initial }: { initial: number }) {
           setToast(msg);
           beep();
           if (typeof Notification !== "undefined" && Notification.permission === "granted")
-            new Notification("Seven Taxi", { body: msg, icon: "/icon.svg" });
+            new Notification("Seven Taxi", { body: msg, icon: "/icon.png" });
           router.refresh();
         }
         last.current = pending;

@@ -15,8 +15,12 @@ export const metadata: Metadata = {
   description:
     "Taxi van 7/8 places à Paris, Bezons et La Défense. Transferts aéroports Roissy CDG, Orly, Beauvais et gares pour groupes et familles avec bagages. Véhicule hydrogène zéro émission. 24h/24 – 07 64 32 64 32.",
   keywords: [
-    "taxi van 7 places Paris", "taxi van Bezons", "taxi groupe Roissy CDG",
-    "taxi La Défense 8 places", "taxi 8 places Orly", "taxi PMR Paris", "taxi PMR Bezons",
+    "taxi van 7 places Paris", "taxi 8 places Paris", "taxi van Bezons", "taxi Bezons", "taxi Ermont",
+    "taxi Argenteuil", "taxi La Défense", "taxi La Défense 8 places", "taxi groupe Roissy CDG",
+    "taxi Roissy Charles de Gaulle", "taxi 8 places Orly", "taxi Orly Paris", "taxi Beauvais Paris",
+    "taxi gare de Lyon", "taxi gare du Nord", "taxi Disneyland Paris", "taxi Versailles",
+    "navette aéroport groupe", "taxi familial bagages", "taxi hydrogène Paris",
+    "taxi PMR Paris", "taxi PMR Bezons", "taxi fauteuil roulant Île-de-France", "taxi 24h/24 Val-d'Oise",
   ],
   openGraph: {
     type: "website",

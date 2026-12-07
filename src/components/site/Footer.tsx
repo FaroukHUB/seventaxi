@@ -5,13 +5,13 @@ import { Logo } from "./Logo";
 
 export function Footer({ company }: { company: Settings["company"] }) {
   return (
-    <footer className="border-t border-gold-700/40 bg-ink-950 pb-24 pt-16 md:pb-12">
+    <footer className="theme-dark border-t border-gold-700/40 bg-ink-950 pb-24 pt-16 md:pb-12">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="flex flex-col justify-between gap-8 border-b border-white/[0.07] pb-12 md:flex-row md:items-end">
           <div>
-            <Logo />
+            <Logo variant="full" />
             <p className="mt-6 max-w-md text-sm leading-relaxed text-ink-400">
-              Taxi parisien en van 7/8 places. Aéroports, gares, groupes, hôtels et entreprises à Paris,
+              Taxi en van 7/8 places. Aéroports, gares, groupes, hôtels et entreprises à Paris,
               Bezons, La Défense et en Île-de-France. Jour et nuit.
             </p>
           </div>
