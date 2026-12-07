@@ -1,11 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Fredoka, Nunito } from "next/font/google";
+import { Poppins } from "next/font/google";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
-// Polices arrondies : Nunito pour le texte, Fredoka pour les titres
-const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", display: "swap" });
-const fredoka = Fredoka({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-fredoka", display: "swap" });
+// Police du site : Poppins (texte et titres)
+const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-poppins", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -36,7 +35,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr" className={`${nunito.variable} ${fredoka.variable}`}>
+    <html lang="fr" className={poppins.variable}>
       <body className="min-h-dvh font-sans antialiased">{children}</body>
     </html>
   );
