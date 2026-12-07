@@ -31,11 +31,22 @@ export function Hero({ pmrEnabled }: { pmrEnabled: boolean }) {
     ["24/7", "disponible"],
   ];
 
+  const title: [string, boolean][] = [["Votre", false], ["taxi", false], ["van", false], ["7/8", true], ["places", true], ["à", false], ["Paris", false]];
+
   return (
+    <>
+    {/* Intro rejouée une seule fois par visite */}
+    <script dangerouslySetInnerHTML={{ __html: "try{sessionStorage.getItem('st-intro')?document.documentElement.classList.add('intro-seen'):sessionStorage.setItem('st-intro','1')}catch(e){}" }} />
+    <div className="curtain" aria-hidden>
+      <span className="curtain-panel left" />
+      <span className="curtain-panel right" />
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src="/images/logo.png" alt="" className="curtain-logo" />
+    </div>
     <section ref={ref} className="hero-scene theme-dark relative isolate flex min-h-[100svh] flex-col overflow-hidden" aria-label="Seven Taxi, van taxi 7/8 places à Paris">
       {/* Photo : le van dans une rue de Paris, la nuit */}
       <div className="hero-photo pointer-events-none absolute inset-x-0 top-[68px] -z-10 md:inset-auto md:right-0 md:top-1/2 md:w-[74%] md:-translate-y-1/2" aria-hidden>
-        <div className="hero-photo-inner relative aspect-[16/10] md:aspect-[16/9]">
+        <div className="hero-photo-inner"><div className="van-arrive relative aspect-[16/10] overflow-hidden md:aspect-[16/9]">
           <Image
             src="/images/van-paris-nuit.jpg"
             alt=""
@@ -45,11 +56,12 @@ export function Hero({ pmrEnabled }: { pmrEnabled: boolean }) {
             className="hero-img object-cover object-[30%_50%]"
           />
           {/* Appel de phares puis allumage */}
+          <span className="wet-shimmer" />
           <span className="headlight" style={{ left: "39.8%", top: "48.6%" }} />
-          <span className="headlight" style={{ left: "13.4%", top: "48%", width: "16%", animationDelay: "1.55s" }} />
+          <span className="headlight" style={{ left: "13.4%", top: "48%", width: "16%", ["--hd" as string]: "1.45s" }} />
           <span className="headlight headlight-soft" style={{ left: "32.8%", top: "69.9%", width: "12%" }} />
           <span className="light-sweep" />
-        </div>
+        </div></div>
       </div>
 
       {/* Fondus vers le noir pour la lisibilité */}
@@ -60,13 +72,15 @@ export function Hero({ pmrEnabled }: { pmrEnabled: boolean }) {
       {/* Contenu */}
       <div className="mx-auto flex w-full max-w-7xl flex-1 flex-col justify-start px-5 pb-10 pt-[64vw] sm:px-8 sm:pt-[56vw] md:justify-center md:pb-36 md:pt-32">
         <div className="max-w-xl">
-          <p className="reveal flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.1em] text-ink-300" style={{ ["--rd" as string]: "0.9s" }}>
-            <span className="libre-dot size-2 rounded-full bg-libre" />
-            Taxi libre · Paris, La Défense, aéroports
+          <p className="flex flex-wrap items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.1em] text-ink-300">
+            <span className="roof-sign rounded-md px-3 py-1.5 text-[13px] font-bold tracking-[0.16em]">Taxi libre</span>
+            <span className="reveal" style={{ ["--rd" as string]: "1.2s" }}>Paris · La Défense · aéroports</span>
           </p>
 
-          <h1 className="reveal mt-5 font-display text-[2.5rem] leading-[1.05] text-white sm:text-6xl lg:text-[4.2rem]" style={{ ["--rd" as string]: "0.5s" }}>
-            Votre taxi van <span className="text-gold-400">7/8 places</span> à Paris
+          <h1 className="mt-5 font-display text-[2.5rem] leading-[1.05] text-white sm:text-6xl lg:text-[4.2rem]">
+            {title.map(([w, gold], i) => (
+              <span key={i} className={`word ${gold ? "text-gold-400" : ""}`} style={{ ["--wd" as string]: `${0.35 + i * 0.09}s` }}>{w}</span>
+            )).flatMap((el, i) => (i ? [" ", el] : [el]))}
           </h1>
           <span className="gold-line mt-6 block h-[3px] w-24 rounded-full bg-gold-500" />
 
@@ -105,5 +119,6 @@ export function Hero({ pmrEnabled }: { pmrEnabled: boolean }) {
         </dl>
       </div>
     </section>
+    </>
   );
 }
