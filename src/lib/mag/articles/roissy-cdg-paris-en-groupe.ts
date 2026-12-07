@@ -199,7 +199,7 @@ export const article: MagArticle = {
           ["Nombre de passagers", "Prévoir le van adapté et calculer le supplément à partir du 5e"],
           ["Nombre et taille des bagages", "Vérifier que tout tient dans le coffre"],
           ["Âge des enfants", "Anticiper les sièges ou rehausseurs nécessaires"],
-          ["Fauteuil roulant ou mobilité réduite", "Organiser un transport PMR adapté"],
+          ["Fauteuil roulant ou mobilité réduite", "Fauteuil pliable dans le coffre, passager sur un siège"],
           ["Numéro de téléphone joignable", "Vous contacter dès l'atterrissage"],
         ],
       },
@@ -209,7 +209,7 @@ export const article: MagArticle = {
       paragraphs: [
         "Les familles représentent une grande partie des voyageurs qui choisissent un taxi familial à l'aéroport. Avec de jeunes enfants, l'essentiel est d'anticiper : indiquez leur âge lors de la réservation et précisez si vous avez besoin d'un siège auto ou d'un rehausseur, afin que nous en tenions compte. Si vous voyagez avec votre propre siège, signalez-le également pour prévoir la place dans le coffre.",
         "Une poussette pliée se range dans le coffre avec les valises ; mieux vaut toutefois la mentionner, car elle occupe autant de place qu'un bagage de soute. Pour les longs vols, prévoyez aussi un sac accessible avec de l'eau, des couches ou un change, plutôt que de devoir rouvrir une valise sur le trottoir.",
-        "Seven Taxi propose également un transport adapté aux personnes à mobilité réduite (PMR), y compris en fauteuil roulant. Précisez dès la réservation si la personne peut ou non quitter son fauteuil pendant le trajet, et si le fauteuil est pliable ou électrique. Les aéroports parisiens proposent par ailleurs un service d'assistance pour les passagers à mobilité réduite, à demander auprès de votre compagnie aérienne avant le vol.",
+        "Seven Taxi transporte aussi les personnes à mobilité réduite qui peuvent s'installer sur un siège : le passager s'installe sur un siège et son fauteuil, s'il est pliable, voyage dans le coffre. Le van n'est pas équipé pour voyager assis dans son fauteuil. Précisez-le dès la réservation. Les aéroports parisiens proposent par ailleurs un service d'assistance pour les passagers à mobilité réduite, à demander auprès de votre compagnie aérienne avant le vol.",
       ],
       tips: [
         "L'assistance PMR dans l'aéroport (de l'avion jusqu'au hall) se réserve auprès de la compagnie aérienne, idéalement au moins 48 heures avant le départ : renseignez-vous sur le site de Paris Aéroport.",
@@ -264,7 +264,7 @@ export const article: MagArticle = {
     ["Peut-on aller directement de Roissy-CDG à Disneyland ou en banlieue ?", "Oui. Hors Paris intra-muros, la course n'est pas au forfait : demandez-nous une estimation lors de la réservation. Cela vaut aussi pour La Défense, Versailles ou le Val-d'Oise."],
     ["Combien coûte un taxi de Roissy à La Défense ou à Bezons ?", "Ces destinations ne relèvent pas du forfait Paris. Le prix vous est communiqué sous forme d'estimation au moment de la réservation, en fonction du trajet."],
     ["Peut-on réserver un taxi avec siège enfant à Roissy ?", "Indiquez l'âge des enfants et le besoin de siège auto ou de rehausseur au moment de la réservation, afin que nous en tenions compte. Si vous avez votre propre siège, signalez-le pour prévoir la place."],
-    ["Un taxi pour fauteuil roulant est-il possible depuis l'aéroport CDG ?", "Oui, Seven Taxi propose un transport adapté aux personnes à mobilité réduite. Précisez le type de fauteuil et si la personne peut le quitter pendant le trajet ; l'assistance dans l'aéroport se réserve, elle, auprès de la compagnie aérienne."],
+    ["Un taxi pour fauteuil roulant est-il possible depuis l'aéroport CDG ?", "Oui, si la personne peut s'installer sur un siège : le passager s'installe sur un siège et son fauteuil, s'il est pliable, voyage dans le coffre ; l'assistance dans l'aéroport se réserve, elle, auprès de la compagnie aérienne."],
     ["Comment payer un taxi van réservé pour Roissy ?", "Le paiement est possible en ligne lors de la réservation ou à bord du véhicule. Choisissez la formule qui vous convient au moment de réserver."],
     ["Combien de temps avant mon vol réserver un taxi pour Roissy ?", "Le plus tôt possible pour un groupe, surtout en période de vacances ou pour un vol très matinal. Pour l'heure de départ, prévoyez une marge large : la circulation sur l'A1 et l'A3 est souvent chargée."],
   ],

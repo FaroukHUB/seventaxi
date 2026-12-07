@@ -43,7 +43,7 @@ export const article: MagArticle = {
     "Pour une délégation avec bagages, un taxi van 7/8 places évite de commander plusieurs voitures et garde le groupe ensemble.",
     "Les forfaits aéroport concernent Paris intra-muros : depuis La Défense ou Bezons, le prix est donné sur estimation à la réservation.",
     "Facture détaillée par course ou facture mensuelle regroupée pour les hôtels et entreprises partenaires.",
-    "Transport de personnes en fauteuil roulant (PMR) possible : précisez-le dès la réservation.",
+    "Personnes à mobilité réduite : fauteuil roulant pliable dans le coffre, passager installé sur un siège.",
     "Paiement en ligne ou à bord ; réservation au 07 64 32 64 32 ou sur seventaxi.fr.",
   ],
   sections: [
@@ -239,10 +239,10 @@ export const article: MagArticle = {
       ],
     },
     {
-      title: "Transport PMR : voyageurs en fauteuil roulant",
+      title: "Transport PMR : voyageurs à mobilité réduite",
       paragraphs: [
-        "Seven Taxi propose le transport de personnes à mobilité réduite, y compris en fauteuil roulant. C'est utile pour un collaborateur, un intervenant ou un client d'hôtel qui doit rejoindre un aéroport, une gare ou un rendez-vous à La Défense, souvent avec des accompagnants qui peuvent voyager dans le même véhicule.",
-        "Pour que tout se passe bien, précisez lors de la réservation le type de fauteuil (manuel ou électrique), si la personne peut ou non effectuer un transfert sur un siège, et le nombre d'accompagnants. Nous vous confirmons alors la faisabilité et l'organisation du trajet.",
+        "Seven Taxi transporte les personnes à mobilité réduite qui peuvent s'installer sur un siège : le passager s'installe sur un siège et son fauteuil, s'il est pliable, voyage dans le coffre. C'est utile pour un collaborateur, un intervenant ou un client d'hôtel qui doit rejoindre un aéroport, une gare ou un rendez-vous à La Défense, souvent avec des accompagnants qui peuvent voyager dans le même véhicule.",
+        "Pour que tout se passe bien, précisez lors de la réservation si le fauteuil est pliable et le nombre d'accompagnants. Le van n'est pas équipé pour voyager assis dans son fauteuil. Nous vous confirmons alors la faisabilité et l'organisation du trajet.",
       ],
       tips: [
         "À l'aéroport, l'assistance aux passagers handicapés ou à mobilité réduite se demande auprès de la compagnie aérienne, idéalement au moment de l'achat du billet ou au plus tard 48 heures avant le vol.",
@@ -293,7 +293,7 @@ export const article: MagArticle = {
     ["Délivrez-vous des factures pour les notes de frais ?", "Oui, une facture détaillée est envoyée par e-mail pour chaque course. Pour les hôtels et entreprises partenaires, une facture mensuelle regroupée est possible."],
     ["Proposez-vous un accueil avec pancarte à l'aéroport ?", "Oui, nous pouvons accueillir vos invités à l'aéroport ou à la gare avec une pancarte au nom du groupe ou de l'entreprise. Transmettez-nous le nom à afficher et un numéro joignable à l'arrivée."],
     ["Peut-on transporter du matériel de salon dans le taxi van ?", "Oui, dans la limite de la capacité du coffre avec les passagers. Précisez le volume et le type de matériel à la réservation pour que nous vérifiions que tout tient."],
-    ["Le taxi van peut-il transporter une personne en fauteuil roulant ?", "Oui, le transport PMR est possible. Indiquez à la réservation le type de fauteuil, si un transfert sur siège est possible et le nombre d'accompagnants."],
+    ["Le taxi van peut-il transporter une personne en fauteuil roulant ?", "Oui, si la personne peut s'installer sur un siège : le passager s'installe sur un siège et son fauteuil, s'il est pliable, voyage dans le coffre. Le van n'est pas équipé pour voyager assis dans son fauteuil."],
     ["Où se fait la dépose à La Défense ?", "Le parvis étant en grande partie piéton, la dépose se fait aux accès routiers et dans les zones prévues. Donnez-nous le nom de la tour ou l'adresse exacte du bâtiment pour que nous choisissions le point le plus proche."],
     ["Que se passe-t-il si mon vol arrive en retard ?", "Si vous nous avez transmis votre numéro de vol, l'heure de prise en charge peut être adaptée à l'atterrissage réel. En cas de changement important, prévenez-nous dès que possible."],
     ["Faut-il réserver longtemps à l'avance pour un groupe ?", "Il est conseillé de réserver dès que les horaires sont connus, surtout pour un départ tôt le matin ou un jour d'événement. Cela permet de confirmer un véhicule adapté au nombre de passagers et de bagages."],

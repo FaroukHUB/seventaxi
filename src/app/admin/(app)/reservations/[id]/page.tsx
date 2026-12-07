@@ -153,7 +153,7 @@ export default async function BookingPage({ params }: { params: Promise<{ id: st
               <div><dt className="text-xs text-ink-400">Téléphone</dt><dd className="text-white">{b.phone}</dd></div>
               <div><dt className="text-xs text-ink-400">E-mail</dt><dd className="text-white">{b.email || "—"}</dd></div>
               {b.hotelName && <div><dt className="text-xs text-ink-400">Hôtel / entreprise</dt><dd className="text-white">{b.hotelName}{b.roomNumber ? ` · ch. ${b.roomNumber}` : ""}</dd></div>}
-              <div><dt className="text-xs text-ink-400">Options</dt><dd className="text-white">{[b.nameBoard && "Pancarte nominative", b.childSeat && "Siège enfant", b.pmr && "Fauteuil roulant (rampe)"].filter(Boolean).join(", ") || "—"}</dd></div>
+              <div><dt className="text-xs text-ink-400">Options</dt><dd className="text-white">{[b.nameBoard && "Pancarte nominative", b.childSeat && "Siège enfant", b.pmr && "Mobilité réduite (fauteuil pliant)"].filter(Boolean).join(", ") || "—"}</dd></div>
               {b.notes && <div className="sm:col-span-2"><dt className="text-xs text-ink-400">Précisions</dt><dd className="whitespace-pre-line text-white">{b.notes}</dd></div>}
               {b.customer && (
                 <div className="sm:col-span-2">

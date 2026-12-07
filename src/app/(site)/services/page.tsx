@@ -43,8 +43,8 @@ export default async function Services() {
           icon: IconWheelchair,
           title: "Transport PMR",
           sub: "Personnes à mobilité réduite",
-          text: "Prise en charge sécurisée grâce à une rampe d'accès intégrée à l'arrière : le passager voyage dans son fauteuil roulant, sans transfert pénible, avec ses proches à bord.",
-          points: ["Rampe d'accès arrière", "Fixations fauteuil sécurisées", "Accompagnants à bord", "Rendez-vous médicaux, gares, aéroports"],
+          text: "Pour les personnes à mobilité réduite pouvant s'installer sur un siège : le fauteuil roulant pliant, le déambulateur ou les cannes voyagent dans le grand coffre, et les proches restent à bord. Précisez vos besoins à la réservation.",
+          points: ["Fauteuil pliant dans le coffre", "Porte à porte", "Accompagnants à bord", "Rendez-vous médicaux, gares, aéroports"],
         }]
       : []),
   ];
@@ -68,11 +68,6 @@ export default async function Services() {
                 </li>
               ))}
             </ul>
-            {i === 3 && (
-              <div className="relative aspect-[16/9] overflow-hidden lg:col-span-3">
-                <Image src="/images/van-rampe-pmr.jpg" alt="Rampe d'accès fauteuil roulant à l'arrière du van" fill sizes="100vw" className="object-cover" />
-              </div>
-            )}
           </article>
         ))}
         <div className="flex flex-col items-center gap-3 pt-6 text-center sm:flex-row sm:justify-center">

@@ -20,14 +20,14 @@ export default async function Home() {
     ["Zéro émission", "Peugeot e-Expert Hydrogen récent, silencieux, spacieux et climatisé. Il ne rejette que de la vapeur d'eau."],
     ["Paiement libre", "En ligne lors de la réservation, ou à bord : carte bancaire, sans contact, Apple Pay, espèces."],
     ["Voies réservées", "Couloirs de bus et voies taxis : nous contournons les bouchons d'Île-de-France."],
-    ...(pmr ? [["Accessible PMR", "Rampe d'accès arrière pour voyager dans son fauteuil roulant, sans transfert pénible."]] : []),
+    ...(pmr ? [["Mobilité réduite", "Fauteuil roulant pliant, déambulateur ou cannes rangés dans le grand coffre, proches à bord."]] : []),
   ];
 
   const services = [
     ["Aéroports & gares", "Roissy-CDG, Orly, Beauvais et toutes les gares parisiennes. Accueil avec pancarte nominative, suivi du vol.", "/services"],
     ["Hôtels & entreprises", "Séminaires, délégations, clients d'hôtels à Bezons, La Défense et Paris. Facture détaillée pour notes de frais.", "/contact#hotels"],
     ["Excursions", "Disneyland Paris, Château de Versailles, et longues distances partout en France sur devis.", "/services"],
-    ...(pmr ? [["Transport PMR", "Prise en charge sécurisée des personnes à mobilité réduite grâce à la rampe intégrée.", "/services"]] : []),
+    ...(pmr ? [["Transport PMR", "Prise en charge porte à porte des personnes à mobilité réduite pouvant s'installer sur un siège.", "/services"]] : []),
   ];
 
   const zones: [string, string[]][] = [
@@ -43,7 +43,7 @@ export default async function Home() {
     ["Que se passe-t-il si mon vol ou mon train a du retard ?", "Nous suivons votre vol ou votre train : l'heure de prise en charge s'adapte aux retards. Sur demande, nous vous attendons dans le hall avec une pancarte à votre nom."],
     ["Peut-on réserver à l'avance ?", "Oui, en ligne, par téléphone au " + SITE.phoneDisplay + " ou par WhatsApp. La réservation est confirmée par téléphone ou message."],
     ["Recevrai-je une facture ?", "Oui, une facture détaillée peut être envoyée par e-mail, pratique pour les notes de frais des entreprises et des hôtels."],
-    ...(pmr ? [["Le van est-il accessible en fauteuil roulant ?", "Oui, le van dispose d'une rampe d'accès arrière permettant de voyager dans son fauteuil roulant. Précisez-le lors de la réservation."] as [string, string]] : []),
+    ...(pmr ? [["Peut-on voyager avec un fauteuil roulant ?", "Le van n'est pas équipé pour voyager assis dans son fauteuil roulant. Si le passager peut s'installer sur un siège, son fauteuil pliant voyage dans le coffre. Précisez-le lors de la réservation."] as [string, string]] : []),
   ];
   const faqLd = {
     "@context": "https://schema.org",
@@ -153,7 +153,7 @@ export default async function Home() {
               à hydrogène : aucun bruit, aucune odeur, aucune émission polluante.
             </p>
             <ul className="mt-8 grid grid-cols-2 gap-y-3 text-sm text-ink-300">
-              {["Climatisation arrière", "Grand espace jambes", "Chargeurs smartphones", "Sièges modulables", "Vitres teintées", pmr ? "Rampe PMR" : "Siège enfant"].map((e) => (
+              {["Climatisation arrière", "Grand espace jambes", "Chargeurs smartphones", "Sièges modulables", "Vitres teintées", "Siège enfant"].map((e) => (
                 <li key={e} className="flex items-center gap-3"><span className="size-1.5 rounded-full bg-gold-500" />{e}</li>
               ))}
             </ul>

@@ -154,7 +154,7 @@ export function BookingForm({ tariffs, pmrEnabled, onlinePayment, hotel = false 
       <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-300">
         <label className="flex items-center gap-2"><input type="checkbox" name="nameBoard" className="size-4 accent-gold-400" /> Accueil pancarte nominative</label>
         <label className="flex items-center gap-2"><input type="checkbox" name="childSeat" className="size-4 accent-gold-400" /> Siège enfant</label>
-        {pmrEnabled && <label className="flex items-center gap-2"><input type="checkbox" name="pmr" className="size-4 accent-gold-400" /> Passager en fauteuil roulant (rampe)</label>}
+        {pmrEnabled && <label className="flex items-center gap-2"><input type="checkbox" name="pmr" className="size-4 accent-gold-400" /> Passager à mobilité réduite (fauteuil pliant)</label>}
       </div>
 
       <div className="mt-4">

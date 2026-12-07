@@ -17,7 +17,6 @@ export default async function Vehicule() {
     { src: "/images/van-avant.jpg", alt: "Van noir Peugeot e-Expert Hydrogen, vue avant trois-quarts", cls: "md:col-span-2 md:row-span-2" },
     { src: "/images/van-profil.jpg", alt: "Van vu de profil, vitres teintées", cls: "" },
     { src: "/images/badge-hydrogen.jpg", alt: "Badge e-Expert Hydrogen", cls: "" },
-    ...(s.features.pmrEnabled ? [{ src: "/images/van-rampe-pmr.jpg", alt: "Intérieur et rampe d'accès PMR", cls: "md:col-span-3 aspect-[16/7]" }] : []),
   ];
   const equip = [
     { icon: IconUsers, t: "7/8 places", d: "Sièges confortables, grand espace pour les jambes" },
@@ -27,7 +26,7 @@ export default async function Vehicule() {
     { icon: IconSeat, t: "Sièges modulables", d: "Configuration adaptée à votre groupe" },
     { icon: IconShield, t: "Vitres teintées", d: "Discrétion et intimité à bord" },
     { icon: IconLeaf, t: "Hydrogène", d: "Zéro émission : seule de la vapeur d'eau sort du véhicule" },
-    ...(s.features.pmrEnabled ? [{ icon: IconWheelchair, t: "Rampe PMR", d: "Accès fauteuil roulant par l'arrière" }] : []),
+    ...(s.features.pmrEnabled ? [{ icon: IconWheelchair, t: "Mobilité réduite", d: "Fauteuil roulant pliant transporté dans le coffre" }] : []),
   ];
   return (
     <>

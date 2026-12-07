@@ -100,7 +100,7 @@ export function Hero({ pmrEnabled }: { pmrEnabled: boolean }) {
           </div>
           {pmrEnabled && (
             <p className="reveal mt-5 text-xs text-ink-400" style={{ ["--rd" as string]: "1.2s" }}>
-              Véhicule équipé d&apos;une rampe d&apos;accès fauteuil roulant (PMR).
+              Personnes à mobilité réduite : fauteuil roulant pliant transporté dans le coffre.
             </p>
           )}
         </div>
