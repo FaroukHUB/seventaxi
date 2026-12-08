@@ -9,15 +9,15 @@ const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Seven Taxi – Taxi Van 7/8 places Paris, Bezons, La Défense | 24h/24",
-    template: "%s | Seven Taxi – Taxi Van 7/8 places",
+    default: "Seven Taxi – Taxi Van 7 places Paris, Bezons, La Défense | 24h/24",
+    template: "%s | Seven Taxi – Taxi Van 7 places",
   },
   description:
-    "Taxi van 7/8 places à Paris, Bezons et La Défense. Transferts aéroports Roissy CDG, Orly, Beauvais et gares pour groupes et familles avec bagages. Véhicule hydrogène zéro émission. 24h/24 – 07 64 32 64 32.",
+    "Taxi van 7 places à Paris, Bezons et La Défense. Transferts aéroports Roissy CDG, Orly, Beauvais et gares pour groupes et familles avec bagages. Van TPMR avec rampe pour fauteuil roulant. Véhicule hydrogène zéro émission. 24h/24 – 07 64 32 64 32.",
   keywords: [
-    "taxi van 7 places Paris", "taxi 8 places Paris", "taxi van Bezons", "taxi Bezons", "taxi Ermont",
-    "taxi Argenteuil", "taxi La Défense", "taxi La Défense 8 places", "taxi groupe Roissy CDG",
-    "taxi Roissy Charles de Gaulle", "taxi 8 places Orly", "taxi Orly Paris", "taxi Beauvais Paris",
+    "taxi van 7 places Paris", "taxi 7 places Paris", "van TPMR Paris", "taxi TPMR", "taxi rampe fauteuil roulant", "taxi van Bezons", "taxi Bezons", "taxi Ermont",
+    "taxi Argenteuil", "taxi La Défense", "taxi La Défense 7 places", "taxi groupe Roissy CDG",
+    "taxi Roissy Charles de Gaulle", "taxi 7 places Orly", "taxi Orly Paris", "taxi Beauvais Paris",
     "taxi gare de Lyon", "taxi gare du Nord", "taxi Disneyland Paris", "taxi Versailles",
     "navette aéroport groupe", "taxi familial bagages", "taxi hydrogène Paris",
     "taxi PMR Paris", "taxi PMR Bezons", "taxi fauteuil roulant Île-de-France", "taxi 24h/24 Val-d'Oise",

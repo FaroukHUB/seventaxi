@@ -28,7 +28,7 @@ export default async function Parametres() {
         <Section title="Options du site">
           <div className="grid gap-3 p-5 md:grid-cols-3">
             <T name="acceptingBookings" label="Réservations en ligne ouvertes" checked={s.features.acceptingBookings} hint="Décochez pendant vos congés." />
-            <T name="pmrEnabled" label="Afficher l'offre PMR" checked={s.features.pmrEnabled} hint="Mobilité réduite (fauteuil pliant dans le coffre) : blocs PMR sur tout le site." />
+            <T name="pmrEnabled" label="Afficher l'offre PMR" checked={s.features.pmrEnabled} hint="Van TPMR (rampe, ancrage 4 points) : blocs PMR sur tout le site." />
             <T name="onlinePaymentEnabled" label="Proposer le paiement en ligne" checked={s.features.onlinePaymentEnabled} hint="Option « paiement en ligne » dans le formulaire." />
           </div>
         </Section>

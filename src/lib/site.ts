@@ -1,6 +1,6 @@
 export const SITE = {
   name: "Seven Taxi",
-  tagline: "Votre van taxi parisien 7/8 places",
+  tagline: "Votre van taxi parisien 7 places",
   phoneDisplay: "07 64 32 64 32",
   phoneHref: "tel:+33764326432",
   whatsappNumber: "33764326432",

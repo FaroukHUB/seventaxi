@@ -11,7 +11,7 @@ export function Footer({ company }: { company: Settings["company"] }) {
           <div>
             <Logo variant="full" />
             <p className="mt-6 max-w-md text-sm leading-relaxed text-ink-400">
-              Taxi en van 7/8 places. Aéroports, gares, groupes, hôtels et entreprises à Paris,
+              Taxi en van 7 places. Aéroports, gares, groupes, hôtels et entreprises à Paris,
               Bezons, La Défense et en Île-de-France. Jour et nuit.
             </p>
           </div>

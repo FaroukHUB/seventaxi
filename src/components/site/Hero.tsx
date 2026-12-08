@@ -25,13 +25,13 @@ export function Hero({ pmrEnabled }: { pmrEnabled: boolean }) {
   }, []);
 
   const facts = [
-    ["7/8", "passagers"],
-    ["8", "valises"],
+    ["7", "passagers"],
+    ["1+5", "fauteuil + passagers"],
     ["0", "émission"],
     ["24/7", "disponible"],
   ];
 
-  const title: [string, boolean][] = [["Votre", false], ["taxi", false], ["van", false], ["7/8", true], ["places", true], ["à", false], ["Paris", false]];
+  const title: [string, boolean][] = [["Votre", false], ["taxi", false], ["van", false], ["7", true], ["places", true], ["à", false], ["Paris", false]];
 
   return (
     <>
@@ -43,7 +43,7 @@ export function Hero({ pmrEnabled }: { pmrEnabled: boolean }) {
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src="/images/logo.png" alt="" className="curtain-logo" />
     </div>
-    <section ref={ref} className="hero-scene theme-dark relative isolate flex min-h-[100svh] flex-col overflow-hidden" aria-label="Seven Taxi, van taxi 7/8 places à Paris">
+    <section ref={ref} className="hero-scene theme-dark relative isolate flex min-h-[100svh] flex-col overflow-hidden" aria-label="Seven Taxi, van taxi 7 places à Paris">
       {/* Photo : le van dans une rue de Paris, la nuit */}
       <div className="hero-photo pointer-events-none absolute inset-x-0 top-[68px] -z-10 md:inset-auto md:right-0 md:top-1/2 md:w-[74%] md:-translate-y-1/2" aria-hidden>
         <div className="hero-photo-inner"><div className="van-arrive relative aspect-[16/10] overflow-hidden md:aspect-[16/9]">
@@ -99,9 +99,14 @@ export function Hero({ pmrEnabled }: { pmrEnabled: boolean }) {
             </a>
           </div>
           {pmrEnabled && (
-            <p className="reveal mt-5 text-xs text-ink-400" style={{ ["--rd" as string]: "1.2s" }}>
-              Personnes à mobilité réduite : fauteuil roulant pliant transporté dans le coffre.
-            </p>
+            <div className="reveal mt-6 max-w-xl border-l-2 border-gold-500 bg-ink-950/60 px-4 py-3 text-sm leading-relaxed text-ink-300 backdrop-blur-sm" style={{ ["--rd" as string]: "1.2s" }}>
+              <p className="font-semibold text-white">Van accessible fauteuil roulant (TPMR)</p>
+              <p className="mt-1">
+                Rampe d&apos;accès arrière antidérapante, plancher surbaissé, ancrage homologué 4 points et ceinture dédiée.
+                1 fauteuil roulant (manuel ou électrique) + 5 passagers, ou 7 passagers sans fauteuil.
+                Gares, aéroports (Roissy-CDG, Orly) et rendez-vous médicaux à Paris.
+              </p>
+            </div>
           )}
         </div>
       </div>

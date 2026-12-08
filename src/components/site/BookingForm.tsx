@@ -123,7 +123,7 @@ export function BookingForm({ tariffs, pmrEnabled, onlinePayment, hotel = false 
           <div>
             <label className="label" htmlFor="passengers">Passagers</label>
             <select id="passengers" name="passengers" className="field" value={passengers} onChange={(e) => setPassengers(Number(e.target.value))}>
-              {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <option key={n} value={n}>{n}</option>)}
+              {[1, 2, 3, 4, 5, 6, 7].map((n) => <option key={n} value={n}>{n}</option>)}
             </select>
           </div>
           <div>
@@ -154,7 +154,7 @@ export function BookingForm({ tariffs, pmrEnabled, onlinePayment, hotel = false 
       <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-300">
         <label className="flex items-center gap-2"><input type="checkbox" name="nameBoard" className="size-4 accent-gold-400" /> Accueil pancarte nominative</label>
         <label className="flex items-center gap-2"><input type="checkbox" name="childSeat" className="size-4 accent-gold-400" /> Siège enfant</label>
-        {pmrEnabled && <label className="flex items-center gap-2"><input type="checkbox" name="pmr" className="size-4 accent-gold-400" /> Passager à mobilité réduite (fauteuil pliant)</label>}
+        {pmrEnabled && <label className="flex items-center gap-2"><input type="checkbox" name="pmr" className="size-4 accent-gold-400" /> Passager en fauteuil roulant (van TPMR, 1 fauteuil + 5 passagers max)</label>}
       </div>
 
       <div className="mt-4">

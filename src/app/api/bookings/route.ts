@@ -11,7 +11,7 @@ const schema = z.object({
   dropoff: z.string().trim().min(2).max(200),
   date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   time: z.string().regex(/^\d{2}:\d{2}$/),
-  passengers: z.coerce.number().int().min(1).max(8),
+  passengers: z.coerce.number().int().min(1).max(7),
   luggage: z.coerce.number().int().min(0).max(20).default(0),
   flightNumber: z.string().trim().max(30).optional(),
   name: z.string().trim().min(2).max(100),
@@ -44,6 +44,9 @@ export async function POST(req: Request) {
     return NextResponse.json({ error: "Formulaire incomplet ou invalide" }, { status: 400 });
   const d = parsed.data;
   if (d.website) return NextResponse.json({ ref: "OK" }); // robot
+
+  if ((d.pmr === "on" || d.pmr === true || d.pmr === "true") && d.passengers > 6)
+    return NextResponse.json({ error: "Avec un fauteuil roulant : 1 passager en fauteuil + 5 accompagnants maximum (6 personnes)" }, { status: 400 });
 
   const settings = await getSettings();
   if (!settings.features.acceptingBookings)

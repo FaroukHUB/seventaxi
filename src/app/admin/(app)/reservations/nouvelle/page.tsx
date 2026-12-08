@@ -21,7 +21,7 @@ export default function NewBooking() {
           <div><label className="label">Heure *</label><input type="time" name="time" required defaultValue={now.hm} className="field-sm" /></div>
         </div>
         <div className="grid grid-cols-3 gap-3">
-          <div><label className="label">Pax</label><input type="number" name="passengers" min={1} max={8} defaultValue={1} className="field-sm" /></div>
+          <div><label className="label">Pax</label><input type="number" name="passengers" min={1} max={7} defaultValue={1} className="field-sm" /></div>
           <div><label className="label">Bagages</label><input type="number" name="luggage" min={0} defaultValue={0} className="field-sm" /></div>
           <div><label className="label">Prix €</label><input name="price" inputMode="decimal" placeholder="auto" className="field-sm" /></div>
         </div>

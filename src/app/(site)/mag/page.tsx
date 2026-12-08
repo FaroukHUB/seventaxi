@@ -10,7 +10,7 @@ import { IconArrow } from "@/components/icons";
 export const metadata: Metadata = {
   title: "Le Mag – Que faire à Paris, aéroports, excursions",
   description:
-    "Idées de sorties à Paris le week-end, conseils pour les aéroports Roissy-CDG et Orly, excursions à Disneyland et Versailles : le magazine de Seven Taxi, taxi van 7/8 places.",
+    "Idées de sorties à Paris le week-end, conseils pour les aéroports Roissy-CDG et Orly, excursions à Disneyland et Versailles : le magazine de Seven Taxi, taxi van 7 places.",
   alternates: { canonical: "/mag" },
 };
 export const dynamic = "force-dynamic";

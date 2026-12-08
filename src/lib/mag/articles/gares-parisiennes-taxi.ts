@@ -141,7 +141,7 @@ export const article: MagArticle = {
           ["Bagages volumineux", "Escaliers, couloirs, rames bondées aux heures de pointe", "Bagages chargés au coffre, porte à porte"],
           ["Groupe de 5 à 8 personnes", "Risque de se séparer dans la foule", "Tout le groupe dans un seul véhicule"],
           ["Enfants, poussette", "Portage dans les escaliers", "Siège enfant sur demande à la réservation"],
-          ["Fauteuil roulant", "Accessibilité variable selon les stations", "Fauteuil pliable dans le coffre, à signaler à la réservation"],
+          ["Fauteuil roulant", "Accessibilité variable selon les stations", "Transport PMR possible, à signaler à la réservation"],
           ["Coût", "Prix d'un titre de transport par personne (voir site officiel)", "Au compteur, estimation à la réservation"],
         ],
       },
@@ -174,7 +174,7 @@ export const article: MagArticle = {
         "Groupes de 5 à 8 personnes : un seul véhicule, un seul trajet.",
         "Voyageurs d'affaires : liaison gare – La Défense ou gare – hôtel.",
         "Départs au ski : housses de skis et gros sacs, à préciser à la réservation.",
-        "Personnes à mobilité réduite pouvant s'installer sur un siège : fauteuil pliable rangé dans le coffre, à signaler à la réservation.",
+        "Personnes en fauteuil roulant : transport PMR, à signaler à la réservation.",
       ],
     },
     {
@@ -250,7 +250,7 @@ export const article: MagArticle = {
     ["Existe-t-il un taxi 7 ou 8 places pour aller à la gare en famille ?", "Oui, le taxi van de Seven Taxi accueille jusqu'à 7 ou 8 passagers selon la configuration, avec leurs bagages. Indiquez à la réservation le nombre de personnes, de valises et les sièges enfants nécessaires."],
     ["Le chauffeur attend-il si mon train est en retard ?", "Oui : en nous donnant votre numéro de train, nous suivons son horaire et vous attendons même en cas de retard. Gardez votre téléphone joignable pour faciliter la prise en charge."],
     ["Peut-on réserver un taxi pour la gare depuis Bezons, Argenteuil ou Ermont ?", "Oui, Seven Taxi est basé autour de Bezons et Ermont, dans le Val-d'Oise, et dessert toutes les gares parisiennes. Réservez en ligne sur seventaxi.fr ou au 07 64 32 64 32."],
-    ["Un taxi peut-il transporter une personne en fauteuil roulant jusqu'à la gare ?", "Oui, si la personne peut s'installer sur un siège : le passager s'installe sur un siège et son fauteuil, s'il est pliable, voyage dans le coffre. Le van n'est pas équipé pour voyager assis dans son fauteuil. Signalez-le à la réservation. Pour l'assistance en gare et à bord du train, renseignez-vous auprès de l'opérateur ferroviaire."],
+    ["Un taxi peut-il transporter une personne en fauteuil roulant jusqu'à la gare ?", "Oui, le transport PMR est possible avec notre véhicule, à condition de le signaler à la réservation. Pour l'assistance en gare et à bord du train, renseignez-vous auprès de l'opérateur ferroviaire."],
     ["Faut-il arriver longtemps à l'avance pour un TGV ?", "Comptez au moins 30 minutes avant le départ, davantage en groupe ou avec beaucoup de bagages. Le numéro de voie est affiché peu avant le départ et l'accès au quai ferme quelques minutes avant."],
   ],
   sources: [

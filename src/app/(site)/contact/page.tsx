@@ -8,7 +8,7 @@ import { IconBuilding, IconMail, IconPhone, IconWhatsApp } from "@/components/ic
 
 export const metadata: Metadata = {
   title: "Contact & réservation hôtels – Taxi van Bezons, La Défense, Paris",
-  description: "Contactez Seven Taxi : 07 64 32 64 32, WhatsApp, formulaire. Espace dédié aux réceptionnistes d'hôtels et entreprises pour réserver en priorité un taxi 8 places.",
+  description: "Contactez Seven Taxi : 07 64 32 64 32, WhatsApp, formulaire. Espace dédié aux réceptionnistes d'hôtels et entreprises pour réserver en priorité un taxi 7 places.",
   alternates: { canonical: "/contact" },
 };
 export const dynamic = "force-dynamic";

@@ -9,7 +9,7 @@ import { IconBuilding, IconCastle, IconCheck, IconPhone, IconPlane, IconWheelcha
 export const metadata: Metadata = {
   title: "Services – Transferts aéroports, groupes, hôtels, excursions",
   description:
-    "Taxi groupe Roissy CDG, Orly, Beauvais et gares parisiennes en van 7/8 places. Partenariats hôtels et entreprises à Bezons, La Défense, Paris. Excursions Disneyland, Versailles. Transport PMR.",
+    "Taxi groupe Roissy CDG, Orly, Beauvais et gares parisiennes en van 7 places. Partenariats hôtels et entreprises à Bezons, La Défense, Paris. Excursions Disneyland, Versailles. Transport PMR.",
   alternates: { canonical: "/services" },
 };
 export const dynamic = "force-dynamic";
@@ -22,7 +22,7 @@ export default async function Services() {
       title: "Transferts aéroports & gares",
       sub: "Spécial groupes & bagages",
       text: "Roissy-Charles de Gaulle, Orly, Beauvais et toutes les gares parisiennes (Nord, Est, Lyon, Montparnasse, Saint-Lazare, Austerlitz). Plus besoin de commander deux voitures : tout le groupe et les valises voyagent ensemble.",
-      points: ["Accueil avec pancarte nominative", "Suivi du vol ou du train en temps réel", "Jusqu'à 7 ou 8 valises", "Forfaits officiels aéroports Paris"],
+      points: ["Accueil avec pancarte nominative", "Suivi du vol ou du train en temps réel", "Espace généreux pour les bagages", "Forfaits officiels aéroports Paris"],
     },
     {
       icon: IconBuilding,
@@ -43,15 +43,15 @@ export default async function Services() {
           icon: IconWheelchair,
           title: "Transport PMR",
           sub: "Personnes à mobilité réduite",
-          text: "Pour les personnes à mobilité réduite pouvant s'installer sur un siège : le fauteuil roulant pliant, le déambulateur ou les cannes voyagent dans le grand coffre, et les proches restent à bord. Précisez vos besoins à la réservation.",
-          points: ["Fauteuil pliant dans le coffre", "Porte à porte", "Accompagnants à bord", "Rendez-vous médicaux, gares, aéroports"],
+          text: "Van spécialement aménagé pour le Transport de Personnes à Mobilité Réduite (TPMR). Grâce au plancher surbaissé et à la rampe d'accès antidérapante, l'embarquement en fauteuil roulant (manuel ou électrique) se fait directement par l'arrière, en douceur. Le fauteuil est maintenu par un système d'ancrage homologué 4 points, avec une ceinture de sécurité dédiée. Capacité : 1 passager en fauteuil roulant + jusqu'à 5 accompagnants, ou jusqu'à 7 passagers assis sans fauteuil.",
+          points: ["Rampe arrière antidérapante et plancher surbaissé", "Ancrage homologué 4 points + ceinture dédiée", "Fauteuil manuel ou électrique", "1 fauteuil + 5 accompagnants", "Gares, aéroports (Roissy-CDG, Orly), rendez-vous médicaux"],
         }]
       : []),
   ];
 
   return (
     <>
-      <PageHeader kicker="Nos services" title="Un van 7/8 places pour chaque trajet" text="Aéroports, gares, groupes, hôtels, entreprises et excursions — à Paris, Bezons, La Défense et dans toute l'Île-de-France, 24h/24." />
+      <PageHeader kicker="Nos services" title="Un van 7 places pour chaque trajet" text="Aéroports, gares, groupes, hôtels, entreprises et excursions — à Paris, Bezons, La Défense et dans toute l'Île-de-France, 24h/24." />
       <section className="mx-auto max-w-7xl space-y-6 px-4 py-16 sm:px-6">
         {blocks.map((b, i) => (
           <article key={b.title} className="in-view card grid gap-8 p-6 sm:p-10 lg:grid-cols-[auto_1fr_1fr]">
@@ -68,6 +68,11 @@ export default async function Services() {
                 </li>
               ))}
             </ul>
+            {i === 3 && (
+              <div className="relative aspect-[16/9] overflow-hidden lg:col-span-3">
+                <Image src="/images/van-rampe-pmr.jpg" alt="Rampe d'accès arrière du van TPMR pour fauteuil roulant" fill sizes="100vw" className="object-cover" />
+              </div>
+            )}
           </article>
         ))}
         <div className="flex flex-col items-center gap-3 pt-6 text-center sm:flex-row sm:justify-center">

@@ -203,7 +203,7 @@ export default async function Article({ params }: { params: Promise<{ slug: stri
           </section>
 
           <aside className="theme-gold mt-14 rounded-2xl p-7 sm:p-9">
-            <p className="font-display text-2xl leading-snug">Besoin d&apos;un van 7/8 places pour ce trajet ?</p>
+            <p className="font-display text-2xl leading-snug">Besoin d&apos;un van 7 places pour ce trajet ?</p>
             <p className="mt-2 text-sm">Réservation 24h/24 par téléphone, WhatsApp ou en ligne.</p>
             <div className="mt-5 flex flex-col gap-3 sm:flex-row">
               <a href={SITE.phoneHref} className="btn rounded-full bg-ink-950 text-[#ead39a] hover:bg-ink-800"><IconPhone size={16} /> {SITE.phoneDisplay}</a>

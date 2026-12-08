@@ -27,7 +27,7 @@ export default async function Page() {
         <h2>5. Attente et retards</h2>
         <p>Pour les arrivées en aéroport ou en gare, le vol ou le train est suivi et l&apos;heure de prise en charge adaptée. L&apos;attente est facturée selon le tarif réglementé.</p>
         <h2>6. Bagages et passagers</h2>
-        <p>Le véhicule accepte jusqu&apos;à 8 passagers selon configuration. Le client indique le nombre de passagers et de bagages à la réservation ; le chauffeur peut refuser un chargement excédant la capacité du véhicule. Les enfants voyagent avec un dispositif de retenue adapté (siège enfant sur demande).</p>
+        <p>Le véhicule accepte jusqu&apos;à 7 passagers assis (hors chauffeur), ou 1 passager en fauteuil roulant et jusqu&apos;à 5 accompagnants. Le client indique le nombre de passagers et de bagages à la réservation ; le chauffeur peut refuser un chargement excédant la capacité du véhicule. Les enfants voyagent avec un dispositif de retenue adapté (siège enfant sur demande).</p>
         <h2>7. Droit de rétractation</h2>
         <p>Conformément à l&apos;article L.221-28 du Code de la consommation, le droit de rétractation ne s&apos;applique pas aux prestations de transport de passagers fournies à une date déterminée.</p>
         <h2>8. Réclamations et litiges</h2>

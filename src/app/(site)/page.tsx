@@ -16,18 +16,18 @@ export default async function Home() {
   const pmr = s.features.pmrEnabled;
 
   const atouts = [
-    ["Grande capacité", "Jusqu'à 7 ou 8 passagers et autant de valises. Groupes, familles, collègues : tout le monde voyage ensemble."],
+    ["Grande capacité", "Jusqu'à 7 passagers avec leurs bagages. Groupes, familles, collègues : tout le monde voyage ensemble."],
     ["Zéro émission", "Peugeot e-Expert Hydrogen récent, silencieux, spacieux et climatisé. Il ne rejette que de la vapeur d'eau."],
     ["Paiement libre", "En ligne lors de la réservation, ou à bord : carte bancaire, sans contact, Apple Pay, espèces."],
     ["Voies réservées", "Couloirs de bus et voies taxis : nous contournons les bouchons d'Île-de-France."],
-    ...(pmr ? [["Mobilité réduite", "Fauteuil roulant pliant, déambulateur ou cannes rangés dans le grand coffre, proches à bord."]] : []),
+    ...(pmr ? [["Accessible PMR", "Van TPMR : rampe arrière, plancher surbaissé, ancrage homologué 4 points. 1 fauteuil roulant + 5 accompagnants."]] : []),
   ];
 
   const services = [
     ["Aéroports & gares", "Roissy-CDG, Orly, Beauvais et toutes les gares parisiennes. Accueil avec pancarte nominative, suivi du vol.", "/services"],
     ["Hôtels & entreprises", "Séminaires, délégations, clients d'hôtels à Bezons, La Défense et Paris. Facture détaillée pour notes de frais.", "/contact#hotels"],
     ["Excursions", "Disneyland Paris, Château de Versailles, et longues distances partout en France sur devis.", "/services"],
-    ...(pmr ? [["Transport PMR", "Prise en charge porte à porte des personnes à mobilité réduite pouvant s'installer sur un siège.", "/services"]] : []),
+    ...(pmr ? [["Transport PMR", "Fauteuil manuel ou électrique : rampe d'accès arrière, ancrage homologué 4 points et ceinture dédiée.", "/services"]] : []),
   ];
 
   const zones: [string, string[]][] = [
@@ -37,13 +37,13 @@ export default async function Home() {
   ];
 
   const faq: [string, string][] = [
-    ["Combien de passagers peut-on transporter ?", "Le van accueille jusqu'à 7 ou 8 passagers selon la configuration des sièges, avec leurs valises. Indiquez le nombre de personnes et de bagages lors de la réservation."],
+    ["Combien de passagers peut-on transporter ?", "Le van accueille jusqu'à 7 passagers assis (hors chauffeur), ou 1 passager en fauteuil roulant + 5 accompagnants. Indiquez le nombre de personnes et de bagages lors de la réservation."],
     ["Quel est le prix d'un taxi vers Roissy-CDG ou Orly ?", `Les trajets entre Paris et les aéroports sont des forfaits officiels : ${eur(s.tariffs.cdgRiveDroite)} entre Roissy-CDG et Paris rive droite, ${eur(s.tariffs.cdgRiveGauche)} rive gauche, ${eur(s.tariffs.orlyRiveGauche)} entre Orly et Paris rive gauche, ${eur(s.tariffs.orlyRiveDroite)} rive droite. Supplément de ${eur(s.tariffs.extraPassenger)} par passager à partir du 5e.`],
     ["Comment payer la course ?", s.features.onlinePaymentEnabled ? "En ligne au moment de la réservation, ou à bord : carte bancaire, sans contact, Apple Pay ou espèces." : "À bord : carte bancaire, sans contact, Apple Pay ou espèces."],
     ["Que se passe-t-il si mon vol ou mon train a du retard ?", "Nous suivons votre vol ou votre train : l'heure de prise en charge s'adapte aux retards. Sur demande, nous vous attendons dans le hall avec une pancarte à votre nom."],
     ["Peut-on réserver à l'avance ?", "Oui, en ligne, par téléphone au " + SITE.phoneDisplay + " ou par WhatsApp. La réservation est confirmée par téléphone ou message."],
     ["Recevrai-je une facture ?", "Oui, une facture détaillée peut être envoyée par e-mail, pratique pour les notes de frais des entreprises et des hôtels."],
-    ...(pmr ? [["Peut-on voyager avec un fauteuil roulant ?", "Le van n'est pas équipé pour voyager assis dans son fauteuil roulant. Si le passager peut s'installer sur un siège, son fauteuil pliant voyage dans le coffre. Précisez-le lors de la réservation."] as [string, string]] : []),
+    ...(pmr ? [["Le van est-il accessible en fauteuil roulant ?", "Oui. C'est un van TPMR : rampe d'accès arrière antidérapante, plancher surbaissé, ancrage homologué 4 points et ceinture dédiée. Il accueille 1 passager en fauteuil roulant (manuel ou électrique) + jusqu'à 5 accompagnants. Précisez-le lors de la réservation."] as [string, string]] : []),
   ];
   const faqLd = {
     "@context": "https://schema.org",
@@ -153,7 +153,7 @@ export default async function Home() {
               à hydrogène : aucun bruit, aucune odeur, aucune émission polluante.
             </p>
             <ul className="mt-8 grid grid-cols-2 gap-y-3 text-sm text-ink-300">
-              {["Climatisation arrière", "Grand espace jambes", "Chargeurs smartphones", "Sièges modulables", "Vitres teintées", "Siège enfant"].map((e) => (
+              {["Climatisation multizone", "Vitres teintées", "Portes latérales coulissantes", "Plancher surbaissé", "Espace bagages", pmr ? "Rampe TPMR" : "Siège enfant"].map((e) => (
                 <li key={e} className="flex items-center gap-3"><span className="size-1.5 rounded-full bg-gold-500" />{e}</li>
               ))}
             </ul>
