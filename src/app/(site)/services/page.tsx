@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { LANDING } from "@/lib/landing";
 import { PageHeader } from "@/components/site/PageHeader";
 import { getSettings } from "@/lib/settings";
 import { SITE } from "@/lib/site";
@@ -75,6 +76,18 @@ export default async function Services() {
             )}
           </article>
         ))}
+        <div className="in-view card p-6 sm:p-10">
+          <h2 className="font-display text-3xl text-white">Nos trajets en détail</h2>
+          <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {LANDING.filter((p) => !p.pmrOnly || s.features.pmrEnabled).map((p) => (
+              <li key={p.slug}>
+                <Link href={`/taxi/${p.slug}`} className="flex items-center justify-between gap-3 border-b border-ink-700 py-3 text-ink-300 hover:text-gold-400">
+                  {p.menuLabel} <span aria-hidden>→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
         <div className="flex flex-col items-center gap-3 pt-6 text-center sm:flex-row sm:justify-center">
           <a href={SITE.phoneHref} className="btn-call"><IconPhone size={18} /> {SITE.phoneDisplay}</a>
           <Link href="/#reserver" className="btn-primary">Réserver en ligne</Link>

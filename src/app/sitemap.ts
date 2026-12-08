@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { SITE } from "@/lib/site";
 import { MAG } from "@/lib/mag";
+import { LANDING } from "@/lib/landing";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = ["", "/services", "/vehicule", "/tarifs", "/contact", "/mag", "/cgv", "/mentions-legales", "/confidentialite"];
@@ -9,6 +10,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE.url}${p}`,
       changeFrequency: "monthly" as const,
       priority: p === "" ? 1 : p.length < 12 ? 0.8 : 0.3,
+    })),
+    ...LANDING.map((p) => ({
+      url: `${SITE.url}/taxi/${p.slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
     })),
     ...MAG.map((a) => ({
       url: `${SITE.url}/mag/${a.slug}`,

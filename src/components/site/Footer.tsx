@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { NAV, SITE, whatsappLink } from "@/lib/site";
+import { LANDING } from "@/lib/landing";
 import type { Settings } from "@/lib/settings";
 import { Logo } from "./Logo";
 
@@ -20,10 +21,15 @@ export function Footer({ company }: { company: Settings["company"] }) {
             <span className="mt-1 block font-display text-4xl text-gold-400 transition-colors group-hover:text-gold-300 sm:text-5xl">{SITE.phoneDisplay}</span>
           </a>
         </div>
-        <div className="grid gap-8 pt-10 text-sm sm:grid-cols-3">
+        <div className="grid gap-8 pt-10 text-sm sm:grid-cols-2 lg:grid-cols-4">
           <ul className="space-y-2">
             {NAV.map((n) => (
               <li key={n.href}><Link href={n.href} className="text-ink-300 hover:text-gold-300">{n.label}</Link></li>
+            ))}
+          </ul>
+          <ul className="space-y-2 text-ink-300">
+            {LANDING.map((p) => (
+              <li key={p.slug}><Link href={`/taxi/${p.slug}`} className="hover:text-gold-300">{p.menuLabel}</Link></li>
             ))}
           </ul>
           <ul className="space-y-2 text-ink-300">
