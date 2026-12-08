@@ -10,15 +10,15 @@ export const article: MagArticle = {
   category: "Pratique",
   title: "Taxi groupe La Défense et Bezons : séminaires, hôtels, aéroports",
   description:
-    "Taxi van 7/8 places à La Défense et Bezons : transports, transferts aéroport et gare, séminaires, hôtels, facturation entreprise, PMR et conseils pour réserver.",
+    "Taxi van 7 places à La Défense et Bezons : transports, transferts aéroport et gare, séminaires, hôtels, facturation entreprise, PMR et conseils pour réserver.",
   intro:
-    "La Défense, premier quartier d'affaires d'Europe, et Bezons, sa voisine du Val-d'Oise reliée par le tramway T2, accueillent chaque jour des séminaires, des délégations, des équipes en déplacement et des clients d'hôtels. Dès que l'on voyage à plusieurs, avec des valises, des horaires de vol serrés ou du matériel, la question du transport devient vite un casse-tête. Ce guide fait le point sur les lignes de transports en commun, les trajets vers les aéroports et les gares, l'organisation d'un transport de groupe et les informations utiles pour réserver un taxi van 7/8 places à La Défense ou à Bezons.",
+    "La Défense, premier quartier d'affaires d'Europe, et Bezons, sa voisine du Val-d'Oise reliée par le tramway T2, accueillent chaque jour des séminaires, des délégations, des équipes en déplacement et des clients d'hôtels. Dès que l'on voyage à plusieurs, avec des valises, des horaires de vol serrés ou du matériel, la question du transport devient vite un casse-tête. Ce guide fait le point sur les lignes de transports en commun, les trajets vers les aéroports et les gares, l'organisation d'un transport de groupe et les informations utiles pour réserver un taxi van 7 places à La Défense ou à Bezons.",
   image: "/images/mag/la-defense.jpg",
   imageAlt: "Quartier d'affaires de La Défense avec la Grande Arche et les tours",
   readingMinutes: 16,
   publishedAt: "2026-12-07",
   keywords: [
-    "taxi La Défense 8 places",
+    "taxi La Défense 7 places",
     "taxi van La Défense",
     "taxi van Bezons",
     "taxi Bezons aéroport",
@@ -40,10 +40,10 @@ export const article: MagArticle = {
   essentials: [
     "Le tramway T2 relie Bezons (Pont de Bezons) à La Défense, puis continue vers Issy et la Porte de Versailles.",
     "La Défense est desservie par le RER A, le RER E, la ligne 1 du métro, le T2 et les Transilien L et U.",
-    "Pour une délégation avec bagages, un taxi van 7/8 places évite de commander plusieurs voitures et garde le groupe ensemble.",
+    "Pour une délégation avec bagages, un taxi van 7 places évite de commander plusieurs voitures et garde le groupe ensemble.",
     "Les forfaits aéroport concernent Paris intra-muros : depuis La Défense ou Bezons, le prix est donné sur estimation à la réservation.",
     "Facture détaillée par course ou facture mensuelle regroupée pour les hôtels et entreprises partenaires.",
-    "Transport de personnes en fauteuil roulant (PMR) possible : précisez-le dès la réservation.",
+    "Transport PMR : 1 passager en fauteuil roulant et jusqu'à 5 accompagnants, précisez-le dès la réservation.",
     "Paiement en ligne ou à bord ; réservation au 07 64 32 64 32 ou sur seventaxi.fr.",
   ],
   sections: [
@@ -52,7 +52,7 @@ export const article: MagArticle = {
       paragraphs: [
         "Le quartier d'affaires de La Défense s'étend principalement sur les communes de Puteaux, Courbevoie et Nanterre, dans les Hauts-de-Seine. Autour de la Grande Arche et du parvis se concentrent des sièges sociaux, des tours de bureaux, des centres de congrès comme le CNIT, des hôtels, un grand centre commercial et, côté Nanterre, la salle Paris La Défense Arena qui accueille concerts et grands événements. Le quartier vit au rythme des réunions, des salons et des déplacements professionnels, du lundi matin au vendredi soir.",
         "Bezons, de l'autre côté de la Seine, est une commune du Val-d'Oise située à quelques kilomètres seulement de La Défense. Elle est reliée au quartier d'affaires par le tramway T2, dont le terminus nord se trouve au Pont de Bezons, et par la route. Bezons accueille elle aussi des entreprises, des hôtels et des résidences, souvent choisis par des équipes qui travaillent à La Défense ou qui ont besoin d'un accès rapide aux grands axes routiers de l'ouest francilien.",
-        "Pour un organisateur de séminaire, une réception d'hôtel ou un service voyages, ces deux pôles fonctionnent donc ensemble : on dort à Bezons ou à La Défense, on travaille sur le parvis, on part de Roissy-Charles-de-Gaulle ou d'Orly, on arrive en gare Saint-Lazare ou à la gare du Nord. C'est précisément sur ces trajets que le taxi van 7/8 places de Seven Taxi, basé entre Bezons et Ermont, intervient au quotidien.",
+        "Pour un organisateur de séminaire, une réception d'hôtel ou un service voyages, ces deux pôles fonctionnent donc ensemble : on dort à Bezons ou à La Défense, on travaille sur le parvis, on part de Roissy-Charles-de-Gaulle ou d'Orly, on arrive en gare Saint-Lazare ou à la gare du Nord. C'est précisément sur ces trajets que le taxi van 7 places de Seven Taxi, basé entre Bezons et Ermont, intervient au quotidien.",
       ],
       links: [PARIS_LA_DEFENSE, VILLE_BEZONS],
     },
@@ -90,10 +90,10 @@ export const article: MagArticle = {
       ],
     },
     {
-      title: "Pourquoi un taxi van 7/8 places pour un groupe",
+      title: "Pourquoi un taxi van 7 places pour un groupe",
       paragraphs: [
         "Une berline classique transporte quatre passagers et un nombre limité de valises. Dès que le groupe compte cinq personnes ou plus, ou que chacun voyage avec une grande valise, il faut habituellement commander deux voitures. Les arrivées se décalent, l'un des véhicules se retrouve en retard, et le groupe se reforme difficilement à l'arrivée, surtout devant un terminal d'aéroport.",
-        "Le taxi van de Seven Taxi transporte jusqu'à 7 ou 8 passagers selon la configuration, avec leurs bagages. Pour une équipe commerciale, des collaborateurs venus de l'étranger, des intervenants d'un séminaire ou une famille de clients d'hôtel, c'est un seul véhicule, un seul chauffeur, un seul point de rendez-vous et une seule facture.",
+        "Le taxi van de Seven Taxi transporte jusqu'à 7 passagers, avec leurs bagages. Pour une équipe commerciale, des collaborateurs venus de l'étranger, des intervenants d'un séminaire ou une famille de clients d'hôtel, c'est un seul véhicule, un seul chauffeur, un seul point de rendez-vous et une seule facture.",
         "Le grand coffre est aussi un atout pour le matériel professionnel : kakémonos, valises d'échantillons, écrans portables ou cartons de documentation pour un salon. Précisez simplement le volume à l'avance pour que nous vérifiions que tout tient avec les passagers.",
       ],
       image: { src: "/images/mag/equipe-affaires.jpg", alt: "Hall d'une tour de bureaux avec des valises à roulettes", caption: "Séminaires et délégations : un seul véhicule pour toute l'équipe (image d'illustration)." },
@@ -112,7 +112,7 @@ export const article: MagArticle = {
       ],
       table: {
         caption: "Groupe d'environ 6 personnes avec bagages",
-        head: ["Critère", "Taxi van 7/8 places", "Deux taxis classiques", "Transports en commun"],
+        head: ["Critère", "Taxi van 7 places", "Deux taxis classiques", "Transports en commun"],
         rows: [
           ["Nombre de véhicules", "Un seul", "Deux, à coordonner", "Aucun, mais plusieurs correspondances possibles"],
           ["Bagages", "Coffre adapté au groupe", "Répartis entre deux coffres", "Portés par chacun, escaliers et couloirs"],
@@ -188,7 +188,7 @@ export const article: MagArticle = {
     {
       title: "Pour les hôtels de La Défense et de Bezons",
       paragraphs: [
-        "Les réceptions d'hôtels reçoivent chaque jour des demandes de taxi pour l'aéroport, souvent de la part de familles ou de petits groupes avec beaucoup de bagages. Disposer d'un contact pour un taxi van 7/8 places permet de répondre à ces demandes sans devoir commander deux véhicules.",
+        "Les réceptions d'hôtels reçoivent chaque jour des demandes de taxi pour l'aéroport, souvent de la part de familles ou de petits groupes avec beaucoup de bagages. Disposer d'un contact pour un taxi van 7 places permet de répondre à ces demandes sans devoir commander deux véhicules.",
         "La réception peut réserver au nom du client, recevoir la confirmation et transmettre les informations utiles. Le paiement se fait en ligne ou à bord, et une facture détaillée peut être envoyée pour chaque course.",
       ],
       list: [
@@ -235,14 +235,14 @@ export const article: MagArticle = {
       ],
       tips: [
         "Pour les sièges enfants, indiquez l'âge et le poids approximatif des enfants afin que nous vous confirmions la solution adaptée.",
-        "Pour un groupe de plus de 8 personnes, signalez-le : nous vous indiquerons comment organiser le trajet.",
+        "Pour un groupe de plus de 7 personnes, signalez-le : nous vous indiquerons comment organiser le trajet.",
       ],
     },
     {
       title: "Transport PMR : voyageurs en fauteuil roulant",
       paragraphs: [
-        "Seven Taxi propose le transport de personnes à mobilité réduite, y compris en fauteuil roulant. C'est utile pour un collaborateur, un intervenant ou un client d'hôtel qui doit rejoindre un aéroport, une gare ou un rendez-vous à La Défense, souvent avec des accompagnants qui peuvent voyager dans le même véhicule.",
-        "Pour que tout se passe bien, précisez lors de la réservation le type de fauteuil (manuel ou électrique), si la personne peut ou non effectuer un transfert sur un siège, et le nombre d'accompagnants. Nous vous confirmons alors la faisabilité et l'organisation du trajet.",
+        "Seven Taxi propose le transport de personnes à mobilité réduite, y compris en fauteuil roulant. C'est utile pour un collaborateur, un intervenant ou un client d'hôtel qui doit rejoindre un aéroport, une gare ou un rendez-vous à La Défense, souvent avec des accompagnants qui peuvent voyager dans le même véhicule. Le van, avec plancher surbaissé et rampe arrière, accueille 1 passager en fauteuil roulant, manuel ou électrique, maintenu par un ancrage homologué à 4 points, et jusqu'à 5 accompagnants.",
+        "Pour que tout se passe bien, précisez lors de la réservation le type de fauteuil (manuel ou électrique), le nombre d'accompagnants et les détails d'accès à l'adresse de prise en charge. Nous vous confirmons alors l'organisation du trajet.",
       ],
       tips: [
         "À l'aéroport, l'assistance aux passagers handicapés ou à mobilité réduite se demande auprès de la compagnie aérienne, idéalement au moment de l'achat du billet ou au plus tard 48 heures avant le vol.",
@@ -286,14 +286,14 @@ export const article: MagArticle = {
   faq: [
     ["Comment aller de Bezons à La Défense ?", "Le tramway T2 relie directement la station Pont de Bezons à La Défense. En voiture ou en taxi, le trajet ne fait que quelques kilomètres, mais sa durée dépend de la circulation. Avec un groupe et des bagages, un taxi van permet un trajet porte à porte."],
     ["Quelles lignes desservent La Défense ?", "La Défense est desservie par le RER A, le RER E, la ligne 1 du métro, le tramway T2 et les lignes Transilien L et U. Pour les horaires et l'état du trafic, consultez les sites d'Île-de-France Mobilités et de la RATP."],
-    ["Combien de personnes peut transporter un taxi van à La Défense ?", "Le taxi van de Seven Taxi transporte jusqu'à 7 ou 8 passagers selon la configuration, avec leurs bagages. C'est une alternative à la réservation de deux voitures pour un même groupe."],
+    ["Combien de personnes peut transporter un taxi van à La Défense ?", "Le taxi van de Seven Taxi transporte jusqu'à 7 passagers, avec leurs bagages. C'est une alternative à la réservation de deux voitures pour un même groupe."],
     ["Combien coûte un taxi de La Défense à Roissy-CDG ?", "La Défense étant hors de Paris intra-muros, le trajet ne relève pas des forfaits Paris-aéroport. Le prix vous est communiqué sur estimation au moment de la réservation, selon l'horaire et le nombre de passagers."],
-    ["Peut-on réserver un taxi 8 places de Bezons vers Orly ?", "Oui, nous assurons les transferts de Bezons vers Orly comme vers Roissy-CDG. Indiquez le numéro de vol, le terminal, le nombre de passagers et de bagages, et nous vous proposons une heure de prise en charge adaptée."],
+    ["Peut-on réserver un taxi 7 places de Bezons vers Orly ?", "Oui, nous assurons les transferts de Bezons vers Orly comme vers Roissy-CDG. Indiquez le numéro de vol, le terminal, le nombre de passagers et de bagages, et nous vous proposons une heure de prise en charge adaptée."],
     ["Un hôtel peut-il réserver un taxi pour son client ?", "Oui, la réception peut réserver au nom du client et recevoir la confirmation. Le paiement se fait en ligne ou à bord, et une facture détaillée peut être envoyée."],
     ["Délivrez-vous des factures pour les notes de frais ?", "Oui, une facture détaillée est envoyée par e-mail pour chaque course. Pour les hôtels et entreprises partenaires, une facture mensuelle regroupée est possible."],
     ["Proposez-vous un accueil avec pancarte à l'aéroport ?", "Oui, nous pouvons accueillir vos invités à l'aéroport ou à la gare avec une pancarte au nom du groupe ou de l'entreprise. Transmettez-nous le nom à afficher et un numéro joignable à l'arrivée."],
     ["Peut-on transporter du matériel de salon dans le taxi van ?", "Oui, dans la limite de la capacité du coffre avec les passagers. Précisez le volume et le type de matériel à la réservation pour que nous vérifiions que tout tient."],
-    ["Le taxi van peut-il transporter une personne en fauteuil roulant ?", "Oui, le transport PMR est possible. Indiquez à la réservation le type de fauteuil, si un transfert sur siège est possible et le nombre d'accompagnants."],
+    ["Le taxi van peut-il transporter une personne en fauteuil roulant ?", "Oui, le van est aménagé pour le transport PMR : le passager monte dans son fauteuil par la rampe arrière, avec jusqu'à 5 accompagnants. Indiquez à la réservation le type de fauteuil et le nombre d'accompagnants."],
     ["Où se fait la dépose à La Défense ?", "Le parvis étant en grande partie piéton, la dépose se fait aux accès routiers et dans les zones prévues. Donnez-nous le nom de la tour ou l'adresse exacte du bâtiment pour que nous choisissions le point le plus proche."],
     ["Que se passe-t-il si mon vol arrive en retard ?", "Si vous nous avez transmis votre numéro de vol, l'heure de prise en charge peut être adaptée à l'atterrissage réel. En cas de changement important, prévenez-nous dès que possible."],
     ["Faut-il réserver longtemps à l'avance pour un groupe ?", "Il est conseillé de réserver dès que les horaires sont connus, surtout pour un départ tôt le matin ou un jour d'événement. Cela permet de confirmer un véhicule adapté au nombre de passagers et de bagages."],

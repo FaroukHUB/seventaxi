@@ -4,11 +4,11 @@ import { PARIS_AEROPORT, IDFM, RATP, PREFECTURE } from "../links";
 export const article: MagArticle = {
   slug: "orly-paris-taxi-van",
   category: "Aéroports",
-  title: "Orly → Paris en groupe : taxi van 7/8 places, métro 14 ou tram ?",
+  title: "Orly → Paris en groupe : taxi van 7 places, métro 14 ou tram ?",
   description:
-    "Orly vers Paris en famille ou en groupe : métro 14, Orlyval, tram T7 ou taxi van 7/8 places au forfait rive droite/rive gauche. Comparatifs et conseils.",
+    "Orly vers Paris en famille ou en groupe : métro 14, Orlyval, tram T7 ou taxi van 7 places au forfait rive droite/rive gauche. Comparatifs et conseils.",
   intro:
-    "L'aéroport de Paris-Orly est le plus proche de la capitale : il se trouve à une quinzaine de kilomètres au sud de Paris, entre le Val-de-Marne et l'Essonne. Depuis l'arrivée de la ligne 14 du métro en 2024, les façons de rejoindre le centre ont changé, et l'ancien Orlybus vers Denfert-Rochereau a cessé de circuler. Mais quand on voyage à cinq, six, sept ou huit personnes, avec des valises, une poussette ou un fauteuil roulant, la question n'est pas seulement « quel est le trajet le plus rapide ? » : c'est « comment arriver tous ensemble, sans se séparer et sans porter les bagages dans les escaliers ? ». Ce guide compare honnêtement les transports en commun, les taxis classiques et le taxi van 7/8 places, et explique comment préparer un transfert Orly ↔ Paris, La Défense ou Val-d'Oise en groupe.",
+    "L'aéroport de Paris-Orly est le plus proche de la capitale : il se trouve à une quinzaine de kilomètres au sud de Paris, entre le Val-de-Marne et l'Essonne. Depuis l'arrivée de la ligne 14 du métro en 2024, les façons de rejoindre le centre ont changé, et l'ancien Orlybus vers Denfert-Rochereau a cessé de circuler. Mais quand on voyage à cinq, six ou sept personnes, avec des valises, une poussette ou un fauteuil roulant, la question n'est pas seulement « quel est le trajet le plus rapide ? » : c'est « comment arriver tous ensemble, sans se séparer et sans porter les bagages dans les escaliers ? ». Ce guide compare honnêtement les transports en commun, les taxis classiques et le taxi van 7 places, et explique comment préparer un transfert Orly ↔ Paris, La Défense ou Val-d'Oise en groupe.",
   image: "/images/mag/orly-decollage.jpg",
   imageAlt: "Avion au décollage au crépuscule au-dessus d'un aéroport",
   readingMinutes: 14,
@@ -16,7 +16,7 @@ export const article: MagArticle = {
   keywords: [
     "taxi Orly Paris groupe",
     "taxi van Orly",
-    "taxi 8 places Orly",
+    "taxi 7 places Orly",
     "taxi 7 places aéroport Orly",
     "transfert Orly famille",
     "forfait taxi Orly Paris rive gauche",
@@ -35,7 +35,7 @@ export const article: MagArticle = {
   ],
   essentials: [
     "Taxi entre Orly et Paris intra-muros : forfait de {{orlyRiveGauche}} (rive gauche) ou {{orlyRiveDroite}} (rive droite), bagages compris, quel que soit le trafic.",
-    "Supplément de {{extraPassenger}} par passager à partir du 5e : un seul taxi van 7/8 places remplace deux voitures et le groupe reste ensemble.",
+    "Supplément de {{extraPassenger}} par passager à partir du 5e : un seul taxi van 7 places remplace deux voitures et le groupe reste ensemble.",
     "La ligne 14 du métro relie l'aéroport au centre de Paris sans changement ; l'Orlyval et le tram T7 restent d'autres options. L'Orlybus ne circule plus.",
     "Hors Paris intra-muros (La Défense, Bezons, Ermont, Roissy, Disneyland, Versailles…), le prix est donné sur estimation à la réservation.",
     "Indiquez votre numéro de vol, votre terminal (Orly 1, 2, 3 ou 4), le nombre de passagers et de bagages : la prise en charge suit l'atterrissage réel.",
@@ -46,8 +46,8 @@ export const article: MagArticle = {
       title: "Arriver à Orly à plusieurs : ce qui change",
       paragraphs: [
         "Seul avec un bagage cabine, sortir d'Orly et rejoindre Paris ne pose guère de difficulté : on suit les panneaux, on monte dans le métro ou le tram, et l'on s'adapte aux correspondances. En groupe, chaque étape se multiplie. Il faut attendre que tout le monde soit passé au contrôle, récupérer toutes les valises au tapis, compter les enfants, puis faire entrer l'ensemble dans le même moyen de transport — et recommencer à chaque changement.",
-        "Les solutions qui paraissent les plus simples pour un voyageur seul deviennent vite contraignantes pour une famille de six ou un groupe d'amis de huit : un titre de transport par personne, des escaliers ou des couloirs avec les bagages, des rames parfois chargées aux heures de pointe, puis le dernier trajet à pied entre la station et l'hôtel ou le domicile.",
-        "À l'inverse, un taxi classique (berline) transporte en principe jusqu'à quatre passagers, avec un coffre limité. Au-delà, il faut deux voitures, deux courses et un groupe séparé à l'arrivée. C'est exactement la situation pour laquelle un taxi van 7/8 places avec grand coffre a du sens : un seul véhicule, un seul chauffeur, un seul point de rendez-vous.",
+        "Les solutions qui paraissent les plus simples pour un voyageur seul deviennent vite contraignantes pour une famille de six ou un groupe d'amis de sept : un titre de transport par personne, des escaliers ou des couloirs avec les bagages, des rames parfois chargées aux heures de pointe, puis le dernier trajet à pied entre la station et l'hôtel ou le domicile.",
+        "À l'inverse, un taxi classique (berline) transporte en principe jusqu'à quatre passagers, avec un coffre limité. Au-delà, il faut deux voitures, deux courses et un groupe séparé à l'arrivée. C'est exactement la situation pour laquelle un taxi van 7 places avec grand coffre a du sens : un seul véhicule, un seul chauffeur, un seul point de rendez-vous.",
       ],
     },
     {
@@ -89,8 +89,8 @@ export const article: MagArticle = {
           ["Métro ligne 14", "Direct vers le centre, fréquent, rapide", "Un titre par personne, rames parfois chargées, marche jusqu'à la destination finale", "Voyageurs légers, destination proche d'une station"],
           ["Orlyval + RER B", "Accès à la rive gauche et au nord via le RER B", "Une correspondance à Antony, deux titres à prévoir, bagages à manipuler", "Petits groupes sans grosses valises"],
           ["Tram T7 + métro 7", "Desserte locale du Val-de-Marne", "Trajet plus long, correspondance", "Destinations au sud de Paris"],
-          ["Deux taxis classiques", "Porte à porte, forfait vers Paris", "Deux courses, groupe séparé, coffres limités", "Groupes de 5 à 8 sans van disponible"],
-          ["Taxi van 7/8 places", "Un seul véhicule, grand coffre, forfait vers Paris, accueil au terminal", "Réservation conseillée à l'avance", "Familles, groupes, voyageurs chargés, PMR"],
+          ["Deux taxis classiques", "Porte à porte, forfait vers Paris", "Deux courses, groupe séparé, coffres limités", "Groupes de 5 à 7 sans van disponible"],
+          ["Taxi van 7 places", "Un seul véhicule, grand coffre, forfait vers Paris, accueil au terminal", "Réservation conseillée à l'avance", "Familles, groupes, voyageurs chargés, PMR"],
         ],
       },
     },
@@ -98,7 +98,7 @@ export const article: MagArticle = {
       title: "Le taxi au forfait Orly ↔ Paris : comment ça marche",
       paragraphs: [
         "Comme pour Roissy-Charles de Gaulle, les trajets en taxi entre Orly et Paris intra-muros sont soumis à un forfait réglementé, fixé par les pouvoirs publics. Le prix dépend uniquement de la rive de destination (ou de départ) : rive gauche ou rive droite de la Seine. Il ne varie ni avec les embouteillages, ni avec l'itinéraire, et les bagages sont compris.",
-        "Pour un groupe, le point à connaître est le supplément par passager à partir du cinquième : c'est lui qui permet de comparer un taxi van avec deux taxis classiques. Dans la plupart des cas, un seul véhicule 7/8 places avec supplément revient moins cher que deux forfaits complets, et tout le monde voyage ensemble.",
+        "Pour un groupe, le point à connaître est le supplément par passager à partir du cinquième : c'est lui qui permet de comparer un taxi van avec deux taxis classiques. Dans la plupart des cas, un seul véhicule 7 places avec supplément revient moins cher que deux forfaits complets, et tout le monde voyage ensemble.",
       ],
       table: {
         caption: "Forfaits Seven Taxi entre Orly et Paris intra-muros",
@@ -116,13 +116,13 @@ export const article: MagArticle = {
       links: [PREFECTURE],
     },
     {
-      title: "Pourquoi un taxi van 7/8 places pour un transfert Orly en famille",
+      title: "Pourquoi un taxi van 7 places pour un transfert Orly en famille",
       paragraphs: [
-        "Le taxi van est avant tout une question de logistique. Sept ou huit places assises et un grand coffre permettent de transporter une famille avec ses valises, un groupe d'amis qui part en week-end ou une petite équipe en déplacement professionnel, sans répartir les personnes et les bagages entre plusieurs véhicules.",
+        "Le taxi van est avant tout une question de logistique. Sept places assises et un grand coffre permettent de transporter une famille avec ses valises, un groupe d'amis qui part en week-end ou une petite équipe en déplacement professionnel, sans répartir les personnes et les bagages entre plusieurs véhicules.",
         "Pour les familles, l'intérêt est aussi le confort : les enfants restent avec leurs parents, la poussette trouve sa place dans le coffre, et l'on n'a pas à négocier les escaliers d'une station avec un bébé dans les bras. Pour les voyageurs âgés ou à mobilité réduite, le trajet porte à porte évite les longues marches dans les correspondances.",
       ],
       list: [
-        "Un seul véhicule pour 5 à 8 passagers : le groupe arrive ensemble.",
+        "Un seul véhicule pour 5 à 7 passagers : le groupe arrive ensemble.",
         "Un grand coffre pour les valises, poussettes, sacs de sport ou équipements.",
         "Un trajet porte à porte, sans correspondance ni escaliers.",
         "Un prix connu à l'avance vers Paris intra-muros grâce au forfait.",
@@ -132,8 +132,8 @@ export const article: MagArticle = {
     {
       title: "Bagages, poussettes et équipements : bien estimer le volume",
       paragraphs: [
-        "Le nombre de places assises ne suffit pas : c'est souvent le volume des bagages qui détermine le véhicule adapté. Huit passagers avec chacun une grande valise de soute, c'est beaucoup plus encombrant que huit passagers avec un bagage cabine. Pour que le transfert se passe bien, indiquez le nombre et le type de bagages dès la réservation.",
-        "Certains objets demandent une attention particulière : poussettes doubles, housses de ski, vélos démontés, instruments de musique, fauteuils roulants. Signalez-les à l'avance : nous vous dirons honnêtement si tout peut entrer dans le van ou s'il faut prévoir autrement.",
+        "Le nombre de places assises ne suffit pas : c'est souvent le volume des bagages qui détermine le véhicule adapté. Sept passagers avec chacun une grande valise de soute, c'est beaucoup plus encombrant que sept passagers avec un bagage cabine. Pour que le transfert se passe bien, indiquez le nombre et le type de bagages dès la réservation.",
+        "Certains objets demandent une attention particulière : poussettes doubles, housses de ski, vélos démontés, instruments de musique. Signalez-les à l'avance : nous vous dirons honnêtement si tout peut entrer dans le van ou s'il faut prévoir autrement.",
       ],
       table: {
         caption: "Repères pour décrire vos bagages lors de la réservation",
@@ -142,7 +142,7 @@ export const article: MagArticle = {
           ["Grande valise de soute", "Nombre exact", "C'est le principal critère de volume"],
           ["Bagage cabine / sac à dos", "Nombre approximatif", "Se glisse plus facilement"],
           ["Poussette, siège auto", "Pliable ou non, simple ou double", "Prévoir la place et l'installation"],
-          ["Fauteuil roulant", "Pliable ou électrique, transfert possible ou non", "Adapter le véhicule et la prise en charge"],
+          ["Fauteuil roulant", "Manuel ou électrique, nombre d'accompagnants", "Configuration PMR : rampe arrière, 1 fauteuil + jusqu'à 5 accompagnants"],
           ["Objets encombrants (ski, golf, instrument)", "Dimensions approximatives", "Vérifier qu'ils entrent dans le coffre"],
         ],
       },
@@ -168,7 +168,7 @@ export const article: MagArticle = {
       title: "Partir vers Orly : à quelle heure réserver son taxi ?",
       paragraphs: [
         "Pour un départ, la bonne heure de prise en charge dépend de trois éléments : l'heure de votre vol, le temps de trajet jusqu'à Orly et le temps nécessaire à l'aéroport (enregistrement, dépôt des bagages, contrôles). Les compagnies indiquent en général le délai recommandé avant le départ, plus long pour les vols internationaux que pour les vols intérieurs ou européens.",
-        "En groupe, prévoyez une marge supplémentaire : déposer huit valises, faire passer tout le monde aux contrôles et regrouper les enfants prend plus de temps que pour un voyageur seul. Le trafic routier vers le sud de Paris peut aussi être dense aux heures de pointe et les veilles de vacances scolaires.",
+        "En groupe, prévoyez une marge supplémentaire : déposer sept valises, faire passer tout le monde aux contrôles et regrouper les enfants prend plus de temps que pour un voyageur seul. Le trafic routier vers le sud de Paris peut aussi être dense aux heures de pointe et les veilles de vacances scolaires.",
       ],
       ordered: true,
       list: [
@@ -190,7 +190,7 @@ export const article: MagArticle = {
         "Le nombre exact de passagers, enfants compris, avec l'âge des enfants pour les sièges adaptés.",
         "Le nombre et le type de bagages, poussettes et objets encombrants.",
         "L'adresse précise de destination (ou de départ pour un aller vers Orly).",
-        "Les besoins particuliers : fauteuil roulant, aide à la montée, transfert PMR.",
+        "Les besoins particuliers : fauteuil roulant (manuel ou électrique), aide à la montée.",
         "Un numéro de téléphone joignable à l'arrivée.",
       ],
       tips: [
@@ -202,7 +202,7 @@ export const article: MagArticle = {
       title: "Voyageurs à mobilité réduite : taxi PMR à Orly",
       paragraphs: [
         "Les aéroports parisiens proposent un service d'assistance aux passagers à mobilité réduite, à demander auprès de la compagnie aérienne en amont du voyage. Cette assistance accompagne le voyageur dans l'aérogare, jusqu'à l'avion ou jusqu'à la sortie. Les modalités sont détaillées sur le site Paris Aéroport.",
-        "Pour le trajet routier, Seven Taxi propose le transport de personnes en fauteuil roulant. Précisez à la réservation le type de fauteuil (manuel, pliable, électrique), si la personne peut ou non effectuer un transfert sur un siège, et le nombre d'accompagnants : ces informations permettent de prévoir le bon équipement et le temps nécessaire à l'installation.",
+        "Pour le trajet routier, Seven Taxi propose le transport de personnes en fauteuil roulant. Le van dispose d'un plancher surbaissé et d'une rampe arrière antidérapante : le passager monte dans son fauteuil, manuel ou électrique, maintenu par un ancrage homologué à 4 points, avec jusqu'à 5 accompagnants. Précisez à la réservation le type de fauteuil et le nombre d'accompagnants : ces informations permettent de prévoir le temps nécessaire à l'installation.",
       ],
       links: [PARIS_AEROPORT],
     },
@@ -211,7 +211,7 @@ export const article: MagArticle = {
       list: [
         "Désignez une personne référente pour le groupe : c'est elle qui garde le contact avec le chauffeur.",
         "Regroupez tout le monde et tous les bagages avant de rejoindre le point de rendez-vous.",
-        "Étiquetez les valises : à huit, il est facile d'en oublier une au tapis.",
+        "Étiquetez les valises : à sept, il est facile d'en oublier une au tapis.",
         "Gardez les documents de voyage et les objets fragiles en bagage à main.",
         "Pour les enfants, prévoyez de quoi patienter : un vol peut arriver en avance ou en retard.",
         "Vérifiez la veille l'état du trafic et l'info des transports si une partie du groupe arrive séparément.",
@@ -220,7 +220,7 @@ export const article: MagArticle = {
   ],
   faq: [
     ["Combien coûte un taxi d'Orly à Paris ?", "Le trajet entre Orly et Paris intra-muros est au forfait : {{orlyRiveGauche}} pour la rive gauche et {{orlyRiveDroite}} pour la rive droite, bagages compris. Un supplément de {{extraPassenger}} s'applique par passager à partir du 5e. Le prix ne change pas avec les embouteillages."],
-    ["Existe-t-il un taxi 8 places à l'aéroport d'Orly ?", "Oui, il est possible de réserver un taxi van 7/8 places pour un transfert depuis ou vers Orly. Il est conseillé de le réserver à l'avance, car ce type de véhicule est moins courant qu'une berline à la file d'attente des taxis."],
+    ["Existe-t-il un taxi 7 places à l'aéroport d'Orly ?", "Oui, il est possible de réserver un taxi van 7 places pour un transfert depuis ou vers Orly. Il est conseillé de le réserver à l'avance, car ce type de véhicule est moins courant qu'une berline à la file d'attente des taxis."],
     ["Comment aller d'Orly à Paris avec beaucoup de bagages ?", "Avec beaucoup de valises, le plus simple reste un trajet porte à porte en taxi. Pour un groupe de plus de quatre personnes, un taxi van avec grand coffre évite de prendre deux voitures. Le métro reste possible, mais avec des couloirs et une marche jusqu'à la destination finale."],
     ["La ligne 14 dessert-elle l'aéroport d'Orly ?", "Oui, depuis 2024 la ligne 14 du métro dessert la station Aéroport d'Orly. Elle relie l'aéroport sans changement à plusieurs gares et stations du centre de Paris, dont Gare de Lyon, Châtelet et Saint-Lazare."],
     ["L'Orlybus circule-t-il encore ?", "Non, l'Orlybus qui reliait Orly à Denfert-Rochereau a cessé de circuler en 2025, selon la RATP. Les alternatives en transports en commun sont la ligne 14, l'Orlyval avec le RER B et le tram T7."],
@@ -229,7 +229,7 @@ export const article: MagArticle = {
     ["Peut-on aller d'Orly à Roissy-CDG en taxi ?", "Oui, c'est un trajet direct par les autoroutes de contournement de Paris. Le prix est donné sur estimation. Pour une correspondance entre deux vols, prévoyez une marge de temps confortable car la circulation peut être dense."],
     ["Le chauffeur attend-il si mon vol à Orly est en retard ?", "En communiquant votre numéro de vol à la réservation, l'heure de prise en charge est calée sur l'atterrissage réel. Prévenez-nous aussi en cas de déroutement ou d'annulation pour adapter la réservation."],
     ["Peut-on avoir un siège enfant dans un taxi à Orly ?", "Oui, sur demande. Indiquez à la réservation le nombre d'enfants et leur âge, afin que les sièges adaptés soient prévus dans le véhicule."],
-    ["Un taxi van peut-il transporter un fauteuil roulant depuis Orly ?", "Oui, Seven Taxi propose le transport de personnes à mobilité réduite. Précisez le type de fauteuil et si un transfert sur siège est possible. L'assistance dans l'aérogare se demande séparément auprès de la compagnie aérienne."],
+    ["Un taxi van peut-il transporter un fauteuil roulant depuis Orly ?", "Oui, Seven Taxi propose le transport de personnes à mobilité réduite. Le passager voyage dans son fauteuil, manuel ou électrique, avec jusqu'à 5 accompagnants. Précisez le type de fauteuil à la réservation. L'assistance dans l'aérogare se demande séparément auprès de la compagnie aérienne."],
     ["Combien de temps avant mon vol dois-je réserver un taxi pour Orly ?", "Additionnez le délai recommandé par votre compagnie avant le décollage, le temps de trajet avec une marge pour la circulation, et un peu de temps supplémentaire si vous voyagez en groupe. Pour un départ matinal, réservez la veille au plus tard."],
     ["Peut-on payer le taxi Orly par carte ?", "Avec Seven Taxi, le paiement peut se faire en ligne au moment de la réservation ou à bord du véhicule. Les modalités sont précisées lors de la réservation."],
   ],

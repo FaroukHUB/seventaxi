@@ -6,11 +6,11 @@ export const article: MagArticle = {
   category: "Pratique",
   title: "Taxi PMR à Paris : voyager en fauteuil roulant en van accessible",
   description:
-    "Taxi PMR à Paris et en Île-de-France : van avec rampe, trajet dans son fauteuil, accompagnants à bord, aéroports, gares, réservation et conseils pratiques.",
+    "Taxi PMR à Paris et en Île-de-France : van TPMR avec rampe arrière, ancrage homologué 4 points, jusqu'à 5 accompagnants, aéroports, gares, réservation et conseils pratiques.",
   intro:
     "Pour une personne en fauteuil roulant, un taxi accessible change tout : pas de transfert pénible du fauteuil au siège, pas de fauteuil à plier dans un coffre, et les proches voyagent dans le même véhicule. Que vous partiez de Bezons, d'Ermont, de La Défense ou du centre de Paris, vers un aéroport, une gare, un rendez-vous ou une sortie, voici comment fonctionne un taxi PMR, ce qu'il faut préciser à la réservation et quelles ressources officielles consulter pour préparer un déplacement accessible en Île-de-France.",
   image: "/images/mag/pmr-paris.jpg",
-  imageAlt: "Van noir avec rampe d'accès déployée et fauteuil roulant sur un trottoir parisien",
+  imageAlt: "Van noir avec rampe d'accès arrière déployée et fauteuil roulant sur un trottoir parisien",
   readingMinutes: 15,
   publishedAt: "2026-12-07",
   keywords: [
@@ -32,10 +32,10 @@ export const article: MagArticle = {
     "transfert aéroport personne à mobilité réduite",
   ],
   essentials: [
-    "Une rampe d'accès à l'arrière du van permet de monter sans quitter son fauteuil.",
-    "Le fauteuil est arrimé au plancher par des sangles et le passager porte sa ceinture de sécurité.",
-    "Les accompagnants voyagent dans le même véhicule, selon la configuration des sièges.",
-    "Précisez à la réservation le type de fauteuil (manuel ou électrique) et ses dimensions approximatives.",
+    "Plancher surbaissé et rampe d'accès arrière antidérapante : on monte par l'arrière sans quitter son fauteuil, manuel ou électrique.",
+    "Le fauteuil est maintenu par un système d'ancrage homologué à 4 points et le passager porte une ceinture de sécurité dédiée.",
+    "Configuration PMR : 1 passager en fauteuil roulant et jusqu'à 5 accompagnants dans le même véhicule.",
+    "Précisez à la réservation le type de fauteuil (manuel ou électrique) et le nombre d'accompagnants.",
     "En avion comme en train, l'assistance PMR se demande à l'avance auprès de la compagnie ou de la SNCF.",
     "Entre Paris et Roissy-CDG ou Orly, les forfaits s'appliquent ; ailleurs, le prix est donné sur estimation à la réservation.",
   ],
@@ -43,8 +43,8 @@ export const article: MagArticle = {
     {
       title: "Pourquoi un taxi PMR plutôt qu'un taxi classique ?",
       paragraphs: [
-        "Dans une berline ou un taxi classique, une personne en fauteuil roulant doit le plus souvent se transférer sur un siège, puis le fauteuil est plié et rangé dans le coffre. Pour beaucoup de passagers, ce transfert est fatigant, parfois douloureux, et tout simplement impossible avec un fauteuil électrique, lourd et non pliable. Un taxi PMR, c'est-à-dire un véhicule aménagé pour les personnes à mobilité réduite, supprime cette étape : on monte à bord dans son propre fauteuil.",
-        "Le taxi van accessible présente un autre avantage, souvent sous-estimé : la place. Un van de 7 ou 8 places offre un volume intérieur bien supérieur à une berline. Une fois le fauteuil installé, il reste de l'espace pour un ou plusieurs accompagnants et pour des bagages, ce qui évite de devoir commander deux véhicules pour une même famille ou un petit groupe.",
+        "Dans une berline ou un taxi classique, une personne en fauteuil roulant doit le plus souvent se transférer sur un siège, puis le fauteuil est plié et rangé dans le coffre. Pour beaucoup de passagers, ce transfert est fatigant, parfois douloureux, et tout simplement impossible avec un fauteuil électrique, lourd et non pliable. Un taxi PMR, c'est-à-dire un véhicule spécialement aménagé pour le Transport de Personnes à Mobilité Réduite (TPMR), supprime cette étape : on monte à bord dans son propre fauteuil.",
+        "Le taxi van accessible présente un autre avantage, souvent sous-estimé : la place. Notre van accueille 1 passager en fauteuil roulant et jusqu'à 5 accompagnants, avec un espace généreux pour les bagages ou le matériel médical, ce qui évite de devoir commander deux véhicules pour une même famille ou un petit groupe.",
         "Enfin, le taxi PMR offre un trajet porte à porte. Pas de correspondance, pas de station sans ascenseur, pas de quai à franchir : le véhicule vient vous chercher à l'adresse indiquée et vous dépose au plus près de votre destination, que ce soit un terminal d'aéroport, une gare, un hôpital, un hôtel ou le domicile d'un proche.",
       ],
     },
@@ -55,14 +55,14 @@ export const article: MagArticle = {
       ],
       list: [
         "Le van se gare de façon à laisser assez de place derrière le véhicule pour déployer la rampe.",
-        "La rampe arrière est dépliée jusqu'au sol.",
-        "Le passager monte dans son fauteuil, poussé ou en autonomie selon le type de fauteuil.",
-        "Le fauteuil est positionné dans le sens de la marche puis arrimé au plancher par des sangles.",
-        "La ceinture de sécurité du passager est bouclée, les accompagnants s'installent sur les sièges.",
+        "La rampe arrière antidérapante est dépliée jusqu'au sol.",
+        "Le passager monte par l'arrière dans son fauteuil, manuel ou électrique, grâce au plancher surbaissé.",
+        "Le fauteuil est immobilisé par le système d'ancrage homologué à 4 points.",
+        "La ceinture de sécurité dédiée du passager est bouclée, les accompagnants s'installent sur les sièges rabattables latéraux et la banquette avant.",
         "À l'arrivée, les mêmes opérations sont faites en sens inverse, sans précipitation.",
       ],
       ordered: true,
-      image: { src: "/images/mag/pmr-fixation.jpg", alt: "Fauteuil roulant arrimé au plancher d'un van accessible", caption: "Le fauteuil est arrimé au plancher avant le départ (image d'illustration)." },
+      image: { src: "/images/mag/pmr-fixation.jpg", alt: "Fauteuil roulant maintenu par un système d'ancrage dans un van accessible", caption: "Le fauteuil est maintenu par un ancrage homologué à 4 points avant le départ (image d'illustration)." },
       tips: [
         "Pensez au lieu de prise en charge : une rue très étroite, un stationnement en épi ou une pente forte peuvent compliquer le déploiement de la rampe. Si vous connaissez un endroit plus dégagé à proximité, indiquez-le à la réservation.",
       ],
@@ -70,17 +70,17 @@ export const article: MagArticle = {
     {
       title: "Quel fauteuil roulant peut-on transporter ?",
       paragraphs: [
-        "Tous les fauteuils ne se ressemblent pas : largeur, longueur, poids et hauteur varient beaucoup entre un fauteuil manuel léger, un fauteuil électrique et un scooter de mobilité. C'est pourquoi nous vous demandons quelques informations avant de confirmer une course en taxi fauteuil roulant.",
-        "Le tableau ci-dessous résume ce qu'il est utile de nous indiquer selon le type de fauteuil. Dans tous les cas, nous vous confirmons la faisabilité avant le jour du trajet : mieux vaut une question en amont qu'une surprise sur le trottoir.",
+        "Le van accueille les fauteuils roulants manuels comme électriques. Grâce au plancher surbaissé et à la rampe arrière antidérapante, le passager embarque directement par l'arrière sans quitter son fauteuil, qui est ensuite maintenu par un système d'ancrage homologué à 4 points, avec une ceinture de sécurité dédiée.",
+        "Quelques informations nous aident tout de même à préparer la course. Le tableau ci-dessous résume ce qu'il est utile de nous indiquer selon votre situation : mieux vaut une question en amont qu'une surprise sur le trottoir.",
       ],
       table: {
         caption: "Informations à communiquer selon le type de fauteuil",
         head: ["Type de fauteuil", "À préciser à la réservation", "Remarque"],
         rows: [
-          ["Fauteuil manuel", "Largeur et longueur approximatives, besoin ou non d'être poussé", "Cas le plus courant, montée par la rampe"],
-          ["Fauteuil manuel pliant", "Souhait de voyager dans le fauteuil ou sur un siège", "Si le passager préfère un siège, le fauteuil peut voyager plié"],
-          ["Fauteuil électrique", "Modèle, dimensions et poids approximatifs", "Faisabilité confirmée au cas par cas"],
-          ["Fauteuil coquille ou de confort", "Dimensions, inclinaison du dossier, hauteur totale", "La hauteur sous plafond doit être vérifiée"],
+          ["Fauteuil manuel", "Besoin ou non d'être poussé, nombre d'accompagnants", "Montée par la rampe arrière, ancrage 4 points"],
+          ["Fauteuil manuel pliant", "Souhait de voyager dans le fauteuil ou sur un siège", "Si le passager préfère un siège, indiquez-le à la réservation"],
+          ["Fauteuil électrique", "Type de fauteuil, autonomie ou besoin d'aide", "Accepté : montée par la rampe arrière, ancrage 4 points"],
+          ["Fauteuil coquille ou de confort", "Type de fauteuil et besoins particuliers du passager", "Décrivez-le à la réservation, nous vous répondons"],
           ["Scooter de mobilité", "Modèle et dimensions", "Contactez-nous avant de réserver"],
         ],
       },
@@ -89,10 +89,10 @@ export const article: MagArticle = {
       title: "Réserver un taxi PMR : les informations à nous donner",
       paragraphs: [
         "Pour que le véhicule soit prêt et que le trajet se passe sereinement, plus la demande est précise, mieux c'est. Vous pouvez réserver en ligne sur seventaxi.fr ou nous appeler au 07 64 32 64 32. Le paiement se fait en ligne ou à bord.",
-        "Réserver à l'avance est fortement conseillé pour un taxi PMR : le van accessible doit être disponible au bon moment, et certaines vérifications (dimensions d'un fauteuil électrique, accès au lieu de prise en charge) demandent un peu de temps.",
+        "Réserver à l'avance est fortement conseillé pour un taxi PMR : le van accessible doit être disponible au bon moment, et certaines vérifications (type de fauteuil, nombre d'accompagnants, accès au lieu de prise en charge) demandent un peu de temps.",
       ],
       list: [
-        "le type de fauteuil (manuel, électrique, coquille) et ses dimensions approximatives ;",
+        "le type de fauteuil (manuel, électrique, coquille) ;",
         "si le passager reste dans son fauteuil ou peut s'installer sur un siège ;",
         "le nombre d'accompagnants, en précisant les enfants et leur âge (siège enfant ou rehausseur) ;",
         "les bagages : valises, sac médical, déambulateur, matériel respiratoire, etc. ;",
@@ -108,9 +108,9 @@ export const article: MagArticle = {
     {
       title: "Accompagnants, bagages, famille : un taxi van pour tout le monde",
       paragraphs: [
-        "C'est l'un des points forts d'un taxi van 7 places aménagé : la personne en fauteuil ne voyage pas seule dans un véhicule tandis que la famille suit dans un autre. Conjoint, parents, enfants, aidant ou auxiliaire de vie peuvent monter dans le même taxi familial.",
-        "Le nombre de places assises disponibles dépend de la configuration des sièges une fois le fauteuil installé. Indiquez-nous simplement le nombre total de personnes, et nous vous répondrons clairement sur ce qui est possible. Si le groupe est trop nombreux pour un seul véhicule, nous vous le dirons dès la réservation.",
-        "Le grand coffre d'un van est également précieux pour un voyage : valises pour un départ en vacances, fauteuil de secours, déambulateur, poussette ou matériel médical. Là encore, décrivez vos bagages pour que nous puissions vérifier que tout tient avec le fauteuil à bord.",
+        "C'est l'un des points forts d'un taxi van TPMR : la personne en fauteuil ne voyage pas seule dans un véhicule tandis que la famille suit dans un autre. Conjoint, parents, enfants, aidant ou auxiliaire de vie peuvent monter dans le même taxi familial, par les portes latérales coulissantes. Climatisation multizone et vitres teintées rendent le trajet confortable pour tous.",
+        "En configuration PMR, le van accueille 1 passager en fauteuil roulant et jusqu'à 5 accompagnants, installés sur les sièges rabattables latéraux et la banquette avant. Sans fauteuil, sièges dépliés et rampe rabattue en plancher plat, il transporte jusqu'à 7 passagers assis, hors chauffeur. Indiquez-nous le nombre total de personnes : si le groupe est trop nombreux pour un seul véhicule, nous vous le dirons dès la réservation.",
+        "Le van offre aussi un espace généreux pour les bagages ou le matériel médical : valises pour un départ en vacances, fauteuil de secours, déambulateur, poussette, matériel respiratoire. Décrivez vos bagages à la réservation pour que nous préparions le trajet en conséquence.",
       ],
       tips: [
         "À partir du 5e passager, un supplément de {{extraPassenger}} par passager s'applique, comme pour tout trajet en taxi van.",
@@ -243,7 +243,7 @@ export const article: MagArticle = {
         "En cas de retard ou d'imprévu, appelez-nous au 07 64 32 64 32.",
       ],
       tips: [
-        "Prévoyez toujours un peu plus de temps qu'avec un taxi classique : la montée et l'arrimage du fauteuil prennent quelques minutes, au départ comme à l'arrivée.",
+        "Prévoyez toujours un peu plus de temps qu'avec un taxi classique : la montée et l'ancrage du fauteuil prennent quelques minutes, au départ comme à l'arrivée.",
       ],
     },
     {
@@ -262,11 +262,11 @@ export const article: MagArticle = {
     },
   ],
   faq: [
-    ["Peut-on rester dans son fauteuil roulant pendant le trajet en taxi ?", "Oui, c'est tout l'intérêt d'un van avec rampe. Le passager monte dans son fauteuil, qui est ensuite arrimé au plancher par des sangles, et il porte sa ceinture de sécurité pendant tout le trajet."],
-    ["Les taxis PMR acceptent-ils les fauteuils électriques ?", "C'est souvent possible, mais cela dépend des dimensions et du poids du fauteuil. Précisez le modèle et ses dimensions approximatives à la réservation : nous vous confirmerons la faisabilité avant le jour du trajet."],
-    ["Combien d'accompagnants peuvent voyager dans un taxi PMR ?", "Cela dépend de la configuration des sièges une fois le fauteuil installé. Indiquez le nombre total de personnes à la réservation, nous vous dirons clairement ce qui est possible. Un supplément de {{extraPassenger}} par passager s'applique à partir du 5e."],
+    ["Peut-on rester dans son fauteuil roulant pendant le trajet en taxi ?", "Oui, c'est tout l'intérêt d'un van avec rampe. Le passager monte par l'arrière dans son fauteuil, qui est ensuite maintenu par un système d'ancrage homologué à 4 points, et il porte une ceinture de sécurité dédiée pendant tout le trajet."],
+    ["Les taxis PMR acceptent-ils les fauteuils électriques ?", "Oui. Le van accueille les fauteuils roulants manuels comme électriques : grâce au plancher surbaissé et à la rampe arrière, le passager embarque directement par l'arrière, et le fauteuil est maintenu par un ancrage homologué à 4 points. Précisez simplement le type de fauteuil à la réservation."],
+    ["Combien d'accompagnants peuvent voyager dans un taxi PMR ?", "En configuration PMR, le van accueille 1 passager en fauteuil roulant et jusqu'à 5 accompagnants. Sans fauteuil, il transporte jusqu'à 7 passagers assis, hors chauffeur. Un supplément de {{extraPassenger}} par passager s'applique à partir du 5e."],
     ["Comment réserver un taxi PMR à Paris ?", "Vous pouvez réserver en ligne sur seventaxi.fr ou par téléphone au 07 64 32 64 32. Donnez le type de fauteuil, le nombre de passagers, les bagages et l'adresse exacte, ainsi que le numéro de vol ou de train si besoin."],
-    ["Faut-il réserver un taxi PMR à l'avance ?", "C'est fortement conseillé. Le véhicule accessible doit être disponible à l'heure voulue, et certaines vérifications, comme les dimensions d'un fauteuil électrique, demandent un peu de temps."],
+    ["Faut-il réserver un taxi PMR à l'avance ?", "C'est fortement conseillé. Le véhicule accessible doit être disponible à l'heure voulue, et certaines vérifications, comme l'accès au lieu de prise en charge, demandent un peu de temps."],
     ["Combien coûte un taxi PMR entre Paris et Roissy-CDG ?", "Le forfait Seven Taxi est de {{cdgRiveDroite}} pour Paris rive droite et de {{cdgRiveGauche}} pour Paris rive gauche. Un supplément de {{extraPassenger}} par passager s'applique à partir du 5e."],
     ["Quel est le prix d'un taxi PMR entre Paris et Orly ?", "Le forfait Seven Taxi est de {{orlyRiveDroite}} pour Paris rive droite et de {{orlyRiveGauche}} pour Paris rive gauche. Pour un départ hors de Paris, par exemple depuis le Val-d'Oise, le prix est donné sur estimation à la réservation."],
     ["Comment demander une assistance PMR à l'aéroport de Roissy ou d'Orly ?", "L'assistance est gratuite et se demande auprès de votre compagnie aérienne, ou de l'agence qui a vendu le billet, au moins 48 heures avant le vol. Elle est ensuite mise en œuvre par l'aéroport, du point d'accueil jusqu'à l'avion."],

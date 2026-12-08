@@ -7,11 +7,11 @@ const SNCF = { label: "SNCF Connect", href: "https://www.sncf-connect.com", note
 export const article: MagArticle = {
   slug: "disneyland-paris-en-taxi-van",
   category: "Excursions",
-  title: "Disneyland Paris en taxi van 7/8 places : Paris, CDG, Orly",
+  title: "Disneyland Paris en taxi van 7 places : Paris, CDG, Orly",
   description:
-    "Aller à Disneyland Paris en famille ou en groupe : taxi van 7/8 places depuis Paris, Roissy-CDG, Orly ou le Val-d'Oise, RER A, TGV, conseils et check-list.",
+    "Aller à Disneyland Paris en famille ou en groupe : taxi van 7 places depuis Paris, Roissy-CDG, Orly ou le Val-d'Oise, RER A, TGV, conseils et check-list.",
   intro:
-    "Disneyland Paris se trouve à Marne-la-Vallée, à une quarantaine de kilomètres à l'est de Paris. Pour une famille avec poussettes et valises, ou pour un groupe de sept ou huit personnes, la question du trajet se pose vite : RER A, TGV, navette ou taxi van ? Ce guide compare les solutions depuis Paris, les aéroports de Roissy-CDG et d'Orly, La Défense et le Val-d'Oise, et rassemble les conseils pratiques pour que la journée commence et se termine sans stress.",
+    "Disneyland Paris se trouve à Marne-la-Vallée, à une quarantaine de kilomètres à l'est de Paris. Pour une famille avec poussettes et valises, ou pour un groupe de sept personnes, la question du trajet se pose vite : RER A, TGV, navette ou taxi van ? Ce guide compare les solutions depuis Paris, les aéroports de Roissy-CDG et d'Orly, La Défense et le Val-d'Oise, et rassemble les conseils pratiques pour que la journée commence et se termine sans stress.",
   image: "/images/mag/famille-resort.jpg",
   imageAlt: "Feu d'artifice au-dessus d'un hôtel illuminé, valises à l'entrée",
   readingMinutes: 14,
@@ -21,7 +21,7 @@ export const article: MagArticle = {
     "taxi van Disneyland famille",
     "transfert CDG Disneyland",
     "transfert Orly Disneyland",
-    "taxi 8 places Disneyland",
+    "taxi 7 places Disneyland",
     "taxi van 7 places Disneyland Paris",
     "aller à Disneyland depuis Paris",
     "Marne-la-Vallée taxi",
@@ -39,7 +39,7 @@ export const article: MagArticle = {
   essentials: [
     "Disneyland Paris est à Marne-la-Vallée, desservi par la gare Marne-la-Vallée – Chessy (RER A et TGV).",
     "Depuis Roissy-CDG ou Orly, la route contourne Paris : le taxi van évite les correspondances avec bagages.",
-    "Un van 7/8 places transporte une famille nombreuse ou un petit groupe ensemble, avec poussettes et valises.",
+    "Un van 7 places transporte une famille nombreuse ou un petit groupe ensemble, avec poussettes et valises.",
     "Hors forfaits Paris–aéroports, le prix vers Disneyland est communiqué sur devis à la réservation.",
     "Indiquez le nombre de passagers, de bagages, de poussettes et de sièges enfants dès la demande.",
     "Réservez aussi le retour : en fin de journée et après le spectacle du soir, la demande est forte.",
@@ -66,7 +66,7 @@ export const article: MagArticle = {
           ["RER A (depuis Paris ou La Défense)", "Arrivée directe en gare Marne-la-Vallée – Chessy, fréquence élevée", "Trains chargés aux heures de pointe, escaliers et foule avec poussettes et valises"],
           ["TGV (depuis la gare Aéroport CDG 2 TGV ou d'autres villes)", "Trajet rapide jusqu'à la gare des parcs", "Horaires et places limités, billet à réserver, marche avec bagages dans les gares"],
           ["Navettes payantes vers les hôtels", "Dessert certains hôtels depuis les aéroports", "Horaires fixes, arrêts partagés, offre à vérifier sur le site de l'opérateur"],
-          ["Taxi van 7/8 places", "Porte à porte, tout le groupe ensemble, grand coffre, horaire choisi", "Durée dépendante du trafic routier, réservation conseillée"],
+          ["Taxi van 7 places", "Porte à porte, tout le groupe ensemble, grand coffre, horaire choisi", "Durée dépendante du trafic routier, réservation conseillée"],
         ],
       },
       tips: ["Les horaires, tarifs et conditions des transports en commun évoluent : consultez toujours les sites officiels (RATP, Île-de-France Mobilités, SNCF Connect) avant de partir."],
@@ -77,7 +77,7 @@ export const article: MagArticle = {
       paragraphs: [
         "Depuis Paris, le RER A est la solution la plus connue : la branche qui se termine à Marne-la-Vallée – Chessy arrive au pied des parcs. Attention à bien vérifier la destination affichée sur le quai, car tous les trains de la ligne ne vont pas jusqu'à Chessy. Avec de jeunes enfants, la difficulté n'est pas tant la durée que les changements, les escaliers, l'affluence du matin et les poussettes à porter.",
         "En taxi, le trajet emprunte en général l'autoroute A4 vers l'est. Hors embouteillages, il faut souvent compter moins d'une heure, mais la durée varie beaucoup selon l'heure : les départs du matin en semaine et les retours du dimanche soir sont les plus chargés. Le principal avantage du taxi van tient au porte à porte : vous partez de votre hôtel ou de votre logement parisien et vous êtes déposés au plus près de l'entrée ou de votre hôtel Disney, avec tout le monde et toutes les affaires dans le même véhicule.",
-        "Pour un groupe de sept ou huit personnes, un seul taxi van remplace deux voitures classiques : vous voyagez ensemble, vous arrivez en même temps, et il n'y a pas à coordonner deux réservations.",
+        "Pour un groupe de sept personnes, un seul taxi van remplace deux voitures classiques : vous voyagez ensemble, vous arrivez en même temps, et il n'y a pas à coordonner deux réservations.",
       ],
     },
     {
@@ -103,28 +103,28 @@ export const article: MagArticle = {
       title: "Depuis Bezons, Ermont, le Val-d'Oise ou La Défense",
       paragraphs: [
         "Seven Taxi est basé autour de Bezons et d'Ermont, dans le Val-d'Oise. Pour les familles et les groupes du secteur — Argenteuil, Sartrouville, Houilles, Cormeilles-en-Parisis, Franconville ou Sannois —, rejoindre Disneyland Paris en transports en commun implique souvent de traverser toute l'Île-de-France avec plusieurs changements. Un taxi Bezons – Disneyland ou un taxi Ermont – Disneyland en van permet de partir de chez soi, de charger les affaires une seule fois et d'arriver directement sur place.",
-        "Depuis La Défense, le RER A permet en principe de rejoindre Marne-la-Vallée – Chessy, mais selon la branche desservie, un changement peut être nécessaire : vérifiez la destination du train. Pour un groupe de collègues, un séminaire ou une sortie d'équipe, le taxi La Défense – Disneyland en van 8 places est une alternative pratique, en particulier pour un retour tardif.",
+        "Depuis La Défense, le RER A permet en principe de rejoindre Marne-la-Vallée – Chessy, mais selon la branche desservie, un changement peut être nécessaire : vérifiez la destination du train. Pour un groupe de collègues, un séminaire ou une sortie d'équipe, le taxi La Défense – Disneyland en van 7 places est une alternative pratique, en particulier pour un retour tardif.",
       ],
       list: [
         "Départ depuis votre domicile, votre hôtel ou votre bureau, à l'heure choisie.",
-        "Un seul véhicule pour sept ou huit passagers et leurs bagages.",
+        "Un seul véhicule pour un groupe de sept passagers et leurs bagages.",
         "Retour possible en fin de journée vers la même adresse ou vers une gare ou un aéroport.",
       ],
     },
     {
-      title: "Pourquoi un taxi van 7/8 places pour une famille ou un groupe",
+      title: "Pourquoi un taxi van 7 places pour une famille ou un groupe",
       paragraphs: [
         "Un séjour à Disneyland, c'est rarement un voyage léger : valises, poussette, sac à langer, parfois un fauteuil roulant ou des achats en fin de séjour. Le taxi grand coffre est conçu pour ce type de trajet : on ne cherche pas à faire tenir les bagages au chausse-pied, et chacun voyage assis confortablement.",
         "Le van permet aussi de garder le groupe uni. Grands-parents, parents et enfants partent ensemble, sans se répartir dans deux taxis qui n'arriveront pas forcément en même temps. Pour un taxi familial, c'est souvent ce qui fait la différence.",
       ],
       table: {
         caption: "Taxi classique ou taxi van : quelle différence pour Disneyland ?",
-        head: ["Situation", "Taxi berline", "Taxi van 7/8 places"],
+        head: ["Situation", "Taxi berline", "Taxi van 7 places"],
         rows: [
           ["Famille de 5 personnes ou plus", "Souvent deux véhicules nécessaires", "Un seul véhicule pour tout le monde"],
           ["Poussettes et plusieurs valises", "Coffre vite rempli", "Grand coffre pour les bagages et poussettes"],
           ["Groupe d'amis ou collègues", "Coordination de plusieurs réservations", "Une réservation, une arrivée commune"],
-          ["Passager en fauteuil roulant", "Selon le véhicule", "Transport PMR disponible sur demande"],
+          ["Passager en fauteuil roulant", "Fauteuil à plier et à ranger au coffre", "Van TPMR avec rampe arrière : 1 fauteuil + jusqu'à 5 accompagnants"],
         ],
       },
     },
@@ -204,7 +204,7 @@ export const article: MagArticle = {
       title: "Avec de jeunes enfants, des seniors ou une personne en fauteuil roulant",
       paragraphs: [
         "Pour les tout-petits, l'essentiel est de signaler leur âge afin de prévoir des sièges adaptés. Pour les grands-parents, le porte à porte limite la marche et les escaliers, qui pèsent vite sur une journée déjà longue dans les parcs.",
-        "Seven Taxi propose aussi le transport de personnes à mobilité réduite (PMR) en fauteuil roulant. Indiquez-le dès la réservation, avec le type de fauteuil, pour que le véhicule soit préparé. Disneyland Paris publie par ailleurs des informations sur l'accessibilité de ses parcs et de ses hôtels : renseignez-vous sur son site officiel avant la visite.",
+        "Seven Taxi propose aussi le transport de personnes à mobilité réduite (PMR) : le van, équipé d'une rampe arrière et d'un ancrage homologué à 4 points, accueille 1 passager en fauteuil roulant, manuel ou électrique, et jusqu'à 5 accompagnants. Indiquez-le dès la réservation, avec le type de fauteuil, pour que le véhicule soit préparé. Disneyland Paris publie par ailleurs des informations sur l'accessibilité de ses parcs et de ses hôtels : renseignez-vous sur son site officiel avant la visite.",
       ],
       links: [DISNEY],
     },
@@ -230,12 +230,12 @@ export const article: MagArticle = {
     ["Le prix du taxi vers Disneyland est-il au forfait ?", "Non, les forfaits officiels concernent uniquement les trajets entre Paris et les aéroports. Pour Disneyland Paris, demandez-nous une estimation avant de réserver : le prix dépend du point de départ, de l'horaire et du nombre de passagers."],
     ["Comment aller de Roissy-CDG à Disneyland Paris avec des enfants ?", "Le TGV relie la gare Aéroport CDG 2 TGV à Marne-la-Vallée – Chessy, selon les horaires et les places disponibles. Avec des enfants et des bagages, un taxi van permet un trajet direct du terminal à l'hôtel, sans changement ni attente sur un quai."],
     ["Comment aller d'Orly à Disneyland Paris ?", "Il n'y a pas de train direct : en transports en commun, il faut combiner métro 14 ou Orlyval et RER B, puis le RER A. En taxi van, le trajet se fait directement par les voies rapides de l'est francilien, sans passer par le centre de Paris."],
-    ["Existe-t-il un taxi 8 places pour aller à Disneyland ?", "Oui, Seven Taxi utilise un van 7/8 places. Il permet de transporter une famille nombreuse ou un petit groupe dans un seul véhicule, avec les valises et les poussettes."],
+    ["Existe-t-il un taxi 7 places pour aller à Disneyland ?", "Oui, Seven Taxi utilise un van 7 places. Il permet de transporter une famille nombreuse ou un petit groupe dans un seul véhicule, avec les valises et les poussettes."],
     ["Peut-on emporter des poussettes et des valises dans le taxi ?", "Oui, le van dispose d'un grand coffre. Indiquez le nombre de poussettes et de valises à la réservation pour que tout rentre sans difficulté."],
     ["Faut-il réserver des sièges enfants pour le taxi vers Disneyland ?", "Oui, signalez-le lors de la réservation en précisant l'âge des enfants. Nous pourrons ainsi prévoir les sièges ou rehausseurs adaptés."],
     ["Le chauffeur attend-il en cas de retard de vol ?", "Donnez-nous votre numéro de vol à la réservation : il permet de tenir compte de l'heure réelle d'arrivée. Prévenez-nous aussi par téléphone si vous êtes retenus longtemps au contrôle ou aux bagages."],
     ["Peut-on réserver un taxi retour de Disneyland le soir après le spectacle ?", "Oui, et c'est même recommandé, car la demande est forte en fin de soirée. Convenez à l'avance de l'heure et du point de rendez-vous avec le chauffeur."],
-    ["Y a-t-il un taxi PMR pour Disneyland Paris ?", "Seven Taxi propose le transport de personnes en fauteuil roulant. Indiquez-le dès la réservation, avec le type de fauteuil, pour que le véhicule soit préparé en conséquence."],
+    ["Y a-t-il un taxi PMR pour Disneyland Paris ?", "Oui. Le van TPMR de Seven Taxi accueille 1 passager en fauteuil roulant, manuel ou électrique, et jusqu'à 5 accompagnants, avec une rampe arrière et un ancrage homologué à 4 points. Indiquez-le dès la réservation, avec le type de fauteuil, pour que le véhicule soit préparé en conséquence."],
     ["Peut-on aller à Disneyland en taxi depuis Bezons ou le Val-d'Oise ?", "Oui, Seven Taxi est basé autour de Bezons et d'Ermont. Le trajet en van évite de traverser l'Île-de-France en transports avec plusieurs correspondances ; le prix est communiqué sur devis."],
     ["Comment payer le taxi pour Disneyland ?", "Le paiement peut se faire en ligne ou à bord du véhicule. Pour Disneyland, une estimation du prix vous est communiquée à la réservation."],
     ["Le RER A va-t-il directement à Disneyland ?", "Oui, la branche du RER A qui se termine à Marne-la-Vallée – Chessy arrive au pied des parcs. Vérifiez la destination affichée, car tous les trains de la ligne ne vont pas jusqu'à Chessy."],

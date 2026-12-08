@@ -8,7 +8,7 @@ export const article: MagArticle = {
   description:
     "Gare du Nord, Gare de Lyon, Montparnasse, Est, Saint-Lazare, Austerlitz : quelle gare pour quelle destination, et comment y aller en taxi van 7 places avec bagages.",
   intro:
-    "Paris compte six grandes gares, chacune tournée vers une partie de la France ou de l'Europe, sans compter quelques gares plus discrètes et les gares TGV de banlieue. Se tromper de gare arrive plus souvent qu'on ne le croit, et avec des valises, des enfants ou un groupe, l'erreur coûte cher en temps. Ce guide fait le point : quelle gare pour quelle direction, comment passer d'une gare à l'autre, combien de temps prévoir, et comment organiser un transfert en taxi van 7 ou 8 places entre votre domicile, votre hôtel, l'aéroport et le train.",
+    "Paris compte six grandes gares, chacune tournée vers une partie de la France ou de l'Europe, sans compter quelques gares plus discrètes et les gares TGV de banlieue. Se tromper de gare arrive plus souvent qu'on ne le croit, et avec des valises, des enfants ou un groupe, l'erreur coûte cher en temps. Ce guide fait le point : quelle gare pour quelle direction, comment passer d'une gare à l'autre, combien de temps prévoir, et comment organiser un transfert en taxi van 7 places entre votre domicile, votre hôtel, l'aéroport et le train.",
   image: "/images/mag/gare-parisienne.jpg",
   imageAlt: "Grand hall d'une gare parisienne avec verrière et trains",
   readingMinutes: 17,
@@ -24,7 +24,7 @@ export const article: MagArticle = {
     "taxi gare d'Austerlitz train de nuit",
     "taxi gare Paris bagages",
     "taxi van 7 places gare",
-    "taxi 8 places Paris gare",
+    "taxi 7 places Paris gare",
     "taxi grand coffre gare",
     "transfert gare aéroport Paris",
     "taxi entre deux gares Paris",
@@ -39,7 +39,7 @@ export const article: MagArticle = {
     "Arrivez au moins 30 minutes avant un train classique ou un TGV, et nettement plus tôt pour l'Eurostar (contrôles de sécurité et passeports).",
     "Changer de gare avec des valises prend du temps : prévoyez une large marge entre deux trains arrivant et partant de gares différentes.",
     "À l'arrivée, donnez-nous votre numéro de train : nous suivons son horaire et adaptons la prise en charge.",
-    "Un taxi van 7/8 places transporte un groupe ou une famille et ses bagages en un seul véhicule ; hors forfaits aéroport, le prix est au compteur, avec estimation à la réservation.",
+    "Un taxi van 7 places transporte un groupe ou une famille et ses bagages en un seul véhicule ; hors forfaits aéroport, le prix est au compteur, avec estimation à la réservation.",
   ],
   sections: [
     {
@@ -136,10 +136,10 @@ export const article: MagArticle = {
       ],
       table: {
         caption: "Transports en commun ou taxi pour changer de gare : quels critères ?",
-        head: ["Critère", "Métro / RER", "Taxi van 7/8 places"],
+        head: ["Critère", "Métro / RER", "Taxi van 7 places"],
         rows: [
           ["Bagages volumineux", "Escaliers, couloirs, rames bondées aux heures de pointe", "Bagages chargés au coffre, porte à porte"],
-          ["Groupe de 5 à 8 personnes", "Risque de se séparer dans la foule", "Tout le groupe dans un seul véhicule"],
+          ["Groupe de 5 à 7 personnes", "Risque de se séparer dans la foule", "Tout le groupe dans un seul véhicule"],
           ["Enfants, poussette", "Portage dans les escaliers", "Siège enfant sur demande à la réservation"],
           ["Fauteuil roulant", "Accessibilité variable selon les stations", "Transport PMR possible, à signaler à la réservation"],
           ["Coût", "Prix d'un titre de transport par personne (voir site officiel)", "Au compteur, estimation à la réservation"],
@@ -166,15 +166,15 @@ export const article: MagArticle = {
       title: "Taxi van 7 places à la gare : pour qui et pourquoi ?",
       paragraphs: [
         "Une berline classique transporte quatre passagers, et son coffre se remplit vite avec plusieurs grandes valises. Dès que l'on voyage à cinq ou plus, ou à quatre avec beaucoup de bagages, il faut souvent deux taxis : deux attentes, deux paiements, et un groupe séparé à l'arrivée.",
-        "Le taxi van de Seven Taxi accueille jusqu'à 7 ou 8 passagers selon la configuration des sièges, avec leurs bagages. Il convient aux familles qui partent en vacances, aux groupes d'amis, aux équipes en déplacement professionnel, aux voyageurs chargés (skis, instruments, matériel) et aux personnes en fauteuil roulant, pour lesquelles le transport PMR est possible sur réservation.",
+        "Le taxi van de Seven Taxi accueille jusqu'à 7 passagers, avec leurs bagages. Il convient aux familles qui partent en vacances, aux groupes d'amis, aux équipes en déplacement professionnel, aux voyageurs chargés (skis, instruments, matériel) et aux personnes en fauteuil roulant : en configuration PMR, il accueille 1 passager en fauteuil et jusqu'à 5 accompagnants, sur réservation.",
         "Basé autour de Bezons et Ermont, dans le Val-d'Oise, nous assurons les trajets vers toutes les gares parisiennes, vers La Défense, les aéroports de Roissy-CDG et d'Orly (Beauvais sur demande), Disneyland Paris et Versailles. Un trajet type : prise en charge à domicile à Bezons, Argenteuil ou Ermont, dépose à la gare de Lyon pour un TGV vers le Sud, et retour en fin de séjour avec suivi de l'horaire du train.",
       ],
       list: [
         "Familles : enfants, poussette, valises et siège enfant sur demande.",
-        "Groupes de 5 à 8 personnes : un seul véhicule, un seul trajet.",
+        "Groupes de 5 à 7 personnes : un seul véhicule, un seul trajet.",
         "Voyageurs d'affaires : liaison gare – La Défense ou gare – hôtel.",
         "Départs au ski : housses de skis et gros sacs, à préciser à la réservation.",
-        "Personnes en fauteuil roulant : transport PMR, à signaler à la réservation.",
+        "Personnes en fauteuil roulant : van TPMR avec rampe arrière et ancrage homologué à 4 points, à signaler à la réservation.",
       ],
     },
     {
@@ -245,12 +245,12 @@ export const article: MagArticle = {
     ["De quelle gare partent les trains pour Strasbourg et l'Allemagne ?", "Ils partent de la Gare de l'Est, qui dessert la Champagne, la Lorraine, l'Alsace, le Luxembourg et plusieurs villes allemandes. Elle se trouve à quelques minutes à pied de la Gare du Nord."],
     ["De quelle gare partent les trains de nuit à Paris ?", "Les trains de nuit vers le Sud partent en général de la gare d'Austerlitz. Comme les départs sont tardifs et les arrivées très matinales, réserver un taxi à l'avance évite de dépendre des transports en commun à ces heures-là."],
     ["Combien de temps faut-il pour aller d'une gare à l'autre à Paris ?", "Cela dépend des deux gares, de l'heure, du trafic et de vos bagages. Prévoyez toujours une large marge entre l'arrivée d'un train et le départ du suivant, car un retard est toujours possible et le changement de gare prend du temps avec des valises."],
-    ["Peut-on aller d'une gare à l'autre en taxi van avec ses bagages ?", "Oui, c'est souvent plus simple qu'en métro avec des valises, surtout entre gares éloignées comme Montparnasse et Gare du Nord. Le taxi van 7/8 places transporte le groupe et ses bagages en un seul véhicule ; le trajet reste soumis à la circulation."],
+    ["Peut-on aller d'une gare à l'autre en taxi van avec ses bagages ?", "Oui, c'est souvent plus simple qu'en métro avec des valises, surtout entre gares éloignées comme Montparnasse et Gare du Nord. Le taxi van 7 places transporte le groupe et ses bagages en un seul véhicule ; le trajet reste soumis à la circulation."],
     ["Combien coûte un taxi pour la Gare de Lyon ou la Gare du Nord ?", "Vers ou depuis une gare, le prix est calculé au taximètre selon le tarif réglementé, avec une estimation communiquée à la réservation. Chez Seven Taxi, un minimum de course de {{minimumFare}} s'applique et un supplément de {{extraPassenger}} par passager s'ajoute à partir du 5e."],
-    ["Existe-t-il un taxi 7 ou 8 places pour aller à la gare en famille ?", "Oui, le taxi van de Seven Taxi accueille jusqu'à 7 ou 8 passagers selon la configuration, avec leurs bagages. Indiquez à la réservation le nombre de personnes, de valises et les sièges enfants nécessaires."],
+    ["Existe-t-il un taxi 7 places pour aller à la gare en famille ?", "Oui, le taxi van de Seven Taxi accueille jusqu'à 7 passagers, avec leurs bagages. Indiquez à la réservation le nombre de personnes, de valises et les sièges enfants nécessaires."],
     ["Le chauffeur attend-il si mon train est en retard ?", "Oui : en nous donnant votre numéro de train, nous suivons son horaire et vous attendons même en cas de retard. Gardez votre téléphone joignable pour faciliter la prise en charge."],
     ["Peut-on réserver un taxi pour la gare depuis Bezons, Argenteuil ou Ermont ?", "Oui, Seven Taxi est basé autour de Bezons et Ermont, dans le Val-d'Oise, et dessert toutes les gares parisiennes. Réservez en ligne sur seventaxi.fr ou au 07 64 32 64 32."],
-    ["Un taxi peut-il transporter une personne en fauteuil roulant jusqu'à la gare ?", "Oui, le transport PMR est possible avec notre véhicule, à condition de le signaler à la réservation. Pour l'assistance en gare et à bord du train, renseignez-vous auprès de l'opérateur ferroviaire."],
+    ["Un taxi peut-il transporter une personne en fauteuil roulant jusqu'à la gare ?", "Oui, notre van est aménagé pour le transport PMR : le passager monte dans son fauteuil, manuel ou électrique, par la rampe arrière, avec jusqu'à 5 accompagnants. Signalez-le à la réservation. Pour l'assistance en gare et à bord du train, renseignez-vous auprès de l'opérateur ferroviaire."],
     ["Faut-il arriver longtemps à l'avance pour un TGV ?", "Comptez au moins 30 minutes avant le départ, davantage en groupe ou avec beaucoup de bagages. Le numéro de voie est affiché peu avant le départ et l'accès au quai ferme quelques minutes avant."],
   ],
   sources: [

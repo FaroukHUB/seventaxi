@@ -8,7 +8,7 @@ export const article: MagArticle = {
   description:
     "Idées de sorties à Paris le week-end en famille ou en groupe : programme sur 2 jours, musées et jours de fermeture, balades, Versailles, Disneyland, taxi van 7 places.",
   intro:
-    "Un week-end à Paris en famille, entre amis ou en groupe ? Voici nos idées favorites, des grands classiques aux balades plus tranquilles, avec un programme type sur deux jours, les jours de fermeture des musées à connaître, des idées pour les enfants et pour les jours de pluie, et les liens officiels pour réserver. Et pour passer d'un quartier à l'autre sans vous séparer, un taxi van 7/8 places emmène tout le monde d'un coup, bagages et poussettes compris.",
+    "Un week-end à Paris en famille, entre amis ou en groupe ? Voici nos idées favorites, des grands classiques aux balades plus tranquilles, avec un programme type sur deux jours, les jours de fermeture des musées à connaître, des idées pour les enfants et pour les jours de pluie, et les liens officiels pour réserver. Et pour passer d'un quartier à l'autre sans vous séparer, un taxi van 7 places emmène tout le monde d'un coup, bagages et poussettes compris.",
   image: "/images/mag/seine-week-end.jpg",
   imageAlt: "Quais de Seine à Paris au coucher du soleil avec la tour Eiffel au loin",
   readingMinutes: 16,
@@ -25,7 +25,7 @@ export const article: MagArticle = {
     "programme week-end Paris",
     "Paris la nuit monuments illuminés",
     "taxi van 7 places Paris",
-    "taxi 8 places Paris week-end",
+    "taxi 7 places Paris week-end",
     "taxi groupe Paris",
     "taxi familial Paris",
     "taxi grand coffre Paris",
@@ -39,7 +39,7 @@ export const article: MagArticle = {
     "Le soir, la tour Eiffel scintille à chaque heure pile pendant 5 minutes.",
     "Les puces de Saint-Ouen sont ouvertes du samedi au lundi, et une grande partie du Marais reste ouverte le dimanche.",
     "L'Office de Tourisme de Paris publie l'agenda des expositions, concerts et événements de la semaine.",
-    "À 5 personnes ou plus, un taxi van 7/8 places évite de prendre deux voitures et de se séparer.",
+    "À 5 personnes ou plus, un taxi van 7 places évite de prendre deux voitures et de se séparer.",
   ],
   sections: [
     {
@@ -216,16 +216,16 @@ export const article: MagArticle = {
       title: "Comment se déplacer dans Paris en groupe ou en famille ?",
       paragraphs: [
         "Le métro et le RER sont rapides et pratiques en petit groupe, sans bagages. Ils deviennent moins confortables avec des valises, une poussette, des enfants fatigués en fin de journée ou une personne à mobilité réduite, d'autant que de nombreuses stations n'ont ni ascenseur ni escalator. Île-de-France Mobilités et la RATP publient les plans, l'info trafic et les travaux prévus le week-end, qui peuvent fermer des lignes ou des stations.",
-        "Au-delà de 4 personnes, un taxi classique ne suffit plus : il faut prendre deux voitures, se donner rendez-vous et payer deux courses. Un taxi van 7/8 places, avec un grand coffre, emmène tout le groupe d'un coup, de la porte de l'hôtel à celle du restaurant ou du musée.",
+        "Au-delà de 4 personnes, un taxi classique ne suffit plus : il faut prendre deux voitures, se donner rendez-vous et payer deux courses. Un taxi van 7 places, avec un grand coffre, emmène tout le groupe d'un coup, de la porte de l'hôtel à celle du restaurant ou du musée.",
       ],
       table: {
         caption: "Quel moyen de transport choisir pour un week-end à Paris ?",
-        head: ["Situation", "Métro / RER", "Taxi classique (4 places)", "Taxi van 7/8 places"],
+        head: ["Situation", "Métro / RER", "Taxi classique (4 places)", "Taxi van 7 places"],
         rows: [
           ["2 à 4 personnes sans bagages", "Pratique et rapide", "Confortable", "Possible, surtout avec des achats encombrants"],
-          ["5 à 8 personnes", "Faisable, mais on se perd vite", "Deux voitures nécessaires", "Tout le monde ensemble"],
+          ["5 à 7 personnes", "Faisable, mais on se perd vite", "Deux voitures nécessaires", "Tout le monde ensemble"],
           ["Valises, poussettes", "Escaliers, peu d'ascenseurs", "Coffre limité", "Taxi grand coffre"],
-          ["Personne en fauteuil roulant", "Accessibilité inégale", "Selon le véhicule", "Transport PMR sur réservation"],
+          ["Personne en fauteuil roulant", "Accessibilité inégale", "Fauteuil à plier et à ranger au coffre", "Van TPMR avec rampe arrière, sur réservation"],
           ["Arrivée ou départ aéroport", "RER B (CDG), métro 14 ou Orlyval (Orly)", "Forfait taxi", "Forfait taxi, bagages compris"],
         ],
       },
@@ -254,9 +254,9 @@ export const article: MagArticle = {
       links: [PARIS_AEROPORT, { label: "SNCF Connect (trains et gares)", href: "https://www.sncf-connect.com" }],
     },
     {
-      title: "Réserver un taxi van 7/8 places pour votre week-end",
+      title: "Réserver un taxi van 7 places pour votre week-end",
       paragraphs: [
-        "Seven Taxi est un taxi van 7/8 places basé autour de Bezons et d'Ermont, dans le Val-d'Oise. Nous assurons les transferts aéroport (Roissy-CDG, Orly, Beauvais sur demande), les trajets vers les gares, Paris, La Défense, Disneyland et Versailles, ainsi que le transport de personnes en fauteuil roulant. Le paiement se fait en ligne ou à bord.",
+        "Seven Taxi est un taxi van 7 places basé autour de Bezons et d'Ermont, dans le Val-d'Oise. Nous assurons les transferts aéroport (Roissy-CDG, Orly, Beauvais sur demande), les trajets vers les gares, Paris, La Défense, Disneyland et Versailles, ainsi que le transport de personnes en fauteuil roulant. Le paiement se fait en ligne ou à bord.",
         "Le week-end, et surtout pour les départs tôt le matin ou les arrivées tardives, réservez à l'avance sur seventaxi.fr ou par téléphone au 07 64 32 64 32. Pour que tout se passe bien, quelques informations nous sont utiles dès la réservation :",
       ],
       list: [
@@ -282,11 +282,11 @@ export const article: MagArticle = {
     ["Quels quartiers de Paris sont ouverts le dimanche ?", "Le Marais est l'un des quartiers où une grande partie des commerces reste ouverte le dimanche. Les puces de Saint-Ouen sont ouvertes du samedi au lundi, et de nombreux marchés de quartier se tiennent le dimanche matin. Les musées sont en général ouverts le week-end."],
     ["Faut-il réserver la tour Eiffel à l'avance le week-end ?", "Oui, c'est fortement conseillé : les files d'attente sont longues le samedi et le dimanche. Les billets se réservent sur le site officiel de la tour Eiffel. Sans monter, le Trocadéro et le Champ-de-Mars offrent de très belles vues gratuites."],
     ["À quelle heure scintille la tour Eiffel ?", "Une fois la nuit tombée, la tour Eiffel scintille à chaque heure pile pendant 5 minutes. Le Trocadéro est le meilleur point de vue pour en profiter. Les horaires d'illumination peuvent varier : consultez le site officiel."],
-    ["Comment se déplacer à plusieurs dans Paris ?", "Le métro est pratique en petit groupe et sans bagages. À 5 personnes ou plus, avec des enfants, des valises ou des personnes âgées, un taxi van 7/8 places évite de prendre deux voitures et de se séparer. Il se réserve à l'avance, surtout le week-end."],
-    ["Existe-t-il un taxi 8 places à Paris pour un groupe ?", "Oui, certains taxis sont des vans de 7 ou 8 places, comme Seven Taxi. Ils permettent de transporter tout le groupe et ses bagages en un seul véhicule. Un supplément s'applique par passager à partir du 5e, soit {{extraPassenger}} chez nous."],
+    ["Comment se déplacer à plusieurs dans Paris ?", "Le métro est pratique en petit groupe et sans bagages. À 5 personnes ou plus, avec des enfants, des valises ou des personnes âgées, un taxi van 7 places évite de prendre deux voitures et de se séparer. Il se réserve à l'avance, surtout le week-end."],
+    ["Existe-t-il un taxi 7 places à Paris pour un groupe ?", "Oui, certains taxis sont des vans de 7 places, comme Seven Taxi. Ils permettent de transporter tout le groupe et ses bagages en un seul véhicule. Un supplément s'applique par passager à partir du 5e, soit {{extraPassenger}} chez nous."],
     ["Combien coûte un taxi de Roissy-CDG ou d'Orly à Paris ?", "Les trajets sont au forfait : {{cdgRiveDroite}} entre Roissy-CDG et Paris rive droite, {{cdgRiveGauche}} pour la rive gauche, {{orlyRiveDroite}} entre Orly et Paris rive droite, {{orlyRiveGauche}} pour la rive gauche. Un supplément de {{extraPassenger}} s'applique par passager à partir du 5e."],
     ["Peut-on aller à Versailles ou à Disneyland en taxi depuis Paris ?", "Oui, en taxi van c'est pratique pour un groupe ou une famille, avec un départ depuis l'hôtel et un retour à l'heure choisie. Ces trajets ne sont pas au forfait : le prix est donné sur estimation lors de la réservation. Pensez à réserver aussi vos billets d'entrée en ligne."],
-    ["Peut-on réserver un taxi pour une personne en fauteuil roulant à Paris ?", "Oui, Seven Taxi propose le transport de personnes à mobilité réduite (PMR) sur réservation. Précisez s'il s'agit d'un fauteuil manuel ou électrique et le nombre d'accompagnants. Pour vos visites, vérifiez aussi l'accessibilité sur le site de chaque musée ou monument."],
+    ["Peut-on réserver un taxi pour une personne en fauteuil roulant à Paris ?", "Oui, Seven Taxi propose le transport de personnes à mobilité réduite (PMR) sur réservation. Le van, équipé d'une rampe arrière et d'un ancrage homologué à 4 points, accueille 1 fauteuil roulant, manuel ou électrique, et jusqu'à 5 accompagnants. Précisez le type de fauteuil et le nombre d'accompagnants. Pour vos visites, vérifiez aussi l'accessibilité sur le site de chaque musée ou monument."],
     ["Où trouver l'agenda des sorties à Paris ce week-end ?", "L'Office de Tourisme de Paris (parisjetaime.com) publie l'agenda des expositions, concerts et événements, et ses conseillers répondent aux visiteurs. Visit Paris Region couvre aussi les sorties dans toute l'Île-de-France."],
   ],
   sources: [

@@ -6,11 +6,11 @@ const SNCF = { label: "SNCF Connect", href: "https://www.sncf-connect.com", note
 export const article: MagArticle = {
   slug: "roissy-cdg-paris-en-groupe",
   category: "Aéroports",
-  title: "Roissy-CDG → Paris en groupe : taxi van 7/8 places, RER ou bus ?",
+  title: "Roissy-CDG → Paris en groupe : taxi van 7 places, RER ou bus ?",
   description:
-    "Roissy-CDG vers Paris à plusieurs avec bagages : RER B, bus ou taxi van 7/8 places au forfait. Tableaux comparatifs, terminaux, réservation et conseils.",
+    "Roissy-CDG vers Paris à plusieurs avec bagages : RER B, bus ou taxi van 7 places au forfait. Tableaux comparatifs, terminaux, réservation et conseils.",
   intro:
-    "Vous atterrissez à Roissy-Charles de Gaulle à 5, 6, 7 ou 8 personnes, avec des valises, des enfants ou une poussette ? L'aéroport se trouve à environ 25 km au nord-est de Paris, et le trajet jusqu'à votre hôtel ou votre domicile peut vite devenir la partie la plus fatigante du voyage. Ce guide compare honnêtement les solutions pour rejoindre Paris, La Défense ou le Val-d'Oise en groupe — RER B, bus, taxis classiques et taxi van 7/8 places — et vous explique comment préparer une arrivée sereine, du hall des arrivées jusqu'à la porte.",
+    "Vous atterrissez à Roissy-Charles de Gaulle à 5, 6, 7 personnes, avec des valises, des enfants ou une poussette ? L'aéroport se trouve à environ 25 km au nord-est de Paris, et le trajet jusqu'à votre hôtel ou votre domicile peut vite devenir la partie la plus fatigante du voyage. Ce guide compare honnêtement les solutions pour rejoindre Paris, La Défense ou le Val-d'Oise en groupe — RER B, bus, taxis classiques et taxi van 7 places — et vous explique comment préparer une arrivée sereine, du hall des arrivées jusqu'à la porte.",
   image: "/images/mag/aeroport-arrivees.jpg",
   imageAlt: "Hall des arrivées d'un aéroport avec un chariot de valises",
   readingMinutes: 15,
@@ -18,7 +18,7 @@ export const article: MagArticle = {
   keywords: [
     "taxi groupe Roissy CDG",
     "taxi van CDG Paris",
-    "taxi 8 places aéroport Charles de Gaulle",
+    "taxi 7 places aéroport Charles de Gaulle",
     "taxi 7 places Roissy",
     "transfert aéroport CDG famille",
     "forfait taxi Roissy Paris rive droite",
@@ -36,7 +36,7 @@ export const article: MagArticle = {
   ],
   essentials: [
     "Taxi entre Roissy-CDG et Paris intra-muros : forfait de {{cdgRiveDroite}} (rive droite) ou {{cdgRiveGauche}} (rive gauche), bagages inclus, quel que soit le trafic.",
-    "Supplément de {{extraPassenger}} par passager à partir du 5e : un seul taxi van 7/8 places remplace deux berlines et le groupe reste ensemble.",
+    "Supplément de {{extraPassenger}} par passager à partir du 5e : un seul taxi van 7 places remplace deux berlines et le groupe reste ensemble.",
     "Le RER B et les bus restent les options les plus économiques pour voyager léger, mais deviennent contraignants avec enfants et grosses valises.",
     "Hors Paris intra-muros (La Défense, Bezons, Ermont, Disneyland, Versailles…), le prix est donné sur estimation à la réservation.",
     "Donnez votre numéro de vol, votre terminal, le nombre exact de passagers et de bagages : la prise en charge suit l'heure réelle d'atterrissage.",
@@ -48,23 +48,23 @@ export const article: MagArticle = {
       paragraphs: [
         "Seul avec un sac à dos, rejoindre Paris depuis Roissy-Charles de Gaulle est simple : on suit les panneaux, on prend un train ou un bus, et on s'adapte. À plusieurs, l'équation est différente. Il faut regrouper tout le monde après le contrôle et le retrait des bagages, compter les valises, surveiller les enfants, puis faire entrer l'ensemble dans un même moyen de transport — et recommencer à chaque correspondance.",
         "Les solutions qui semblent les plus avantageuses sur le papier ne le sont pas toujours une fois multipliées par le nombre de voyageurs et de bagages. Un ticket de transport en commun par personne, plus l'effort de porter des valises dans les escaliers, plus le dernier trajet entre la gare et l'hôtel : le calcul mérite d'être fait honnêtement avant le départ.",
-        "À l'inverse, un taxi classique ne transporte en principe que quatre passagers, avec un coffre limité. Pour un groupe de cinq à huit personnes, cela signifie souvent deux voitures, deux courses à payer et un groupe séparé. C'est précisément le cas de figure pour lequel un taxi van 7/8 places, avec un grand coffre, a été pensé.",
+        "À l'inverse, un taxi classique ne transporte en principe que quatre passagers, avec un coffre limité. Pour un groupe de cinq à sept personnes, cela signifie souvent deux voitures, deux courses à payer et un groupe séparé. C'est précisément le cas de figure pour lequel un taxi van 7 places, avec un grand coffre, a été pensé.",
       ],
     },
     {
-      title: "Comparatif : RER B, bus, taxis classiques ou taxi van 7/8 places",
+      title: "Comparatif : RER B, bus, taxis classiques ou taxi van 7 places",
       paragraphs: [
         "Voici une vue d'ensemble des principales solutions pour aller de Roissy-CDG à Paris. Les tarifs des transports en commun évoluent régulièrement : consultez les sites officiels de la RATP et d'Île-de-France Mobilités pour les prix à jour.",
       ],
       table: {
         caption: "Rejoindre Paris depuis Roissy-CDG : avantages et limites selon votre groupe",
-        head: ["Option", "Arrivée dans Paris", "Avec bagages", "En groupe de 5 à 8"],
+        head: ["Option", "Arrivée dans Paris", "Avec bagages", "En groupe de 5 à 7"],
         rows: [
           ["RER B", "Gare du Nord, Châtelet-Les Halles, Saint-Michel, Denfert-Rochereau…", "Escaliers, affluence aux heures de pointe", "Économique, mais un titre par personne et des correspondances"],
           ["Roissybus", "Opéra", "Espace bagages dans le bus", "Pratique si l'hébergement est proche de l'Opéra"],
           ["Bus de nuit Noctilien", "Plusieurs gares parisiennes", "Peu adapté aux grosses valises", "Solution de dépannage la nuit"],
           ["2 taxis classiques", "Porte à porte", "Coffres limités", "Groupe séparé, deux forfaits à payer"],
-          ["1 taxi van 7/8 places", "Porte à porte", "Grand coffre", "Tout le monde ensemble, un forfait + suppléments passagers"],
+          ["1 taxi van 7 places", "Porte à porte", "Grand coffre", "Tout le monde ensemble, un forfait + suppléments passagers"],
         ],
       },
       tips: [
@@ -76,7 +76,7 @@ export const article: MagArticle = {
       paragraphs: [
         "Le RER B relie l'aéroport au centre de Paris avec deux gares à Roissy : « Aéroport Charles de Gaulle 1 », accessible depuis les terminaux 1 et 3, et « Aéroport Charles de Gaulle 2 TGV », située au cœur du terminal 2. Les trains desservent ensuite notamment Gare du Nord, Châtelet-Les Halles, Saint-Michel Notre-Dame et Denfert-Rochereau.",
         "Pour une personne seule ou un couple qui voyage léger, c'est souvent la solution la moins chère. En groupe, quelques points deviennent vite pénibles : l'achat d'un titre par voyageur, les tourniquets à franchir avec des valises, des rames parfois bondées aux heures de pointe, et surtout la correspondance à la sortie, avec escaliers et couloirs dans les grandes gares parisiennes.",
-        "Le RER B connaît aussi, comme toute ligne très fréquentée, des travaux le week-end ou des perturbations. Avant de partir, consultez l'info trafic sur le site de la RATP ou d'Île-de-France Mobilités : un trajet de substitution en bus avec huit valises et des enfants fatigués n'a rien d'agréable.",
+        "Le RER B connaît aussi, comme toute ligne très fréquentée, des travaux le week-end ou des perturbations. Avant de partir, consultez l'info trafic sur le site de la RATP ou d'Île-de-France Mobilités : un trajet de substitution en bus avec sept valises et des enfants fatigués n'a rien d'agréable.",
       ],
       links: [RATP, IDFM],
     },
@@ -114,15 +114,15 @@ export const article: MagArticle = {
       links: [PREFECTURE],
     },
     {
-      title: "Pourquoi un taxi van 7/8 places pour un groupe ou une famille",
+      title: "Pourquoi un taxi van 7 places pour un groupe ou une famille",
       paragraphs: [
-        "Un taxi van 7 places ou 8 places réunit dans un seul véhicule ce qui demanderait autrement deux berlines. Le groupe voyage ensemble, arrive en même temps à la même adresse, et il n'y a qu'une seule réservation à gérer. Pour une famille avec grands-parents et enfants, une équipe en déplacement professionnel ou un groupe d'amis, c'est un vrai confort.",
+        "Un taxi van 7 places ou 7 places réunit dans un seul véhicule ce qui demanderait autrement deux berlines. Le groupe voyage ensemble, arrive en même temps à la même adresse, et il n'y a qu'une seule réservation à gérer. Pour une famille avec grands-parents et enfants, une équipe en déplacement professionnel ou un groupe d'amis, c'est un vrai confort.",
         "Le grand coffre du van est l'autre argument. Les valises de soute, les bagages cabine, une poussette pliée ou un équipement encombrant trouvent plus facilement leur place que dans le coffre d'une voiture classique. Indiquez néanmoins toujours le nombre et la taille des bagages : un van a lui aussi ses limites, et il vaut mieux le savoir avant l'atterrissage que sur le trottoir.",
         "Enfin, le taxi van permet de rejoindre directement des destinations moins bien desservies en transports en commun depuis l'aéroport : un quartier d'affaires, une commune de banlieue, un parc de loisirs ou un hôtel excentré.",
       ],
       table: {
         caption: "Deux taxis classiques ou un taxi van : la comparaison pour 6 passagers",
-        head: ["Critère", "2 taxis classiques", "1 taxi van 7/8 places"],
+        head: ["Critère", "2 taxis classiques", "1 taxi van 7 places"],
         rows: [
           ["Nombre de véhicules", "2", "1"],
           ["Prix Roissy ↔ Paris", "Deux forfaits", "Un forfait + {{extraPassenger}} par passager à partir du 5e"],
@@ -172,7 +172,7 @@ export const article: MagArticle = {
     {
       title: "Comment réserver un taxi van à Roissy-CDG",
       paragraphs: [
-        "Pour un groupe, réserver à l'avance est fortement recommandé : un van 7/8 places n'est pas un véhicule que l'on trouve à coup sûr à la station de taxis, et l'attente avec toute une famille après un long vol est la dernière chose que l'on souhaite. Vous pouvez réserver en ligne sur seventaxi.fr ou par téléphone au 07 64 32 64 32.",
+        "Pour un groupe, réserver à l'avance est fortement recommandé : un van 7 places n'est pas un véhicule que l'on trouve à coup sûr à la station de taxis, et l'attente avec toute une famille après un long vol est la dernière chose que l'on souhaite. Vous pouvez réserver en ligne sur seventaxi.fr ou par téléphone au 07 64 32 64 32.",
         "Le paiement se fait en ligne ou à bord, selon ce qui vous convient le mieux. Pour le trajet retour vers l'aéroport, la même démarche s'applique : indiquez l'heure de votre vol et votre terminal, et prévoyez une marge confortable pour l'enregistrement des bagages et les contrôles.",
       ],
       list: [
@@ -209,7 +209,7 @@ export const article: MagArticle = {
       paragraphs: [
         "Les familles représentent une grande partie des voyageurs qui choisissent un taxi familial à l'aéroport. Avec de jeunes enfants, l'essentiel est d'anticiper : indiquez leur âge lors de la réservation et précisez si vous avez besoin d'un siège auto ou d'un rehausseur, afin que nous en tenions compte. Si vous voyagez avec votre propre siège, signalez-le également pour prévoir la place dans le coffre.",
         "Une poussette pliée se range dans le coffre avec les valises ; mieux vaut toutefois la mentionner, car elle occupe autant de place qu'un bagage de soute. Pour les longs vols, prévoyez aussi un sac accessible avec de l'eau, des couches ou un change, plutôt que de devoir rouvrir une valise sur le trottoir.",
-        "Seven Taxi propose également un transport adapté aux personnes à mobilité réduite (PMR), y compris en fauteuil roulant. Précisez dès la réservation si la personne peut ou non quitter son fauteuil pendant le trajet, et si le fauteuil est pliable ou électrique. Les aéroports parisiens proposent par ailleurs un service d'assistance pour les passagers à mobilité réduite, à demander auprès de votre compagnie aérienne avant le vol.",
+        "Seven Taxi propose également un transport adapté aux personnes à mobilité réduite (PMR), y compris en fauteuil roulant. Le van, avec plancher surbaissé et rampe arrière, accueille 1 passager dans son fauteuil, manuel ou électrique, maintenu par un ancrage homologué à 4 points, et jusqu'à 5 accompagnants. Précisez dès la réservation le type de fauteuil et le nombre d'accompagnants. Les aéroports parisiens proposent par ailleurs un service d'assistance pour les passagers à mobilité réduite, à demander auprès de votre compagnie aérienne avant le vol.",
       ],
       tips: [
         "L'assistance PMR dans l'aéroport (de l'avion jusqu'au hall) se réserve auprès de la compagnie aérienne, idéalement au moins 48 heures avant le départ : renseignez-vous sur le site de Paris Aéroport.",
@@ -255,16 +255,16 @@ export const article: MagArticle = {
   faq: [
     ["Combien coûte un taxi de Roissy-CDG à Paris ?", "Le forfait est de {{cdgRiveDroite}} pour Paris rive droite et {{cdgRiveGauche}} pour Paris rive gauche, bagages compris. Chez Seven Taxi, un supplément de {{extraPassenger}} s'applique par passager à partir du 5e."],
     ["Le prix du taxi Roissy-Paris change-t-il s'il y a des bouchons ?", "Non. Entre l'aéroport et Paris intra-muros, le forfait est le même quel que soit le trafic et l'heure. C'est l'un des grands avantages du taxi pour un trajet vers Paris."],
-    ["Existe-t-il un taxi 8 places à l'aéroport Charles de Gaulle ?", "Oui, Seven Taxi utilise un van 7/8 places avec grand coffre, adapté aux groupes et aux familles. Il est préférable de le réserver à l'avance, car ce type de véhicule n'est pas toujours disponible à la station de taxis."],
-    ["Faut-il prendre deux taxis quand on est 6 à Roissy ?", "Pas forcément. Un taxi van 7/8 places transporte tout le groupe dans un seul véhicule, avec un forfait et un supplément par passager à partir du 5e, au lieu de deux forfaits pour deux voitures."],
+    ["Existe-t-il un taxi 7 places à l'aéroport Charles de Gaulle ?", "Oui, Seven Taxi utilise un van 7 places avec grand coffre, adapté aux groupes et aux familles. Il est préférable de le réserver à l'avance, car ce type de véhicule n'est pas toujours disponible à la station de taxis."],
+    ["Faut-il prendre deux taxis quand on est 6 à Roissy ?", "Pas forcément. Un taxi van 7 places transporte tout le groupe dans un seul véhicule, avec un forfait et un supplément par passager à partir du 5e, au lieu de deux forfaits pour deux voitures."],
     ["RER B ou taxi pour aller de Roissy à Paris en famille ?", "Le RER B est économique pour qui voyage léger, mais il impose un titre par personne, des escaliers et souvent une correspondance. Avec enfants, poussette et valises, un taxi familial au forfait est généralement plus simple."],
     ["Que se passe-t-il si mon vol a du retard ?", "Nous suivons votre vol grâce à son numéro : l'heure de prise en charge s'adapte à l'atterrissage réel. Gardez votre téléphone allumé pour être joint à l'arrivée."],
     ["Où retrouver le chauffeur à l'aéroport Roissy-CDG ?", "Dans le hall des arrivées de votre terminal, après la livraison des bagages. Vous pouvez demander un accueil avec pancarte à votre nom ; indiquez bien votre terminal et votre hall à la réservation."],
-    ["Combien de valises tiennent dans un taxi van 7/8 places ?", "Le van dispose d'un grand coffre, mais sa capacité dépend du nombre de passagers et de la taille des bagages. Indiquez précisément vos valises de soute, bagages cabine et poussette lors de la réservation pour que nous vérifiions que tout tient."],
+    ["Combien de valises tiennent dans un taxi van 7 places ?", "Le van dispose d'un grand coffre, mais sa capacité dépend du nombre de passagers et de la taille des bagages. Indiquez précisément vos valises de soute, bagages cabine et poussette lors de la réservation pour que nous vérifiions que tout tient."],
     ["Peut-on aller directement de Roissy-CDG à Disneyland ou en banlieue ?", "Oui. Hors Paris intra-muros, la course n'est pas au forfait : demandez-nous une estimation lors de la réservation. Cela vaut aussi pour La Défense, Versailles ou le Val-d'Oise."],
     ["Combien coûte un taxi de Roissy à La Défense ou à Bezons ?", "Ces destinations ne relèvent pas du forfait Paris. Le prix vous est communiqué sous forme d'estimation au moment de la réservation, en fonction du trajet."],
     ["Peut-on réserver un taxi avec siège enfant à Roissy ?", "Indiquez l'âge des enfants et le besoin de siège auto ou de rehausseur au moment de la réservation, afin que nous en tenions compte. Si vous avez votre propre siège, signalez-le pour prévoir la place."],
-    ["Un taxi pour fauteuil roulant est-il possible depuis l'aéroport CDG ?", "Oui, Seven Taxi propose un transport adapté aux personnes à mobilité réduite. Précisez le type de fauteuil et si la personne peut le quitter pendant le trajet ; l'assistance dans l'aéroport se réserve, elle, auprès de la compagnie aérienne."],
+    ["Un taxi pour fauteuil roulant est-il possible depuis l'aéroport CDG ?", "Oui, Seven Taxi propose un transport adapté aux personnes à mobilité réduite. Le passager voyage dans son fauteuil, manuel ou électrique, avec jusqu'à 5 accompagnants : précisez le type de fauteuil à la réservation ; l'assistance dans l'aéroport se réserve, elle, auprès de la compagnie aérienne."],
     ["Comment payer un taxi van réservé pour Roissy ?", "Le paiement est possible en ligne lors de la réservation ou à bord du véhicule. Choisissez la formule qui vous convient au moment de réserver."],
     ["Combien de temps avant mon vol réserver un taxi pour Roissy ?", "Le plus tôt possible pour un groupe, surtout en période de vacances ou pour un vol très matinal. Pour l'heure de départ, prévoyez une marge large : la circulation sur l'A1 et l'A3 est souvent chargée."],
   ],
