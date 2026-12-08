@@ -5,8 +5,8 @@ import { getSettings } from "@/lib/settings";
 import { IconBolt, IconLeaf, IconLuggage, IconSeat, IconShield, IconSnow, IconUsers, IconWheelchair } from "@/components/icons";
 
 export const metadata: Metadata = {
-  title: "Le véhicule – Peugeot e-Expert Hydrogen 7 places",
-  description: "Van taxi Peugeot e-Expert Hydrogen noir, vitres teintées, climatisation multizone, 7 places, rampe d'accès fauteuil roulant (TPMR) et espace bagages. Zéro émission, silencieux et confortable.",
+  title: "Le véhicule – Peugeot e-Expert électrique 7 places TPMR",
+  description: "Van taxi Peugeot e-Expert 100 % électrique noir, vitres teintées, climatisation multizone, 7 places, rampe d'accès fauteuil roulant (TPMR) et espace bagages. Zéro émission, silencieux et confortable.",
   alternates: { canonical: "/vehicule" },
 };
 export const dynamic = "force-dynamic";
@@ -14,9 +14,8 @@ export const dynamic = "force-dynamic";
 export default async function Vehicule() {
   const s = await getSettings();
   const photos = [
-    { src: "/images/van-avant.jpg", alt: "Van noir Peugeot e-Expert Hydrogen, vue avant trois-quarts", cls: "md:col-span-2 md:row-span-2" },
+    { src: "/images/van-avant.jpg", alt: "Van noir Peugeot e-Expert électrique, vue avant trois-quarts", cls: "md:col-span-2 md:row-span-2" },
     { src: "/images/van-profil.jpg", alt: "Van vu de profil, vitres teintées", cls: "" },
-    { src: "/images/badge-hydrogen.jpg", alt: "Badge e-Expert Hydrogen", cls: "" },
     ...(s.features.pmrEnabled ? [{ src: "/images/van-rampe-pmr.jpg", alt: "Rampe d'accès arrière et plancher surbaissé du van TPMR", cls: "md:col-span-3 aspect-[16/7]" }] : []),
   ];
   const equip = [
@@ -26,12 +25,12 @@ export default async function Vehicule() {
     { icon: IconBolt, t: "Chargeurs smartphones", d: "Rechargez pendant le trajet" },
     { icon: IconSeat, t: "Portes latérales coulissantes", d: "Montée et descente faciles" },
     { icon: IconShield, t: "Vitres teintées", d: "Discrétion et intimité à bord" },
-    { icon: IconLeaf, t: "Hydrogène", d: "Zéro émission : seule de la vapeur d'eau sort du véhicule" },
+    { icon: IconLeaf, t: "100 % électrique", d: "Zéro émission à l'échappement, silencieux et sans vibration" },
     ...(s.features.pmrEnabled ? [{ icon: IconWheelchair, t: "Van TPMR", d: "Rampe arrière antidérapante, plancher surbaissé, ancrage homologué 4 points et ceinture dédiée" }] : []),
   ];
   return (
     <>
-      <PageHeader kicker="Le véhicule" title="Peugeot e-Expert Hydrogen" text="Un van noir élégant aux vitres teintées, silencieux et spacieux, pour voyager à plusieurs dans le confort et la discrétion." />
+      <PageHeader kicker="Le véhicule" title="Peugeot e-Expert 100 % électrique" text="Un van noir élégant aux vitres teintées, silencieux et spacieux, pour voyager à plusieurs dans le confort et la discrétion." />
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6">
         <div className="grid gap-3 md:grid-cols-3">
           {photos.map((p) => (
@@ -79,7 +78,7 @@ export default async function Vehicule() {
         <div className="in-view card mt-16 grid gap-6 p-8 md:grid-cols-3">
           {[
             ["0 g", "de CO₂ à l'échappement"],
-            ["~5 min", "pour un plein d'hydrogène"],
+            ["100 %", "électrique"],
             ["Silencieux", "moteur électrique, aucune vibration"],
           ].map(([v, l]) => (
             <div key={l}>

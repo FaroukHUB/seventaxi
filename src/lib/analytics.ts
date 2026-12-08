@@ -155,13 +155,13 @@ export async function getDashboard() {
     const pct = (projection / caPrevMonth - 1) * 100;
     insights.push({ title: `Projection fin de mois : ${projection.toFixed(0)} €`, detail: `${pct >= 0 ? "+" : ""}${pct.toFixed(0)} % par rapport au mois dernier (${caPrevMonth.toFixed(0)} €), au rythme actuel.` });
   }
-  // Coût hydrogène au km (à partir des pleins avec kilométrage)
+  // Coût de la recharge au km (à partir des recharges avec kilométrage)
   const fills = expenses12m.filter((e) => e.category === "HYDROGENE" && e.odometer).sort((a, b) => a.odometer! - b.odometer!);
   if (fills.length >= 2) {
     const km = fills[fills.length - 1].odometer! - fills[0].odometer!;
     const cost = fills.slice(1).reduce((a, e) => a + e.amount, 0);
     const kg = fills.slice(1).reduce((a, e) => a + (e.kg || 0), 0);
-    if (km > 0) insights.push({ title: `Hydrogène : ${(cost / km * 100).toFixed(1)} € / 100 km`, detail: `${kg ? (kg / km * 100).toFixed(2) + " kg/100 km · " : ""}sur ${km.toLocaleString("fr-FR")} km suivis.` });
+    if (km > 0) insights.push({ title: `Recharge : ${(cost / km * 100).toFixed(1)} € / 100 km`, detail: `${kg ? (kg / km * 100).toFixed(2) + " kWh/100 km · " : ""}sur ${km.toLocaleString("fr-FR")} km suivis.` });
   }
   const sourceSite = bySource["SITE"]?.n || 0;
   if (done.length > 5) insights.push({ title: `${Math.round((sourceSite / done.length) * 100)} % des courses viennent du site`, detail: "Ajoutez le lien de réservation à votre fiche Google et à votre signature WhatsApp pour l'augmenter." });

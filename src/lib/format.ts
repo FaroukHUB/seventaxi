@@ -112,7 +112,7 @@ export const PAY_METHODS: Record<string, string> = {
 };
 
 export const EXPENSE_CATS: Record<string, string> = {
-  HYDROGENE: "Hydrogène",
+  HYDROGENE: "Recharge électrique",
   ENTRETIEN: "Entretien / réparation",
   ASSURANCE: "Assurance",
   PEAGE_PARKING: "Péage / parking",

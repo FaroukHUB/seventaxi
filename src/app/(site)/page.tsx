@@ -17,7 +17,7 @@ export default async function Home() {
 
   const atouts = [
     ["Grande capacité", "Jusqu'à 7 passagers avec leurs bagages. Groupes, familles, collègues : tout le monde voyage ensemble."],
-    ["Zéro émission", "Peugeot e-Expert Hydrogen récent, silencieux, spacieux et climatisé. Il ne rejette que de la vapeur d'eau."],
+    ["Zéro émission", "Peugeot e-Expert 100 % électrique, silencieux, spacieux et climatisé. Aucune émission à l'échappement."],
     ["Paiement libre", "En ligne lors de la réservation, ou à bord : carte bancaire, sans contact, Apple Pay, espèces."],
     ["Voies réservées", "Couloirs de bus et voies taxis : nous contournons les bouchons d'Île-de-France."],
     ...(pmr ? [["Accessible PMR", "Van TPMR : rampe arrière, plancher surbaissé, ancrage homologué 4 points. 1 fauteuil roulant + 5 accompagnants."]] : []),
@@ -143,14 +143,14 @@ export default async function Home() {
       <section className="bg-cream" aria-labelledby="titre-vehicule">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-5 py-20 sm:px-8 sm:py-24 lg:grid-cols-2">
           <div className="in-view relative aspect-[16/10] overflow-hidden rounded-2xl shadow-[0_30px_80px_-30px_rgba(0,0,0,.5)]">
-            <Image src="/images/van-seine-nuit.jpg" alt="Van Peugeot e-Expert Hydrogen noir de Seven Taxi sur les quais de Seine la nuit" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
+            <Image src="/images/van-seine-nuit.jpg" alt="Van Peugeot e-Expert électrique noir de Seven Taxi sur les quais de Seine la nuit" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
           </div>
           <div className="in-view">
             <p className="kicker">Le véhicule</p>
-            <h2 id="titre-vehicule" className="mt-5 font-display text-4xl leading-tight text-white sm:text-5xl">Peugeot e-Expert <span className="text-gold-400">Hydrogen</span></h2>
+            <h2 id="titre-vehicule" className="mt-5 font-display text-4xl leading-tight text-white sm:text-5xl">Peugeot e-Expert <span className="text-gold-400">électrique</span></h2>
             <p className="mt-5 text-[15px] leading-relaxed text-ink-300">
               Un van noir aux vitres teintées, pensé pour la discrétion et le confort. Propulsion électrique
-              à hydrogène : aucun bruit, aucune odeur, aucune émission polluante.
+              100 % électrique : aucun bruit, aucune odeur, aucune émission à l&apos;échappement.
             </p>
             <ul className="mt-8 grid grid-cols-2 gap-y-3 text-sm text-ink-300">
               {["Climatisation multizone", "Vitres teintées", "Portes latérales coulissantes", "Plancher surbaissé", "Espace bagages", pmr ? "Rampe TPMR" : "Siège enfant"].map((e) => (

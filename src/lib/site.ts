@@ -6,7 +6,7 @@ export const SITE = {
   whatsappNumber: "33764326432",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://seventaxi.fr",
   areas: ["Paris", "Bezons", "La Défense", "Île-de-France"],
-  vehicle: "Peugeot e-Expert Hydrogen",
+  vehicle: "Peugeot e-Expert électrique",
 };
 
 export function whatsappLink(text?: string, phone = SITE.whatsappNumber) {

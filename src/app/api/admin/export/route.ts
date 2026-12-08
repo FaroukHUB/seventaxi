@@ -35,7 +35,7 @@ export async function GET(req: Request) {
   } else if (type === "depenses") {
     const rows = await db.expense.findMany({ orderBy: { date: "desc" } });
     body = csv([
-      ["Date", "Catégorie", "Libellé", "Montant TTC", "kg H2", "Compteur km"],
+      ["Date", "Catégorie", "Libellé", "Montant TTC", "kWh", "Compteur km"],
       ...rows.map((e) => [d(e.date), EXPENSE_CATS[e.category], e.label, n(e.amount), e.kg, e.odometer]),
     ]);
   } else {

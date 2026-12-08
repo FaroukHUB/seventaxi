@@ -27,11 +27,11 @@ export default async function Depenses() {
 
   return (
     <>
-      <PageTitle title="Dépenses" sub="Hydrogène, entretien, assurance… pour connaître votre vrai bénéfice." />
+      <PageTitle title="Dépenses" sub="Recharge électrique, entretien, assurance… pour connaître votre vrai bénéfice." />
       <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Kpi label="Dépenses du mois" value={eur(totalMonth)} hint={`${month.length} ligne(s)`} />
         <Kpi label="Bénéfice du mois" value={eur(caMonth - totalMonth)} hint={`CA ${eur(caMonth)}`} />
-        <Kpi label="Prix moyen H₂" value={kg ? `${(h2.reduce((a, e) => a + e.amount, 0) / kg).toFixed(2)} €/kg` : "—"} hint={`${kg.toFixed(1)} kg sur 12 mois`} />
+        <Kpi label="Prix moyen du kWh" value={kg ? `${(h2.reduce((a, e) => a + e.amount, 0) / kg).toFixed(2)} €/kWh` : "—"} hint={`${kg.toFixed(1)} kWh sur 12 mois`} />
         <Kpi label="Coût énergie" value={costKm ? `${(costKm * 100).toFixed(1)} €/100km` : "—"} hint={km ? `${km.toLocaleString("fr-FR")} km suivis` : "saisissez le compteur aux pleins"} />
       </div>
 
@@ -46,7 +46,7 @@ export default async function Depenses() {
                       <tr key={e.id} className="border-b border-white/[0.05] last:border-0">
                         <td className="px-5 py-2.5 text-ink-400">{fDate(e.date)}</td>
                         <td className="px-2 py-2.5 text-white">{EXPENSE_CATS[e.category]}</td>
-                        <td className="px-2 py-2.5 text-ink-400">{e.label}{e.kg ? ` · ${e.kg} kg` : ""}{e.odometer ? ` · ${e.odometer.toLocaleString("fr-FR")} km` : ""}</td>
+                        <td className="px-2 py-2.5 text-ink-400">{e.label}{e.kg ? ` · ${e.kg} kWh` : ""}{e.odometer ? ` · ${e.odometer.toLocaleString("fr-FR")} km` : ""}</td>
                         <td className="px-2 py-2.5 text-right font-medium text-white">{eur(e.amount)}</td>
                         <td className="px-5 py-2.5 text-right">
                           <form action={deleteExpense.bind(null, e.id)}><button className="text-xs text-ink-600 hover:text-rose-300" aria-label="Supprimer">✕</button></form>
@@ -69,7 +69,7 @@ export default async function Depenses() {
               <select name="category" className="field-sm">{Object.entries(EXPENSE_CATS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
               <input name="label" placeholder="Libellé (station, garage…)" className="field-sm" />
               <div className="grid grid-cols-2 gap-2">
-                <input name="kg" inputMode="decimal" placeholder="kg H₂ (plein)" className="field-sm" />
+                <input name="kg" inputMode="decimal" placeholder="kWh (recharge)" className="field-sm" />
                 <input name="odometer" inputMode="numeric" placeholder="Compteur km" className="field-sm" />
               </div>
               <button className="btn-primary w-full !py-2.5">Ajouter la dépense</button>

@@ -6,7 +6,7 @@ export const metadata = { title: "Menu" };
 
 const LINKS = [
   ["/admin/clients", "Clients", "Fiches, historique, chiffre d'affaires"],
-  ["/admin/depenses", "Dépenses", "Hydrogène, entretien, assurance"],
+  ["/admin/depenses", "Dépenses", "Recharge, entretien, assurance"],
   ["/admin/rapports", "Rapports & export", "Bilan mensuel, CSV comptable"],
   ["/admin/messages", "Messages", "Contact et partenaires"],
   ["/admin/factures/nouvelle", "Nouvelle facture", "Libre ou mensuelle"],
