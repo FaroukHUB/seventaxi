@@ -63,7 +63,7 @@ export function forfait(
     label: name,
     detail:
       extraN > 0
-        ? `${base.toFixed(2)} € + ${extraN} passager(s) supplémentaire(s) × ${t.extraPassenger.toFixed(2)} €`
+        ? `${base.toFixed(2).replace(".", ",")} € + ${extraN} passager(s) supplémentaire(s) × ${t.extraPassenger.toFixed(2).replace(".", ",")} €`
         : "Prix fixe officiel, bagages inclus, quel que soit le trafic.",
     lines: [
       { label: name, value: base },
@@ -86,7 +86,7 @@ export function estimateFare(pickup: string, dropoff: string, passengers: number
     label: "Tarif au compteur réglementé",
     detail:
       extra > 0
-        ? `Prix selon taximètre + supplément de ${extra.toFixed(2)} € (à partir du 5e passager).`
+        ? `Prix selon taximètre + supplément de ${extra.toFixed(2).replace(".", ",")} € (à partir du 5e passager).`
         : "Prix selon taximètre (tarif préfectoral).",
   };
 }
