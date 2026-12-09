@@ -19,17 +19,17 @@ export default async function Contact() {
     <>
       <PageHeader kicker="Contact" title="Une question, un devis, une réservation ?" text="Le plus rapide : appelez-nous ou écrivez sur WhatsApp. Nous répondons jour et nuit." />
       <section className="mx-auto grid max-w-7xl gap-6 px-4 py-14 sm:px-6 lg:grid-cols-3">
-        <a href={SITE.phoneHref} className="in-view card group flex items-center gap-4 p-6 hover:border-gold-500/40">
-          <span className="grid size-14 place-items-center border border-gold-600 text-gold-400"><IconPhone size={24} /></span>
+        <a href={SITE.phoneHref} className="in-view card group flex items-center gap-4 rounded-3xl p-6 hover:border-gold-500/40">
+          <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-gold-400/10 text-gold-400 ring-1 ring-gold-400/30"><IconPhone size={24} /></span>
           <span><span className="block text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400">Appel 24/7</span><span className="font-display text-3xl text-white">{SITE.phoneDisplay}</span></span>
         </a>
-        <a href={whatsappLink("Bonjour Seven Taxi,")} target="_blank" rel="noopener" className="in-view card flex items-center gap-4 p-6 hover:border-[#25D366]/40">
-          <span className="grid size-14 place-items-center border border-gold-600 text-gold-400"><IconWhatsApp size={26} /></span>
+        <a href={whatsappLink("Bonjour Seven Taxi,")} target="_blank" rel="noopener" className="in-view card flex items-center gap-4 rounded-3xl p-6 hover:border-[#25D366]/40">
+          <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-gold-400/10 text-gold-400 ring-1 ring-gold-400/30"><IconWhatsApp size={26} /></span>
           <span><span className="block text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400">WhatsApp Business</span><span className="font-display text-3xl text-white">Écrire</span></span>
         </a>
-        <a href={`mailto:${s.company.email}`} className="in-view card flex items-center gap-4 p-6 hover:border-gold-400/40">
-          <span className="grid size-14 place-items-center border border-gold-600 text-gold-400"><IconMail size={24} /></span>
-          <span className="min-w-0"><span className="block text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400">E-mail</span><span className="block truncate font-display text-3xl text-white">{s.company.email}</span></span>
+        <a href={`mailto:${s.company.email}`} className="in-view card flex items-center gap-4 rounded-3xl p-6 hover:border-gold-400/40">
+          <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-gold-400/10 text-gold-400 ring-1 ring-gold-400/30"><IconMail size={24} /></span>
+          <span className="min-w-0"><span className="block text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400">E-mail</span><span className="block truncate font-display text-xl text-white sm:text-2xl">{s.company.email}</span></span>
         </a>
       </section>
 
@@ -42,7 +42,7 @@ export default async function Contact() {
           </div>
           <div id="hotels" className="scroll-mt-24">
             <div className="flex items-center gap-3">
-              <span className="grid size-11 place-items-center border border-gold-600 text-gold-400"><IconBuilding /></span>
+              <span className="grid size-11 place-items-center rounded-2xl bg-gold-400/10 text-gold-400 ring-1 ring-gold-400/30"><IconBuilding /></span>
               <div>
                 <h2 className="font-display text-3xl text-white">Espace hôtels & entreprises</h2>
                 <p className="text-sm text-ink-400">Réceptionnistes, assistants : réservez en priorité pour vos clients.</p>
@@ -55,11 +55,7 @@ export default async function Contact() {
               <li>Accueil pancarte au nom de votre client</li>
             </ul>
             <div className="mt-6"><BookingForm hotel tariffs={s.tariffs} pmrEnabled={s.features.pmrEnabled} onlinePayment={s.features.onlinePaymentEnabled} /></div>
-            <div className="mt-6 card p-6">
-              <h3 className="font-semibold text-white">Devenir partenaire</h3>
-              <p className="mt-1 text-sm text-ink-400">Hôtel, agence, entreprise : ouvrez un compte pour la facturation mensuelle.</p>
-              <div className="mt-4"><ContactForm kind="PARTENAIRE" /></div>
-            </div>
+            <div className="mt-6"><ContactForm kind="PARTENAIRE" title="Devenir partenaire" subtitle="Hôtel, agence, entreprise : ouvrez un compte pour la facturation mensuelle." /></div>
           </div>
         </div>
       </section>
