@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { eur } from "@/lib/format";
 import { AddressInput } from "./AddressInput";
+import { TimePicker } from "./TimePicker";
 import { useEstimate } from "./useEstimate";
 
 function parisNow() {
@@ -102,10 +103,10 @@ export function Simulator() {
               <span className="mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-400">Date</span>
               <input type="date" className={fieldCls} value={date} onChange={(e) => setDate(e.target.value)} />
             </label>
-            <label className="block">
-              <span className="mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-400">Heure</span>
-              <input type="time" className={fieldCls} value={time} onChange={(e) => setTime(e.target.value)} />
-            </label>
+            <div>
+              <label htmlFor="sim-time" className="mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-400">Heure</label>
+              <TimePicker id="sim-time" value={time} onChange={setTime} />
+            </div>
             <div className="col-span-2 sm:col-span-1">
               <span className="mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-400">Passagers</span>
               <div className="flex items-center justify-between rounded-2xl border border-white/10 bg-white/[0.06] p-1.5">

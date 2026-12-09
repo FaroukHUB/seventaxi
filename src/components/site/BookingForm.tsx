@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import { AddressInput } from "./AddressInput";
+import { TimePicker } from "./TimePicker";
 import { useEstimate } from "./useEstimate";
 import type { Settings } from "@/lib/settings";
 import { eur } from "@/lib/format";
@@ -86,6 +87,7 @@ export function BookingForm({ pmrEnabled, onlinePayment, hotel = false }: Props)
   const today = new Date().toISOString().slice(0, 10);
   const [date, setDate] = useState(today);
   const [time, setTime] = useState("");
+  const [timeErr, setTimeErr] = useState(false);
   const { est, loading } = useEstimate({ pickup, dropoff, date, time, passengers });
   const fixed = est?.type === "FORFAIT";
   const last = STEPS.length - 1;
@@ -101,6 +103,7 @@ export function BookingForm({ pmrEnabled, onlinePayment, hotel = false }: Props)
   }
 
   function next() {
+    if (step === 1 && !time) { setTimeErr(true); return; }
     const pane = panes.current[step];
     if (pane) {
       for (const el of pane.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("input,textarea")) {
@@ -244,7 +247,7 @@ export function BookingForm({ pmrEnabled, onlinePayment, hotel = false }: Props)
             </div>
             <div>
               <label className={labelCls} htmlFor="time">Heure</label>
-              <input id="time" name="time" type="time" required value={time} onChange={(e) => setTime(e.target.value)} className={fieldCls} />
+              <TimePicker id="time" name="time" value={time} onChange={(v) => { setTime(v); setTimeErr(false); }} invalid={timeErr} />
             </div>
             <Stepper label="Passagers" name="passengers" value={passengers} set={setPassengers} min={1} max={7} />
             <Stepper label="Bagages" name="luggage" value={luggage} set={setLuggage} min={0} max={10} suffix="+" />
