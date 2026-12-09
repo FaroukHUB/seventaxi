@@ -71,8 +71,22 @@ export default async function Parametres() {
             <F name="orlyRiveGauche" label="Orly ↔ Paris rive gauche" value={s.tariffs.orlyRiveGauche} type="number" />
             <F name="extraPassenger" label="Supplément / passager (5e+)" value={s.tariffs.extraPassenger} type="number" />
             <F name="minimumFare" label="Minimum de course" value={s.tariffs.minimumFare} type="number" />
-            <F name="bookingFee" label="Frais de réservation" value={s.tariffs.bookingFee} type="number" />
+            <F name="bookingFee" label="Réservation immédiate" value={s.tariffs.bookingFee} type="number" />
+            <F name="bookingFeeAdvance" label="Réservation à l'avance" value={s.tariffs.bookingFeeAdvance} type="number" />
             <F name="monthlyRevenue" label="Objectif CA mensuel" value={s.goals.monthlyRevenue} type="number" />
+          </div>
+        </Section>
+
+        <Section title="Compteur (prix au km et à l'heure)">
+          <div className="grid gap-4 p-5 md:grid-cols-4">
+            <F name="priseEnCharge" label="Prise en charge" value={s.tariffs.priseEnCharge} type="number" />
+            <F name="kmA" label="Tarif A – €/km" value={s.tariffs.kmA} type="number" />
+            <F name="kmB" label="Tarif B – €/km" value={s.tariffs.kmB} type="number" />
+            <F name="kmC" label="Tarif C – €/km" value={s.tariffs.kmC} type="number" />
+            <div className="hidden md:block" />
+            <F name="hourA" label="Tarif A – €/heure" value={s.tariffs.hourA} type="number" />
+            <F name="hourB" label="Tarif B – €/heure" value={s.tariffs.hourB} type="number" />
+            <F name="hourC" label="Tarif C – €/heure" value={s.tariffs.hourC} type="number" />
           </div>
         </Section>
 

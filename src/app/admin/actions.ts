@@ -10,7 +10,7 @@ import { findOrCreateCustomer, nextBookingRef, normalizePhone } from "@/lib/book
 import { computeTotals, nextInvoiceNumber, round, type InvoiceLine } from "@/lib/invoices";
 import { getSettings, saveSettings, type Settings } from "@/lib/settings";
 import { parisToDate } from "@/lib/format";
-import { estimateFare } from "@/lib/pricing";
+import { bookingKind, estimateTrip } from "@/lib/trip";
 
 const str = (fd: FormData, k: string) => {
   const v = fd.get(k);
@@ -195,7 +195,8 @@ export async function createBookingManual(fd: FormData) {
   const pickup = str(fd, "pickup") || "";
   const dropoff = str(fd, "dropoff") || "";
   const passengers = num(fd, "passengers") || 1;
-  const est = estimateFare(pickup, dropoff, passengers, s.tariffs);
+  const when = parisToDate(str(fd, "date")!, str(fd, "time")!);
+  const est = await estimateTrip({ pickup, dropoff, date: str(fd, "date")!, time: str(fd, "time")!, passengers, booking: bookingKind(when), tariffs: s.tariffs });
   const customer = phone
     ? await findOrCreateCustomer({ name, phone, email: str(fd, "email"), company: str(fd, "hotelName") })
     : null;
@@ -211,11 +212,11 @@ export async function createBookingManual(fd: FormData) {
       hotelName: str(fd, "hotelName"),
       pickup,
       dropoff,
-      date: parisToDate(str(fd, "date")!, str(fd, "time")!),
+      date: when,
       passengers,
       luggage: num(fd, "luggage") || 0,
       flightNumber: str(fd, "flightNumber"),
-      price: num(fd, "price") ?? est.amount,
+      price: num(fd, "price") ?? (est.type === "FORFAIT" ? est.amount : null),
       priceType: est.type,
       estimate: est.amount,
       paymentMode: str(fd, "paymentMode") || "A_BORD",
@@ -458,6 +459,14 @@ export async function updateSettings(fd: FormData) {
       extraPassenger: n("extraPassenger", cur.tariffs.extraPassenger),
       minimumFare: n("minimumFare", cur.tariffs.minimumFare),
       bookingFee: n("bookingFee", cur.tariffs.bookingFee),
+      bookingFeeAdvance: n("bookingFeeAdvance", cur.tariffs.bookingFeeAdvance),
+      priseEnCharge: n("priseEnCharge", cur.tariffs.priseEnCharge),
+      kmA: n("kmA", cur.tariffs.kmA),
+      kmB: n("kmB", cur.tariffs.kmB),
+      kmC: n("kmC", cur.tariffs.kmC),
+      hourA: n("hourA", cur.tariffs.hourA),
+      hourB: n("hourB", cur.tariffs.hourB),
+      hourC: n("hourC", cur.tariffs.hourC),
     },
     features: {
       pmrEnabled: fd.get("pmrEnabled") === "on",

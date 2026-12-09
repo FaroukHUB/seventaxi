@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 import { db } from "@/lib/db";
 import { createInvoiceFromBooking, deleteBooking, markPaid, markUnpaid, setBookingStatus, updateBooking } from "@/app/admin/actions";
 import { eur, fDate, fDateTime, parisParts, PAY_METHODS, SOURCES, STATUS } from "@/lib/format";
-import { estimateFare, estimatedDuration } from "@/lib/pricing";
+import { estimatedDuration } from "@/lib/pricing";
+import { estimateTrip } from "@/lib/trip";
 import { getSettings } from "@/lib/settings";
 import { whatsappLink } from "@/lib/site";
 import { PayBadge, Section, StatusBadge } from "@/components/admin/ui";
@@ -20,11 +21,16 @@ export default async function BookingPage({ params }: { params: Promise<{ id: st
     getSettings(),
   ]);
   if (!b) notFound();
-  const est = estimateFare(b.pickup, b.dropoff, b.passengers, s.tariffs);
   const p = parisParts(b.date);
+  const est = await estimateTrip({
+    pickup: b.pickup, dropoff: b.dropoff, date: p.ymd, time: p.hm, passengers: b.passengers,
+    booking: b.date.getTime() - b.createdAt.getTime() < 60 * 60_000 ? "IMMEDIATE" : "ADVANCE",
+    tariffs: s.tariffs,
+  });
+  const fixed = est.type === "FORFAIT" ? est.amount : null;
   const when = fDateTime(b.date);
   const phoneWa = b.phone.replace(/^\+/, "");
-  const priceTxt = b.price ? eur(b.price) : est.amount ? eur(est.amount) : "au compteur";
+  const priceTxt = b.price ? eur(b.price) : fixed ? eur(fixed) : est.low ? `environ ${est.low} à ${est.high} € au compteur` : "au compteur";
 
   const templates = [
     ["Confirmer", `Bonjour ${b.name}, c'est Seven Taxi. Votre course ${b.ref} est confirmée : ${when}, ${b.pickup} → ${b.dropoff}, ${b.passengers} passager(s). Prix : ${priceTxt}. Van Peugeot noir. À bientôt !`],
@@ -117,7 +123,7 @@ export default async function BookingPage({ params }: { params: Promise<{ id: st
               <div className="grid grid-cols-2 gap-3">
                 <div>
                   <label className="label">Prix TTC (€)</label>
-                  <input name="price" inputMode="decimal" defaultValue={b.price ?? est.amount ?? ""} className="field-sm" />
+                  <input name="price" inputMode="decimal" defaultValue={b.price ?? fixed ?? ""} className="field-sm" />
                 </div>
                 <div>
                   <label className="label">Type</label>
@@ -144,7 +150,14 @@ export default async function BookingPage({ params }: { params: Promise<{ id: st
               <div className="flex justify-end"><button className="btn-primary !py-2.5">Enregistrer</button></div>
             </form>
             <div className="border-t border-white/[0.07] px-5 py-3 text-xs text-ink-400">
-              Estimation automatique : <span className="text-ink-300">{est.label}{est.amount ? ` — ${eur(est.amount)}` : ""}</span>. {est.detail}
+              Estimation automatique : <span className="text-ink-300">{est.label}{fixed ? ` — ${eur(fixed)}` : ""}</span>. {est.detail}
+              {est.lines && (
+                <ul className="mt-2 space-y-0.5">
+                  {est.lines.map((l) => (
+                    <li key={l.label} className="flex justify-between gap-4"><span>{l.label}</span><span className="text-ink-300">{l.value != null ? eur(l.value) : l.note}</span></li>
+                  ))}
+                </ul>
+              )}
             </div>
           </Section>
 
@@ -176,7 +189,7 @@ export default async function BookingPage({ params }: { params: Promise<{ id: st
                 </div>
               ) : (
                 <form action={markPaid.bind(null, b.id)} className="grid grid-cols-[1fr_1fr_auto] gap-2">
-                  <input name="amount" inputMode="decimal" defaultValue={b.price ?? est.amount ?? ""} placeholder="Montant" className="field-sm" />
+                  <input name="amount" inputMode="decimal" defaultValue={b.price ?? fixed ?? ""} placeholder="Montant" className="field-sm" />
                   <select name="method" defaultValue={b.paymentMode === "EN_LIGNE" ? "EN_LIGNE" : "CB"} className="field-sm">
                     {Object.entries(PAY_METHODS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}
                   </select>

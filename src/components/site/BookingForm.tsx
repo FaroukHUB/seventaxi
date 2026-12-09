@@ -1,7 +1,9 @@
 "use client";
 
-import { useMemo, useState } from "react";
-import { estimateFare } from "@/lib/pricing";
+import { useState } from "react";
+import { AddressInput } from "./AddressInput";
+import { EstimateBox } from "./EstimateBox";
+import { useEstimate } from "./useEstimate";
 import type { Settings } from "@/lib/settings";
 import { eur } from "@/lib/format";
 import { SITE, whatsappLink } from "@/lib/site";
@@ -14,12 +16,6 @@ type Props = {
   hotel?: boolean;
 };
 
-const SUGGESTIONS = [
-  "Aéroport Roissy-CDG", "Aéroport d'Orly", "Aéroport de Beauvais", "Gare du Nord", "Gare de Lyon",
-  "Gare Montparnasse", "Gare de l'Est", "Gare Saint-Lazare", "La Défense", "Bezons",
-  "Disneyland Paris", "Château de Versailles",
-];
-
 export function BookingForm({ tariffs, pmrEnabled, onlinePayment, hotel = false }: Props) {
   const [pickup, setPickup] = useState("");
   const [dropoff, setDropoff] = useState("");
@@ -29,12 +25,10 @@ export function BookingForm({ tariffs, pmrEnabled, onlinePayment, hotel = false 
   const [result, setResult] = useState<{ ref: string; summary: string } | null>(null);
   const [error, setError] = useState("");
 
-  const estimate = useMemo(
-    () => (pickup && dropoff ? estimateFare(pickup, dropoff, passengers, tariffs) : null),
-    [pickup, dropoff, passengers, tariffs],
-  );
-
   const today = new Date().toISOString().slice(0, 10);
+  const [date, setDate] = useState(today);
+  const [time, setTime] = useState("");
+  const { est, loading } = useEstimate({ pickup, dropoff, date, time, passengers });
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -85,7 +79,6 @@ export function BookingForm({ tariffs, pmrEnabled, onlinePayment, hotel = false 
 
   return (
     <form onSubmit={submit} className="card relative overflow-hidden p-5 sm:p-8">
-      <datalist id="lieux">{SUGGESTIONS.map((s) => <option key={s} value={s} />)}</datalist>
 
       {hotel && (
         <div className="mb-5 grid gap-4 sm:grid-cols-2">
@@ -103,20 +96,20 @@ export function BookingForm({ tariffs, pmrEnabled, onlinePayment, hotel = false 
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
           <label className="label" htmlFor="pickup">Départ *</label>
-          <input id="pickup" name="pickup" required list="lieux" className="field" placeholder="Adresse, gare, aéroport…" value={pickup} onChange={(e) => setPickup(e.target.value)} autoComplete="street-address" />
+          <AddressInput id="pickup" name="pickup" required placeholder="Adresse, gare, aéroport…" value={pickup} onChange={setPickup} />
         </div>
         <div>
           <label className="label" htmlFor="dropoff">Arrivée *</label>
-          <input id="dropoff" name="dropoff" required list="lieux" className="field" placeholder="Adresse, gare, aéroport…" value={dropoff} onChange={(e) => setDropoff(e.target.value)} />
+          <AddressInput id="dropoff" name="dropoff" required placeholder="Adresse, gare, aéroport…" value={dropoff} onChange={setDropoff} />
         </div>
         <div className="grid grid-cols-2 gap-3">
           <div>
             <label className="label" htmlFor="date">Date *</label>
-            <input id="date" name="date" type="date" required min={today} defaultValue={today} className="field" />
+            <input id="date" name="date" type="date" required min={today} value={date} onChange={(e) => setDate(e.target.value)} className="field" />
           </div>
           <div>
             <label className="label" htmlFor="time">Heure *</label>
-            <input id="time" name="time" type="time" required className="field" />
+            <input id="time" name="time" type="time" required value={time} onChange={(e) => setTime(e.target.value)} className="field" />
           </div>
         </div>
         <div className="grid grid-cols-2 gap-3">
@@ -163,16 +156,9 @@ export function BookingForm({ tariffs, pmrEnabled, onlinePayment, hotel = false 
       </div>
 
       {/* Estimation */}
-      {estimate && (
-        <div className="mt-5 flex items-start gap-4 border border-gold-400/20 bg-gold-400/[0.06] p-4">
-          <div className="flex-1">
-            <p className="text-xs uppercase tracking-wider text-gold-300">{estimate.label}</p>
-            <p className="mt-1 text-sm text-ink-300">{estimate.detail}</p>
-          </div>
-          {estimate.amount != null && (
-            <p className="font-display text-3xl text-white">{eur(estimate.amount)}</p>
-          )}
-        </div>
+      <EstimateBox est={est} loading={loading} />
+      {est?.type === "COMPTEUR" && est.low != null && (
+        <p className="mt-2 text-xs text-ink-400">Course au compteur réglementé : le prix exact est celui du taximètre. Estimation calculée sur l&apos;itinéraire, l&apos;heure et les tarifs officiels.</p>
       )}
 
       {/* Mode de règlement */}

@@ -4,12 +4,12 @@ import { MAG } from "@/lib/mag";
 import { LANDING } from "@/lib/landing";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["", "/services", "/vehicule", "/tarifs", "/contact", "/mag", "/cgv", "/mentions-legales", "/confidentialite"];
+  const pages = ["", "/services", "/vehicule", "/tarifs", "/simulateur-prix-taxi", "/contact", "/mag", "/cgv", "/mentions-legales", "/confidentialite"];
   return [
     ...pages.map((p) => ({
       url: `${SITE.url}${p}`,
       changeFrequency: "monthly" as const,
-      priority: p === "" ? 1 : p.length < 12 ? 0.8 : 0.3,
+      priority: p === "" ? 1 : p === "/simulateur-prix-taxi" ? 0.9 : ["/mentions-legales", "/confidentialite", "/cgv"].includes(p) ? 0.3 : 0.8,
     })),
     ...LANDING.map((p) => ({
       url: `${SITE.url}/taxi/${p.slug}`,

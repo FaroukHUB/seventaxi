@@ -58,7 +58,8 @@ export default async function Tarifs() {
             <p className="mt-3 text-ink-300">
               Hors forfaits, le prix est calculé au taximètre selon le tarif préfectoral (A, B ou C selon l&apos;heure et la zone). Minimum de course : {eur(t.minimumFare)}.
             </p>
-            <p className="mt-3 text-sm text-ink-400">Longues distances, excursions et mises à disposition : devis gratuit et sans engagement.</p>
+            <p className="mt-3 text-sm text-ink-400">Tarif A : {eur(t.kmA)}/km · B : {eur(t.kmB)}/km · C : {eur(t.kmC)}/km · prise en charge {eur(t.priseEnCharge)}.</p>
+            <Link href="/simulateur-prix-taxi" className="btn-primary mt-5 inline-flex">Simuler le prix de mon trajet</Link>
           </div>
         </div>
 

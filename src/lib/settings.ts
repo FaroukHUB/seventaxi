@@ -25,7 +25,11 @@ export type Settings = {
     orlyRiveGauche: number;
     extraPassenger: number; // supplément à partir du 5e passager
     minimumFare: number;
-    bookingFee: number; // majoration de réservation immédiate / à l'avance
+    bookingFee: number; // supplément réservation immédiate
+    bookingFeeAdvance: number; // supplément réservation à l'avance
+    priseEnCharge: number;
+    kmA: number; kmB: number; kmC: number; // prix au km
+    hourA: number; hourB: number; hourC: number; // prix horaire (attente / circulation lente)
   };
   features: {
     pmrEnabled: boolean;
@@ -62,8 +66,12 @@ export const DEFAULT_SETTINGS: Settings = {
     orlyRiveDroite: 44,
     orlyRiveGauche: 36,
     extraPassenger: 5.5,
-    minimumFare: 7.3,
+    minimumFare: 8,
     bookingFee: 4,
+    bookingFeeAdvance: 7,
+    priseEnCharge: 3,
+    kmA: 1.3, kmB: 1.66, kmC: 1.76,
+    hourA: 39.55, hourB: 52.56, hourC: 43.15,
   },
   features: {
     pmrEnabled: true,

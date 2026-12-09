@@ -3,7 +3,7 @@ import { z } from "zod";
 import { db } from "@/lib/db";
 import { findOrCreateCustomer, nextBookingRef, normalizePhone, notify } from "@/lib/bookings";
 import { parisToDate } from "@/lib/format";
-import { estimateFare } from "@/lib/pricing";
+import { bookingKind, estimateTrip } from "@/lib/trip";
 import { getSettings } from "@/lib/settings";
 
 const schema = z.object({
@@ -56,7 +56,7 @@ export async function POST(req: Request) {
   if (date.getTime() < now - 15 * 60_000)
     return NextResponse.json({ error: "La date de prise en charge est passée" }, { status: 400 });
 
-  const est = estimateFare(d.pickup, d.dropoff, d.passengers, settings.tariffs);
+  const est = await estimateTrip({ pickup: d.pickup, dropoff: d.dropoff, date: d.date, time: d.time, passengers: d.passengers, booking: bookingKind(date), tariffs: settings.tariffs });
   const customer = await findOrCreateCustomer({
     name: d.name, phone: d.phone, email: d.email || null,
     company: d.hotelName || null, type: d.hotelName ? "HOTEL" : "PARTICULIER",
@@ -92,7 +92,7 @@ export async function POST(req: Request) {
 
   await notify(
     `🚖 Nouvelle réservation ${booking.ref} — ${d.date} ${d.time}`,
-    `${d.name} (${d.phone})\n${d.pickup} → ${d.dropoff}\n${d.passengers} pax, ${d.luggage} bagages${d.flightNumber ? `, vol ${d.flightNumber}` : ""}\nPaiement : ${d.paymentMode === "EN_LIGNE" ? "en ligne" : "à bord"}\n${est.label}${est.amount ? ` : ${est.amount} €` : ""}\n${d.notes || ""}`,
+    `${d.name} (${d.phone})\n${d.pickup} → ${d.dropoff}\n${d.passengers} pax, ${d.luggage} bagages${d.flightNumber ? `, vol ${d.flightNumber}` : ""}\nPaiement : ${d.paymentMode === "EN_LIGNE" ? "en ligne" : "à bord"}\n${est.label}${est.type === "FORFAIT" && est.amount ? ` : ${est.amount} €` : est.low ? ` : ${est.low}–${est.high} €` : ""}\n${d.notes || ""}`,
   );
 
   return NextResponse.json({ ref: booking.ref });

@@ -19,6 +19,7 @@ export const NAV = [
   { href: "/services", label: "Services" },
   { href: "/vehicule", label: "Le véhicule" },
   { href: "/tarifs", label: "Tarifs & paiement" },
+  { href: "/simulateur-prix-taxi", label: "Simulateur" },
   { href: "/mag", label: "Le Mag" },
   { href: "/contact", label: "Contact & hôtels" },
 ];
