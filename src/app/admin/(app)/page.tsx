@@ -105,10 +105,9 @@ export default async function Dashboard() {
           )}
         </Section>
 
-        {/* Conseils automatiques */}
-        <Section title="Analyse automatique">
+                <Section title="Chiffres clés">
           {d.insights.length === 0 ? (
-            <Empty>Les conseils apparaîtront après quelques courses.</Empty>
+            <Empty>Pas encore de données.</Empty>
           ) : (
             <ul className="divide-y divide-white/[0.06]">
               {d.insights.map((i) => (

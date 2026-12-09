@@ -132,11 +132,11 @@ export async function getDashboard() {
   const unpaidDone = done.filter((b) => b.paymentStatus !== "PAYE" && b.date >= addDays(today, -60));
   if (unpaidDone.length) alerts.push({ level: "warning", title: `${unpaidDone.length} course(s) terminée(s) non encaissée(s)`, detail: `${unpaidDone.reduce((a, b) => a + revenueOf(b), 0).toFixed(2)} € à encaisser`, href: "/admin/reservations?paiement=NON_PAYE&statut=TERMINEE" });
   const toClose = bookings12m.filter((b) => ["CONFIRMEE", "EN_COURS"].includes(b.status) && b.date < new Date(now.getTime() - 4 * 3600000));
-  if (toClose.length) alerts.push({ level: "info", title: `${toClose.length} course(s) passée(s) à clôturer`, detail: "Marquez-les terminées pour qu'elles comptent dans le CA", href: "/admin/reservations?statut=CONFIRMEE" });
+  if (toClose.length) alerts.push({ level: "info", title: `${toClose.length} course(s) passée(s) à clôturer`, detail: "À marquer terminées", href: "/admin/reservations?statut=CONFIRMEE" });
   if (unreadMessages) alerts.push({ level: "info", title: `${unreadMessages} message(s) non lu(s)`, detail: "Contact et demandes partenaires", href: "/admin/messages" });
   for (const b of upcoming) {
     if (b.status === "CONFIRMEE" && !b.price && b.paymentMode === "EN_LIGNE")
-      alerts.push({ level: "warning", title: "Paiement en ligne sans prix", detail: `${b.ref} : fixez le prix et envoyez le lien`, href: `/admin/reservations/${b.id}` });
+      alerts.push({ level: "warning", title: "Paiement en ligne sans prix", detail: `${b.ref}`, href: `/admin/reservations/${b.id}` });
   }
 
   // --- Insights ---
@@ -144,13 +144,13 @@ export async function getDashboard() {
   const dayNames = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"];
   let best = { d: 0, s: 0, v: 0 };
   heat.forEach((row, d) => row.forEach((v, s) => { if (v > best.v) best = { d, s, v }; }));
-  if (best.v > 2) insights.push({ title: `Pic de demande : le ${dayNames[best.d]} ${slots[best.s]}`, detail: `${best.v} courses sur 12 mois sur ce créneau. Restez disponible et proche de vos zones fortes à ce moment-là.` });
+  if (best.v > 2) insights.push({ title: `Pic de demande : le ${dayNames[best.d]} ${slots[best.s]}`, detail: `${best.v} courses sur 12 mois sur ce créneau.` });
   const topDest = Object.entries(byDest).sort((a, b) => b[1].ca - a[1].ca)[0];
   if (topDest && totalCA12) insights.push({ title: `${topDest[0]} = ${Math.round((topDest[1].ca / totalCA12) * 100)} % de votre CA`, detail: `${topDest[1].n} courses, panier moyen ${(topDest[1].ca / topDest[1].n).toFixed(0)} €.` });
   const topHotel = Object.entries(byHotel).sort((a, b) => b[1].ca - a[1].ca)[0];
-  if (topHotel) insights.push({ title: `Meilleur partenaire : ${topHotel[0]}`, detail: `${topHotel[1].n} courses · ${topHotel[1].ca.toFixed(0)} €. Pensez à le remercier ou proposer la facturation mensuelle.` });
+  if (topHotel) insights.push({ title: `Meilleur partenaire : ${topHotel[0]}`, detail: `${topHotel[1].n} courses · ${topHotel[1].ca.toFixed(0)} €.` });
   const groupRides = done.filter((b) => b.passengers >= 5).length;
-  if (done.length) insights.push({ title: `${Math.round((groupRides / done.length) * 100)} % de courses de groupe (5+ passagers)`, detail: "C'est l'avantage du van : chaque supplément passager augmente le panier moyen." });
+  if (done.length) insights.push({ title: `${Math.round((groupRides / done.length) * 100)} % de courses de groupe (5+ passagers)`, detail: `${groupRides} courses sur ${done.length}.` });
   if (caPrevMonth > 0) {
     const pct = (projection / caPrevMonth - 1) * 100;
     insights.push({ title: `Projection fin de mois : ${projection.toFixed(0)} €`, detail: `${pct >= 0 ? "+" : ""}${pct.toFixed(0)} % par rapport au mois dernier (${caPrevMonth.toFixed(0)} €), au rythme actuel.` });
@@ -164,7 +164,7 @@ export async function getDashboard() {
     if (km > 0) insights.push({ title: `Recharge : ${(cost / km * 100).toFixed(1)} € / 100 km`, detail: `${kg ? (kg / km * 100).toFixed(2) + " kWh/100 km · " : ""}sur ${km.toLocaleString("fr-FR")} km suivis.` });
   }
   const sourceSite = bySource["SITE"]?.n || 0;
-  if (done.length > 5) insights.push({ title: `${Math.round((sourceSite / done.length) * 100)} % des courses viennent du site`, detail: "Ajoutez le lien de réservation à votre fiche Google et à votre signature WhatsApp pour l'augmenter." });
+  if (done.length > 5) insights.push({ title: `${Math.round((sourceSite / done.length) * 100)} % des courses viennent du site`, detail: `${sourceSite} courses sur ${done.length}.` });
 
   return {
     kpi: {

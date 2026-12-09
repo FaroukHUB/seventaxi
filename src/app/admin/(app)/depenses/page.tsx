@@ -27,7 +27,7 @@ export default async function Depenses() {
 
   return (
     <>
-      <PageTitle title="Dépenses" sub="Recharge électrique, entretien, assurance… pour connaître votre vrai bénéfice." />
+      <PageTitle title="Dépenses" />
       <div className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Kpi label="Dépenses du mois" value={eur(totalMonth)} hint={`${month.length} ligne(s)`} />
         <Kpi label="Bénéfice du mois" value={eur(caMonth - totalMonth)} hint={`CA ${eur(caMonth)}`} />

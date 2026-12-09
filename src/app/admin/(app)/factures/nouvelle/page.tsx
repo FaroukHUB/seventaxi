@@ -13,7 +13,7 @@ export default async function NewInvoice() {
 
   return (
     <>
-      <PageTitle title="Nouveau document" sub="Astuce : depuis une réservation, la facture ou le reçu se génère en un clic." />
+      <PageTitle title="Nouveau document" />
       <div className="grid gap-6 xl:grid-cols-[1.4fr_1fr]">
         <Section title="Facture ou reçu libre">
           <form action={createInvoiceManual} className="grid gap-4 p-5 sm:grid-cols-2">
@@ -55,7 +55,6 @@ export default async function NewInvoice() {
 
         <Section title="Facture mensuelle (hôtels & entreprises)">
           <form action={createMonthlyInvoice} className="space-y-4 p-5">
-            <p className="text-sm text-ink-400">Regroupe toutes les courses <strong className="text-ink-300">terminées et non facturées</strong> d&apos;un client sur un mois, en une seule facture détaillée.</p>
             <div>
               <label className="label">Client</label>
               <select name="customerId" required className="field-sm">

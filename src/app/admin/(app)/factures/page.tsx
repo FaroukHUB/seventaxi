@@ -34,7 +34,7 @@ export default async function Factures({ searchParams }: { searchParams: Promise
 
   return (
     <>
-      <PageTitle title="Factures & reçus" sub="Numérotation continue, conforme. Les factures ne se suppriment pas : elles s'annulent.">
+      <PageTitle title="Factures & reçus">
         <a href="/api/admin/export?type=factures" className="btn-ghost !py-2.5">Export comptable</a>
         <Link href="/admin/factures/nouvelle" className="btn-call !py-2.5"><IconPlus size={16} /> Nouvelle</Link>
       </PageTitle>

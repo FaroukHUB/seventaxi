@@ -104,7 +104,7 @@ export async function createPaymentLink(id: string) {
   const b = await db.booking.findUniqueOrThrow({ where: { id } });
   if (!b.price) return { error: "Indiquez d'abord le prix de la course." };
   const key = process.env.STRIPE_SECRET_KEY;
-  if (!key) return { error: "Stripe n'est pas configuré (STRIPE_SECRET_KEY). Collez un lien de paiement manuellement." };
+  if (!key) return { error: "Paiement en ligne indisponible." };
   const body = new URLSearchParams({
     "line_items[0][price_data][currency]": "eur",
     "line_items[0][price_data][product_data][name]": `Course taxi ${b.ref} – ${b.pickup} → ${b.dropoff}`.slice(0, 250),

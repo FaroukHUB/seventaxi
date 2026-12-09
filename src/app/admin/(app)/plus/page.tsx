@@ -5,13 +5,13 @@ import { PageTitle } from "@/components/admin/ui";
 export const metadata = { title: "Menu" };
 
 const LINKS = [
-  ["/admin/clients", "Clients", "Fiches, historique, chiffre d'affaires"],
-  ["/admin/depenses", "Dépenses", "Recharge, entretien, assurance"],
-  ["/admin/rapports", "Rapports & export", "Bilan mensuel, CSV comptable"],
-  ["/admin/messages", "Messages", "Contact et partenaires"],
-  ["/admin/factures/nouvelle", "Nouvelle facture", "Libre ou mensuelle"],
-  ["/admin/parametres", "Paramètres", "Entreprise, tarifs, options du site"],
-  ["/", "Voir le site", "seventaxi.fr"],
+  ["/admin/clients", "Clients"],
+  ["/admin/depenses", "Dépenses"],
+  ["/admin/rapports", "Rapports & export"],
+  ["/admin/messages", "Messages"],
+  ["/admin/factures/nouvelle", "Nouvelle facture"],
+  ["/admin/parametres", "Paramètres"],
+  ["/", "Voir le site"],
 ];
 
 export default function Plus() {
@@ -19,10 +19,10 @@ export default function Plus() {
     <>
       <PageTitle title="Menu" />
       <ul className="card divide-y divide-white/[0.06]">
-        {LINKS.map(([href, l, d]) => (
+        {LINKS.map(([href, l]) => (
           <li key={href}>
             <Link href={href} className="flex items-center justify-between px-5 py-4">
-              <span><span className="block text-white">{l}</span><span className="text-xs text-ink-400">{d}</span></span>
+              <span className="text-white">{l}</span>
               <span className="text-gold-500">→</span>
             </Link>
           </li>

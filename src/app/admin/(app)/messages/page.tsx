@@ -9,7 +9,7 @@ export default async function Messages() {
   const rows = await db.contactMessage.findMany({ orderBy: { createdAt: "desc" }, take: 200 });
   return (
     <>
-      <PageTitle title="Messages" sub="Formulaire de contact et demandes de partenariat." />
+      <PageTitle title="Messages" />
       <div className="space-y-3">
         {rows.length === 0 && <div className="card"><Empty>Aucun message.</Empty></div>}
         {rows.map((m) => (

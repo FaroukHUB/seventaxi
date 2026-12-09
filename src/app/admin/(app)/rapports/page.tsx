@@ -13,7 +13,7 @@ export default async function Rapports() {
 
   return (
     <>
-      <PageTitle title="Rapports & export" sub="Vue mensuelle sur 12 mois et exports pour votre comptable." />
+      <PageTitle title="Rapports & export" />
       <Section title="Chiffre d'affaires mensuel" className="mb-6">
         <div className="p-5"><RevenueChart months={d.months} goal={s.goals.monthlyRevenue} /></div>
       </Section>

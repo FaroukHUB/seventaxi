@@ -103,7 +103,6 @@ export default async function Planning({ searchParams }: { searchParams: Promise
           })}
         </div>
       </div>
-      <p className="mt-3 text-xs text-ink-400">Les blocs indiquent la durée estimée de la course. Les courses entre 0 h et 4 h apparaissent en haut de la grille.</p>
     </>
   );
 }

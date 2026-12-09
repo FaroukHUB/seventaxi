@@ -202,7 +202,7 @@ export default async function BookingPage({ params }: { params: Promise<{ id: st
                   <form action={createInvoiceFromBooking.bind(null, b.id, "RECU")}><button className="btn-sm w-full">+ Reçu</button></form>
                 </div>
               ) : (
-                <p className="text-xs text-ink-400">Indiquez le prix pour générer une facture ou un reçu.</p>
+                null
               )}
             </div>
           </Section>

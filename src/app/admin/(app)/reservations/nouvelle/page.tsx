@@ -8,7 +8,7 @@ export default function NewBooking() {
   const now = parisParts(new Date());
   return (
     <>
-      <PageTitle title="Nouvelle course" sub="Saisie rapide d'une course reçue par téléphone, WhatsApp ou à la volée." />
+      <PageTitle title="Nouvelle course" />
       <form action={createBookingManual} className="card grid max-w-3xl gap-4 p-5 sm:grid-cols-2 sm:p-8">
         <div><label className="label">Nom du client *</label><input name="name" required className="field-sm" /></div>
         <div><label className="label">Téléphone</label><input name="phone" type="tel" className="field-sm" /></div>
