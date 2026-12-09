@@ -72,7 +72,7 @@ export const article: MagArticle = {
     "Roissy-Charles de Gaulle est le premier aéroport de France et l'un des plus grands d'Europe, à environ 25 kilomètres au nord-est de Paris. Pour s'y rendre ou en revenir, le choix ne manque pas, mais il a beaucoup changé ces derniers mois : le RoissyBus au départ d'Opéra a cessé de circuler le 1er mars 2026, une nouvelle ligne express de bus (9517) a été créée, le billet aéroport du RER B est passé à un prix unique, et le CDG Express, annoncé depuis des années, n'est toujours pas en service en décembre 2026. Ce guide fait le point, transport par transport, sur ce qui existe réellement aujourd'hui : RER B, bus de jour et de nuit, train express à venir, TGV, taxi au forfait et VTC. Pour chacun, vous trouverez le prix 2026, le temps de trajet réaliste, les horaires, les pièges à éviter et les situations où il est le plus adapté — seul avec un sac à dos, en famille avec cinq valises, en fauteuil roulant ou pour un vol à 6 h du matin. Les tarifs et horaires cités proviennent des sources officielles consultées en décembre 2026 ; ils peuvent évoluer, et chaque section renvoie vers la page officielle à vérifier avant de partir.",
   image: "/images/mag/guide-roissy-quai.jpg",
   imageAlt: "Quai de gare souterraine d'aéroport avec un train à deux niveaux",
-  readingMinutes: 19,
+  readingMinutes: 27,
   publishedAt: "2026-12-09",
   keywords: [
     "comment aller à Roissy depuis Paris",
