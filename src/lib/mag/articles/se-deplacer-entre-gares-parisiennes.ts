@@ -25,7 +25,7 @@ export const article: MagArticle = {
     "Paris n'a pas de gare centrale. Les trains arrivent dans sept grandes gares, construites au XIXe siècle par des compagnies différentes et tournées chacune vers une partie de la France ou de l'Europe : gare du Nord, gare de l'Est, Saint-Lazare, gare de Lyon, Bercy, Austerlitz et Montparnasse. Un voyage Lille–Marseille, Londres–Bordeaux ou Strasbourg–Rennes oblige donc presque toujours à traverser la ville d'une gare à l'autre. Ce changement de gare inquiète souvent, surtout avec des valises, des enfants ou un horaire serré. Pourtant, il se prépare très bien : la plupart des trajets se font en un seul métro ou RER, certains à pied en une dizaine de minutes, d'autres demandent une correspondance. Ce guide donne, gare par gare, les lignes qui la desservent et les destinations qui en partent, puis une matrice des itinéraires les plus fréquents avec des durées indicatives, les marges à prévoir entre deux trains, le bon titre de transport en 2026, les règles pour les bagages, l'accessibilité, vos droits en cas de correspondance manquée, le taxi entre gares et les précautions contre les pickpockets. Les durées sont des ordres de grandeur : vérifiez toujours l'info trafic le jour du départ, car les travaux sont fréquents.",
   image: "/images/mag/guide-gare-hall.jpg",
   imageAlt: "Grand hall vide d'une gare parisienne historique sous une verrière",
-  readingMinutes: 18,
+  readingMinutes: 28,
   publishedAt: "2026-12-09",
   keywords: [
     "changer de gare à Paris",
@@ -97,7 +97,7 @@ export const article: MagArticle = {
       paragraphs: [
         "La gare du Nord est l'une des gares les plus fréquentées d'Europe. On y prend les Eurostar vers Londres, mais aussi vers Bruxelles, Amsterdam, Rotterdam ou Cologne depuis la fusion avec l'ancien Thalys, ainsi que les TGV et TER vers Lille, Arras, Amiens et le reste des Hauts-de-France. Elle accueille aussi un trafic de banlieue considérable : RER B (vers l'aéroport Charles-de-Gaulle au nord et vers le sud de Paris), RER D et lignes Transilien H et K.",
         "Pour le métro, les lignes 4 et 5 s'arrêtent sous la gare. La ligne 4 file vers Châtelet, Saint-Germain-des-Prés et Montparnasse ; la ligne 5 vers République, Bastille et la gare d'Austerlitz. La station Magenta du RER E, reliée à la gare du Nord par des couloirs, permet de rejoindre Haussmann–Saint-Lazare en une station.",
-        "Les trains pour Londres imposent un passage par l'enregistrement, le contrôle de sécurité et les contrôles aux frontières avant l'accès au quai, à l'étage. Le délai à respecter est indiqué par Eurostar sur votre billet et sur son site : il est nettement plus long que pour un TGV, et les files peuvent s'allonger en période de vacances. Les Eurostar vers Bruxelles, Amsterdam ou Cologne, eux, ne passent pas par ces contrôles et partent des voies du hall principal.",
+        "Les trains pour Londres imposent un passage par l'enregistrement, le contrôle de sécurité et les contrôles aux frontières avant l'accès au quai, à l'étage. Le délai à respecter est indiqué par Eurostar sur votre billet et sur son site : il est nettement plus long que pour un TGV, et les files peuvent s'allonger en période de vacances. Les Eurostar vers Bruxelles, Amsterdam ou Cologne ne sont pas soumis aux contrôles aux frontières propres au Royaume-Uni : suivez les indications de votre billet et des écrans.",
       ],
       list: [
         "Vers la gare de Lyon : RER D direct (environ 8 minutes de trajet selon SNCF Connect), ou RER B jusqu'à Châtelet–Les Halles puis RER A.",
@@ -123,7 +123,7 @@ export const article: MagArticle = {
     {
       title: "Saint-Lazare : la Normandie et la ligne 14",
       paragraphs: [
-        "Saint-Lazare est la grande gare de la Normandie (Rouen, Le Havre, Évreux, Caen, Cherbourg, Deauville selon les saisons) et de l'ouest francilien, avec les lignes Transilien J et L vers Argenteuil, Mantes, Cergy, Saint-Germain-en-Laye, Versailles Rive Droite ou La Défense. Elle ne reçoit pas de TGV.",
+        "Saint-Lazare est la grande gare de la Normandie (Rouen, Le Havre, Évreux, Caen, Cherbourg, Trouville-Deauville) et de l'ouest francilien, avec les lignes Transilien J et L vers Argenteuil, Mantes, Cergy, Saint-Germain-en-Laye, Versailles Rive Droite ou La Défense. Elle ne reçoit pas de TGV.",
         "C'est aussi l'une des gares les mieux connectées de Paris. Les lignes de métro 3, 12, 13 et 14 s'y arrêtent, la ligne 9 est accessible par les couloirs (stations Saint-Augustin et Havre–Caumartin), et le RER E dessert la station Haussmann–Saint-Lazare, reliée à la gare par des couloirs souterrains.",
         "Pour les correspondances, deux lignes font l'essentiel du travail. La ligne 14, automatique et rapide, relie Saint-Lazare à la gare de Lyon en quatre stations (Madeleine, Pyramides, Châtelet, Gare de Lyon), puis à Bercy. La ligne 13 relie Saint-Lazare à Montparnasse–Bienvenüe sans changement. Pour la gare du Nord et la gare de l'Est, on prend le RER E jusqu'à Magenta.",
       ],
@@ -201,8 +201,8 @@ export const article: MagArticle = {
       title: "Les trois liaisons à pied : Nord–Est, Lyon–Austerlitz, Lyon–Bercy",
       paragraphs: [
         "Trois paires de gares sont si proches que la marche est souvent la meilleure option, même avec une valise. Elle évite les escaliers du métro, n'exige aucun ticket et donne une durée prévisible.",
-        "Entre la gare du Nord et la gare de l'Est, comptez environ 500 mètres. Depuis la gare du Nord, sortez côté rue de Dunkerque / rue d'Alsace ; la rue d'Alsace descend par un escalier vers la gare de l'Est, ce qui est pénible avec des bagages lourds : le boulevard de Denain puis le boulevard de Magenta et la rue du 8-Mai-1945 offrent un itinéraire sans marches, un peu plus long. Île-de-France Mobilités estime cette liaison à 8 à 14 minutes à pied.",
-        "Entre la gare de Lyon et Austerlitz, on traverse la Seine par le pont Charles-de-Gaulle, réservé aux piétons et aux véhicules, avec de larges trottoirs. Le trajet fait environ 800 mètres à 1 kilomètre selon le hall de départ, soit 10 à 15 minutes à pied. La cour de la gare d'Austerlitz est vaste : repérez à l'avance si votre train part du hall principal ou des voies situées sous le grand hall en travaux depuis plusieurs années.",
+        "Entre la gare du Nord et la gare de l'Est, comptez environ 500 mètres. Depuis la gare du Nord, sortez côté rue de Dunkerque / rue d'Alsace ; la rue d'Alsace descend par un escalier vers la gare de l'Est, ce qui est pénible avec des bagages lourds : le boulevard de Denain puis le boulevard de Magenta et la rue du 8-Mai-1945 offrent un itinéraire en principe sans marches, un peu plus long. Île-de-France Mobilités estime cette liaison à 8 à 14 minutes à pied.",
+        "Entre la gare de Lyon et Austerlitz, on traverse la Seine par le pont Charles-de-Gaulle, qui dispose de larges trottoirs. Le trajet fait environ 800 mètres à 1 kilomètre selon le hall de départ, soit 10 à 15 minutes à pied. La gare d'Austerlitz est vaste : repérez à l'avance sur les écrans la voie de votre train pour ne pas perdre de temps.",
         "Entre la gare de Lyon et Bercy, il suffit de longer la rue de Bercy vers le sud-est : environ 10 minutes. C'est le trajet le plus simple de Paris, à condition de ne pas confondre les deux gares au moment de partir.",
       ],
       list: [
@@ -285,7 +285,7 @@ export const article: MagArticle = {
       paragraphs: [
         "Le métro parisien historique reste peu accessible : la plupart des stations n'ont ni ascenseur ni accès de plain-pied, et la RATP reconnaît qu'une mise en accessibilité totale du réseau ancien n'est pas possible à court terme. La grande exception est la ligne 14, accessible en autonomie sur toutes ses stations. Or elle dessert justement Saint-Lazare, la gare de Lyon et Bercy : c'est un atout précieux pour les voyageurs en fauteuil roulant.",
         "Le RER est partiellement accessible, avec des ascenseurs dans de nombreuses gares, mais une lacune parfois importante entre le quai et le train. Les bus parisiens, dont le 91 qui relie plusieurs grandes gares, sont équipés de palettes et d'emplacements pour fauteuil. Avant le voyage, consultez le registre d'accessibilité de la RATP et l'état des ascenseurs, qui peuvent être en panne.",
-        "Dans les gares SNCF, un service d'assistance gratuit aide à monter et descendre du train et à cheminer dans la gare. Depuis 2026, les demandes d'assistance en gare passent par la plateforme Assist'enGare, qui remplace les anciens services régionaux ; la ligne Accès Plus reste joignable par téléphone. Réservez l'assistance dès l'achat de votre billet, et au plus tard dans le délai indiqué par la SNCF (24 heures selon les informations publiées en 2026). Sans réservation, l'assistance n'est pas garantie.",
+        "Dans les gares SNCF, un service d'assistance gratuit aide à monter et descendre du train et à cheminer dans la gare. Les demandes d'assistance en gare passent désormais par la plateforme Assist'enGare, qui remplace les anciens services régionaux ; la ligne Accès Plus reste joignable par téléphone. Réservez l'assistance dès l'achat de votre billet, et au plus tard dans le délai indiqué par la SNCF (24 heures selon les informations publiées en 2026). Sans réservation, l'assistance n'est pas garantie.",
       ],
       list: [
         "Saint-Lazare ↔ gare de Lyon ↔ Bercy : ligne 14, accessible en autonomie.",
@@ -314,16 +314,24 @@ export const article: MagArticle = {
         "Conservez tous vos justificatifs pour une éventuelle demande de compensation.",
       ],
       tips: [
-        "Les compensations pour retard (comme la garantie G30 sur les TGV INOUI et Intercités) se calculent à l'arrivée à la destination finale : gardez vos billets jusqu'au bout du voyage.",
+        "En cas de retard, des compensations peuvent s'appliquer selon le train et le transporteur (par exemple la garantie G30 de la SNCF sur les TGV INOUI et Intercités) : gardez vos billets et justificatifs jusqu'au bout du voyage.",
       ],
       links: [SNCF_CORRESPONDANCE],
     },
     {
-      title: "Le taxi entre deux gares : quand c'est pertinent et combien ça coûte",
+      title: "Le taxi entre deux gares : quand c'est pertinent, combien ça coûte, et le taxi van en groupe",
       paragraphs: [
         "Pour un voyageur seul et léger, le métro ou le RER restent presque toujours plus rapides et moins chers que le taxi, surtout aux heures de pointe où la circulation est dense autour des gares. Le taxi devient intéressant dans plusieurs cas : beaucoup de bagages, des enfants en bas âge, une personne âgée ou à mobilité réduite, un trajet tard le soir quand le métro est moins fréquent, ou une liaison avec changement (Montparnasse ↔ gare de l'Est, par exemple). À plusieurs, le coût par personne se rapproche aussi de celui des transports en commun.",
         "Chaque grande gare dispose d'une station de taxis officielle, signalée par des panneaux « Taxis » dans le hall. Prenez toujours votre taxi à cette station ou réservez-le : les taxis parisiens sont reconnaissables à leur lumineux « TAXI PARISIEN » sur le toit, et le racolage dans les halls par des chauffeurs non autorisés est illégal. Aux heures d'arrivée des TGV et Eurostar, la file d'attente peut être longue.",
         "Entre deux gares parisiennes, la course est payée au compteur, selon les tarifs réglementés fixés par arrêté pour 2026 : prise en charge de 3 €, puis 1,30 € par kilomètre en tarif A, 1,66 € en tarif B et 1,76 € en tarif C selon le jour, l'heure et la zone, avec une course minimum de 8 €. À l'arrêt ou au ralenti, le compteur facture le temps passé : dans les embouteillages, le prix dépend donc davantage de la circulation que de la distance. Pour estimer une course précise, utilisez notre simulateur de prix.",
+        "Au-delà de quatre passagers, un taxi classique ne suffit plus et il faut deux voitures. Un taxi van permet de garder le groupe ensemble avec ses bagages. Seven Taxi est l'une des options possibles pour ce type de trajet : un taxi van 100 % électrique jusqu'à 7 places, avec un grand coffre, des portes coulissantes, une climatisation multizone et des vitres teintées.",
+        "Le véhicule est aussi équipé pour le transport de personnes en fauteuil roulant (TPMR) : rampe arrière antidérapante et plancher surbaissé, ancrage 4 points homologué et ceinture dédiée. Il peut accueillir 1 fauteuil roulant et jusqu'à 5 accompagnants, ou jusqu'à 7 passagers assis. Pour un changement de gare avec horaire serré, réservez à l'avance en indiquant votre numéro de train d'arrivée, le nombre de passagers et de bagages, et l'heure du train suivant.",
+      ],
+      list: [
+        "Pour qui : familles nombreuses, groupes d'amis, voyageurs très chargés, personnes en fauteuil roulant et leurs accompagnants.",
+        "Avantages : un seul véhicule, pas d'escaliers ni de portillons, prise en charge à la station ou au point de rendez-vous convenu.",
+        "Limites : soumis à la circulation, souvent dense autour des gares aux heures de pointe ; prévoyez la même marge qu'en transports en commun.",
+        "Réservation : en ligne ou par téléphone, prix au compteur entre gares avec estimation préalable.",
       ],
       image: { src: "/images/mag/guide-gare-taxis.jpg", alt: "Station de taxis de nuit devant une gare parisienne avec un van électrique noir", caption: "Chaque grande gare parisienne dispose d'une station de taxis officielle (image d'illustration)." },
       table: {
@@ -346,24 +354,9 @@ export const article: MagArticle = {
         { label: "Simulateur de prix taxi", href: "/simulateur-prix-taxi", note: "estimez une course entre deux gares" },
         { label: "Nos tarifs", href: "/tarifs" },
         { label: "Guide : les gares parisiennes en taxi", href: "/mag/gares-parisiennes-taxi" },
-        PREFECTURE,
-      ],
-    },
-    {
-      title: "En groupe, en famille ou avec un fauteuil : le taxi van 7 places",
-      paragraphs: [
-        "Au-delà de quatre passagers, un taxi classique ne suffit plus et il faut deux voitures. Un taxi van permet de garder le groupe ensemble avec ses bagages. Seven Taxi est l'une des options possibles pour ce type de trajet : un taxi van 100 % électrique jusqu'à 7 places, avec un grand coffre, des portes coulissantes, une climatisation multizone et des vitres teintées.",
-        "Le véhicule est aussi équipé pour le transport de personnes en fauteuil roulant (TPMR) : rampe arrière antidérapante et plancher surbaissé, ancrage 4 points homologué et ceinture dédiée. Il peut accueillir 1 fauteuil roulant et jusqu'à 5 accompagnants, ou jusqu'à 7 passagers assis. Pour un changement de gare avec horaire serré, réservez à l'avance en indiquant votre numéro de train d'arrivée, le nombre de passagers et de bagages, et l'heure du train suivant.",
-      ],
-      list: [
-        "Pour qui : familles nombreuses, groupes d'amis, voyageurs très chargés, personnes en fauteuil roulant et leurs accompagnants.",
-        "Avantages : un seul véhicule, pas d'escaliers ni de portillons, prise en charge à la station ou au point de rendez-vous convenu.",
-        "Limites : soumis à la circulation, souvent dense autour des gares aux heures de pointe ; prévoyez la même marge qu'en transports en commun.",
-        "Réservation : en ligne ou par téléphone, prix au compteur entre gares avec estimation préalable.",
-      ],
-      links: [
         { label: "Réserver un taxi van", href: "/reservation" },
         { label: "Guide : taxi PMR à Paris", href: "/mag/taxi-pmr-paris-fauteuil-roulant" },
+        PREFECTURE,
       ],
     },
     {

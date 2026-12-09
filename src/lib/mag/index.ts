@@ -16,9 +16,19 @@ import { article as versaillesDepuisParis } from "./articles/versailles-depuis-p
 import { article as laDefenseBezonsTransportGroupe } from "./articles/la-defense-bezons-transport-groupe";
 import { article as garesParisiennesTaxi } from "./articles/gares-parisiennes-taxi";
 import { article as taxiPmrParisFauteuilRoulant } from "./articles/taxi-pmr-paris-fauteuil-roulant";
+import { article as guideRoissy } from "./articles/comment-aller-a-roissy-cdg-depuis-paris";
+import { article as guideOrly } from "./articles/comment-aller-a-orly-depuis-paris";
+import { article as guideGares } from "./articles/se-deplacer-entre-gares-parisiennes";
+import { article as guideMetro } from "./articles/metro-paris-sites-touristiques-quelle-ligne";
+import { article as guidePmr } from "./articles/paris-fauteuil-roulant-transports-accessibles";
 import type { MagArticle } from "./types";
 
 export const MAG: MagArticle[] = [
+  guideRoissy,
+  guideOrly,
+  guideGares,
+  guideMetro,
+  guidePmr,
   queFaireAParisCeWeekEnd,
   roissyCdgParisEnGroupe,
   orlyParisTaxiVan,
