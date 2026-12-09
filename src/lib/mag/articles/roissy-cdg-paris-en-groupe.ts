@@ -61,7 +61,7 @@ export const article: MagArticle = {
         head: ["Option", "Arrivée dans Paris", "Avec bagages", "En groupe de 5 à 7"],
         rows: [
           ["RER B", "Gare du Nord, Châtelet-Les Halles, Saint-Michel, Denfert-Rochereau…", "Escaliers, affluence aux heures de pointe", "Économique, mais un titre par personne et des correspondances"],
-          ["Roissybus", "Opéra", "Espace bagages dans le bus", "Pratique si l'hébergement est proche de l'Opéra"],
+          ["Bus 350, 351 et Express 9517", "Gare de l'Est, Nation ou Saint-Denis Pleyel selon la ligne", "Place limitée, trajet soumis au trafic", "Long avec un groupe ; le Roissybus Opéra n'existe plus depuis mars 2026"],
           ["Bus de nuit Noctilien", "Plusieurs gares parisiennes", "Peu adapté aux grosses valises", "Solution de dépannage la nuit"],
           ["2 taxis classiques", "Porte à porte", "Coffres limités", "Groupe séparé, deux forfaits à payer"],
           ["1 taxi van 7 places", "Porte à porte", "Grand coffre", "Tout le monde ensemble, un forfait + suppléments passagers"],
@@ -81,9 +81,9 @@ export const article: MagArticle = {
       links: [RATP, IDFM],
     },
     {
-      title: "Les bus : Roissybus et Noctilien",
+      title: "Les bus : lignes 350, 351, 9517 et Noctilien",
       paragraphs: [
-        "Le Roissybus, exploité par la RATP, relie directement les terminaux de Roissy-CDG au quartier de l'Opéra. Il évite les correspondances et dispose d'un espace pour les bagages. Il convient bien si votre hébergement se trouve à proximité de l'Opéra ou des Grands Boulevards ; sinon, il faudra reprendre un métro ou un taxi à l'arrivée.",
+        "Le Roissybus, qui reliait directement les terminaux au quartier de l'Opéra, a cessé de circuler le 1er mars 2026. De jour, il reste les bus 350 et 351, plus lents car ils marquent de nombreux arrêts, et la ligne Express 9517 vers Saint-Denis Pleyel. Ils évitent les escaliers du RER, mais il faudra le plus souvent reprendre un métro ou un taxi à l'arrivée. Le détail est dans notre guide « Comment aller à Roissy-CDG depuis Paris ».",
         "La nuit, quand le RER ne circule plus, les bus Noctilien desservent l'aéroport et rejoignent plusieurs gares parisiennes. Ils rendent service, mais le trajet est long, les arrêts nombreux et la place pour les grosses valises limitée. Les horaires, fréquences et tarifs de ces lignes sont publiés sur les sites de la RATP et d'Île-de-France Mobilités.",
       ],
       list: [
@@ -92,7 +92,7 @@ export const article: MagArticle = {
         "Limite : temps de parcours dépendant du trafic, comme pour la route.",
         "Pour les groupes : chacun porte ses bagages, et il faut parfois patienter pour monter tous ensemble.",
       ],
-      links: [RATP],
+      links: [RATP, { label: "Guide complet : comment aller à Roissy-CDG depuis Paris", href: "/mag/comment-aller-a-roissy-cdg-depuis-paris" }],
     },
     {
       title: "Le forfait taxi Roissy-CDG ↔ Paris : prix fixe, bagages inclus",
@@ -245,7 +245,7 @@ export const article: MagArticle = {
     {
       title: "Taxi ou transports en commun : comment choisir ?",
       paragraphs: [
-        "Il n'y a pas de réponse unique. Si vous voyagez à deux, léger, et que votre hôtel est près d'une station du RER B, le train reste une option logique et économique. Si votre hôtel est près de l'Opéra, le Roissybus peut suffire.",
+        "Il n'y a pas de réponse unique. Si vous voyagez à deux, léger, et que votre hôtel est près d'une station du RER B, le train reste une option logique et économique.",
         "Dès que le groupe dépasse quatre personnes, que les bagages s'accumulent, que des enfants ou une personne âgée font partie du voyage, ou que la destination est mal desservie, le taxi van au forfait devient souvent la solution la plus simple. Faites le calcul en multipliant le prix des titres de transport par le nombre de voyageurs, et ajoutez-y la fatigue des correspondances : la différence est parfois moins grande qu'on ne l'imagine.",
         "Pour préparer la suite de votre séjour — visites, musées, événements —, les sites de l'Office de Tourisme de Paris et de Visit Paris Region sont de bonnes sources officielles.",
       ],

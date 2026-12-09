@@ -11,7 +11,7 @@ export const article: MagArticle = {
     "Se déplacer à Paris en fauteuil roulant reste un exercice de préparation. La capitale a fait de vrais progrès, accélérés par les Jeux olympiques et paralympiques de 2024, mais l'accessibilité varie énormément d'un mode de transport à l'autre : les bus et les tramways sont très largement utilisables en autonomie, alors que le métro historique, construit à partir de 1900, reste en grande partie inaccessible. Entre les deux, le RER, les trains Transilien, les grandes gares, les aéroports, le service de transport à la demande PAM et les taxis accessibles obéissent chacun à des règles et à des délais de réservation différents. Ce guide fait le point, mode par mode, sur ce qui fonctionne réellement en décembre 2026, sur les démarches à anticiper (carte mobilité inclusion, assistance en gare ou à l'aéroport, réservation PAM), sur les tarifs pour les accompagnants et sur les outils pour préparer un itinéraire. Les chiffres cités proviennent des sites officiels (Île-de-France Mobilités, RATP, SNCF, Paris Aéroport, services de l'État) ; ils évoluent régulièrement, aussi nous vous invitons à les revérifier avant chaque déplacement important.",
   image: "/images/mag/guide-pmr-bus.jpg",
   imageAlt: "Bus urbain à plancher bas avec rampe d'accès déployée à un arrêt parisien",
-  readingMinutes: 18,
+  readingMinutes: 25,
   publishedAt: "2026-12-09",
   keywords: [
     "Paris fauteuil roulant transports",
