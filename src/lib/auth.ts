@@ -3,6 +3,8 @@ import { SignJWT, jwtVerify } from "jose";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import bcrypt from "bcryptjs";
+import { createHash } from "node:crypto";
+import { db } from "./db";
 
 const COOKIE = "st_session";
 
@@ -12,9 +14,30 @@ function secret() {
   return new TextEncoder().encode(s);
 }
 
+const PWD_KEY = "admin_password_hash";
+
+/** Mot de passe choisi depuis l'admin (prioritaire sur la configuration du serveur). */
+async function storedHash() {
+  const row = await db.setting.findUnique({ where: { key: PWD_KEY } });
+  return row?.value || null;
+}
+
+/** Empreinte du mot de passe actuel : change à chaque nouveau mot de passe, ce qui déconnecte les autres appareils. */
+async function passwordVersion() {
+  const h = (await storedHash()) || process.env.ADMIN_PASSWORD_HASH || process.env.ADMIN_PASSWORD || "";
+  return createHash("sha256").update(h).digest("hex").slice(0, 16);
+}
+
+export async function setAdminPassword(password: string) {
+  const hash = await bcrypt.hash(password, 12);
+  await db.setting.upsert({ where: { key: PWD_KEY }, update: { value: hash }, create: { key: PWD_KEY, value: hash } });
+}
+
 export async function checkCredentials(email: string, password: string) {
   const expectedEmail = (process.env.ADMIN_EMAIL || "").trim().toLowerCase();
   if (!expectedEmail || email.trim().toLowerCase() !== expectedEmail) return false;
+  const stored = await storedHash();
+  if (stored) return bcrypt.compare(password, stored);
   const hash = process.env.ADMIN_PASSWORD_HASH;
   if (hash) return bcrypt.compare(password, hash);
   const plain = process.env.ADMIN_PASSWORD;
@@ -22,7 +45,7 @@ export async function checkCredentials(email: string, password: string) {
 }
 
 export async function createSession(email: string) {
-  const token = await new SignJWT({ email })
+  const token = await new SignJWT({ email, pv: await passwordVersion() })
     .setProtectedHeader({ alg: "HS256" })
     .setIssuedAt()
     .setExpirationTime("30d")
@@ -45,6 +68,7 @@ export async function getSession() {
   if (!token) return null;
   try {
     const { payload } = await jwtVerify(token, secret());
+    if (payload.pv !== (await passwordVersion())) return null;
     return payload as { email: string };
   } catch {
     return null;

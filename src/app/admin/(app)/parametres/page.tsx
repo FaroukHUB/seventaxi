@@ -2,6 +2,7 @@ import { updateSettings } from "@/app/admin/actions";
 import { getSettings } from "@/lib/settings";
 import { PageTitle, Section } from "@/components/admin/ui";
 import { SaveButton } from "@/components/admin/SaveButton";
+import { PasswordForm } from "@/components/admin/PasswordForm";
 
 export const metadata = { title: "Paramètres" };
 
@@ -77,6 +78,10 @@ export default async function Parametres() {
 
         <div className="sticky bottom-20 flex justify-end lg:bottom-4"><SaveButton /></div>
       </form>
+
+      <Section title="Mot de passe" className="mt-6">
+        <PasswordForm />
+      </Section>
     </>
   );
 }

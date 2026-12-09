@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { db } from "@/lib/db";
-import { checkCredentials, createSession, destroySession, requireAdmin } from "@/lib/auth";
+import { checkCredentials, createSession, destroySession, requireAdmin, setAdminPassword } from "@/lib/auth";
 import { findOrCreateCustomer, nextBookingRef, normalizePhone } from "@/lib/bookings";
 import { computeTotals, nextInvoiceNumber, round, type InvoiceLine } from "@/lib/invoices";
 import { getSettings, saveSettings, type Settings } from "@/lib/settings";
@@ -36,6 +36,19 @@ export async function login(_: unknown, fd: FormData) {
   attempts.delete(email);
   await createSession(email);
   redirect("/admin");
+}
+
+export async function changePassword(_: unknown, fd: FormData) {
+  const session = await requireAdmin();
+  const raw = (k: string) => { const v = fd.get(k); return typeof v === "string" ? v : ""; };
+  const current = raw("current"), next = raw("next"), confirm = raw("confirm");
+  if (!(await checkCredentials(session.email, current))) return { error: "Mot de passe actuel incorrect." };
+  if (next.length < 10) return { error: "Le nouveau mot de passe doit faire au moins 10 caractères." };
+  if (next !== confirm) return { error: "Les deux nouveaux mots de passe ne sont pas identiques." };
+  if (next === current) return { error: "Le nouveau mot de passe doit être différent de l'actuel." };
+  await setAdminPassword(next);
+  await createSession(session.email);
+  return { ok: true };
 }
 
 export async function logout() {
