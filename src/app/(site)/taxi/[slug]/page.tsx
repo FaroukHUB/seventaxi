@@ -156,7 +156,7 @@ export default async function Landing({ params }: { params: Promise<{ slug: stri
             <p className="mt-4 text-[15px] leading-relaxed text-ink-300">Nous vous confirmons la course rapidement par téléphone ou WhatsApp.</p>
             <a href={SITE.phoneHref} className="mt-8 flex items-center gap-3 font-display text-3xl text-gold-400 hover:text-gold-300"><IconPhone size={22} /> {SITE.phoneDisplay}</a>
           </div>
-          <div className="rounded-2xl p-1">
+          <div>
             <BookingForm tariffs={s.tariffs} pmrEnabled={s.features.pmrEnabled} onlinePayment={s.features.onlinePaymentEnabled} />
           </div>
         </div>

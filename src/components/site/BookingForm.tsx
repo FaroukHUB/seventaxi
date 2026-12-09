@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { AddressInput } from "./AddressInput";
-import { EstimateBox } from "./EstimateBox";
 import { useEstimate } from "./useEstimate";
 import type { Settings } from "@/lib/settings";
 import { eur } from "@/lib/format";
@@ -16,10 +15,63 @@ type Props = {
   hotel?: boolean;
 };
 
-export function BookingForm({ tariffs, pmrEnabled, onlinePayment, hotel = false }: Props) {
+const QUICK = ["Aéroport Roissy-CDG", "Aéroport d'Orly", "Gare du Nord", "Gare de Lyon", "Disneyland Paris"];
+
+const fieldCls =
+  "w-full rounded-2xl border border-white/10 bg-white/[0.06] px-4 py-3.5 text-[15px] text-white placeholder:text-ink-400 outline-none transition focus:border-gold-400/70 focus:bg-white/[0.09] focus:ring-4 focus:ring-gold-400/15";
+const labelCls = "mb-1.5 block text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-400";
+
+function Svg({ d, className = "h-4 w-4" }: { d: string; className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+      <path d={d} />
+    </svg>
+  );
+}
+
+function Step({ n, title }: { n: React.ReactNode; title: string }) {
+  return (
+    <div className="mb-4 flex items-center gap-3">
+      <span className="grid h-7 w-7 place-items-center rounded-full bg-gradient-to-b from-gold-300 to-gold-500 text-xs font-bold text-ink-950">{n}</span>
+      <p className="font-display text-base font-semibold text-white">{title}</p>
+      <span className="h-px flex-1 bg-gradient-to-r from-white/10 to-transparent" />
+    </div>
+  );
+}
+
+function Stepper({ label, name, value, set, min, max, suffix }: { label: string; name: string; value: number; set: (n: number) => void; min: number; max: number; suffix?: string }) {
+  return (
+    <div>
+      <span className={labelCls}>{label}</span>
+      <input type="hidden" name={name} value={value} />
+      <div className="flex items-center justify-between rounded-2xl border border-white/10 bg-white/[0.06] p-1.5">
+        <button type="button" aria-label={`${label} : un de moins`} disabled={value <= min} onClick={() => set(Math.max(min, value - 1))} className="grid h-9 w-9 place-items-center rounded-xl bg-white/[0.06] text-lg text-white transition hover:bg-gold-400/20 disabled:opacity-30">−</button>
+        <span className="font-display text-lg font-semibold text-white" aria-live="polite">{value === max && suffix ? `${value}${suffix}` : value}</span>
+        <button type="button" aria-label={`${label} : un de plus`} disabled={value >= max} onClick={() => set(Math.min(max, value + 1))} className="grid h-9 w-9 place-items-center rounded-xl bg-white/[0.06] text-lg text-white transition hover:bg-gold-400/20 disabled:opacity-30">+</button>
+      </div>
+    </div>
+  );
+}
+
+function Toggle({ name, children }: { name: string; children: React.ReactNode }) {
+  return (
+    <label className="group relative cursor-pointer">
+      <input type="checkbox" name={name} className="peer sr-only" />
+      <span className="flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-2 text-[13px] font-medium text-ink-300 transition group-hover:border-white/25 peer-checked:border-gold-400/60 peer-checked:bg-gold-400/15 peer-checked:text-gold-300 peer-focus-visible:ring-4 peer-focus-visible:ring-gold-400/20">
+        <span className="grid h-4 w-4 place-items-center rounded-full border border-white/30 text-transparent transition group-has-[:checked]:border-gold-400 group-has-[:checked]:bg-gold-400 group-has-[:checked]:text-ink-950">
+          <IconCheck size={10} strokeWidth={3.5} />
+        </span>
+        {children}
+      </span>
+    </label>
+  );
+}
+
+export function BookingForm({ pmrEnabled, onlinePayment, hotel = false }: Props) {
   const [pickup, setPickup] = useState("");
   const [dropoff, setDropoff] = useState("");
   const [passengers, setPassengers] = useState(4);
+  const [luggage, setLuggage] = useState(4);
   const [payment, setPayment] = useState<"A_BORD" | "EN_LIGNE">("A_BORD");
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [result, setResult] = useState<{ ref: string; summary: string } | null>(null);
@@ -29,6 +81,10 @@ export function BookingForm({ tariffs, pmrEnabled, onlinePayment, hotel = false 
   const [date, setDate] = useState(today);
   const [time, setTime] = useState("");
   const { est, loading } = useEstimate({ pickup, dropoff, date, time, passengers });
+  const fixed = est?.type === "FORFAIT";
+
+  const fill = (place: string) => (!pickup ? setPickup(place) : place !== pickup ? setDropoff(place) : null);
+  const swap = () => { setPickup(dropoff); setDropoff(pickup); };
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -55,115 +111,155 @@ export function BookingForm({ tariffs, pmrEnabled, onlinePayment, hotel = false 
     }
   }
 
+  const shell =
+    "theme-dark relative overflow-hidden rounded-[28px] bg-[radial-gradient(120%_70%_at_0%_0%,#2a2210_0%,#0f0e0c_45%,#0a0a09_100%)] shadow-[0_30px_80px_-30px_rgba(20,15,5,0.65)] ring-1 ring-gold-400/20";
+
   if (state === "done" && result) {
     return (
-      <div className="card p-6 text-center sm:p-10">
-        <div className="mx-auto grid size-16 place-items-center rounded-full bg-gold-500/15 text-gold-400">
-          <IconCheck size={32} />
+      <div className={`${shell} p-6 text-center sm:p-10`}>
+        <div className="mx-auto grid size-20 place-items-center rounded-3xl bg-gold-400/15 text-gold-300 ring-1 ring-gold-400/30">
+          <IconCheck size={36} />
         </div>
-        <h3 className="mt-5 font-display text-3xl text-white">Demande bien reçue !</h3>
-        <p className="mt-2 text-ink-300">
-          Référence <strong className="text-white">{result.ref}</strong>. Nous vous confirmons la course par
+        <h3 className="mt-6 font-display text-3xl font-bold text-white">Demande bien reçue !</h3>
+        <p className="mx-auto mt-3 max-w-md text-ink-300">
+          Référence <strong className="rounded-lg bg-white/10 px-2 py-0.5 text-white">{result.ref}</strong>. Nous vous confirmons la course par
           téléphone ou WhatsApp dans les plus brefs délais.
           {payment === "EN_LIGNE" && " Vous recevrez ensuite un lien de paiement sécurisé."}
         </p>
-        <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
-          <a href={whatsappLink(`Bonjour, je viens de réserver sur le site. ${result.summary}`)} target="_blank" rel="noopener" className="btn-call">
+        <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+          <a href={whatsappLink(`Bonjour, je viens de réserver sur le site. ${result.summary}`)} target="_blank" rel="noopener" className="flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-b from-gold-300 to-gold-500 px-6 py-3.5 text-sm font-bold text-ink-950 shadow-lg shadow-gold-500/25">
             <IconWhatsApp size={18} /> Confirmer sur WhatsApp
           </a>
-          <a href={SITE.phoneHref} className="btn-ghost"><IconPhone size={18} /> {SITE.phoneDisplay}</a>
+          <a href={SITE.phoneHref} className="flex items-center justify-center gap-2 rounded-2xl border border-white/15 px-6 py-3.5 text-sm font-semibold text-white hover:border-gold-400/60"><IconPhone size={18} /> {SITE.phoneDisplay}</a>
         </div>
       </div>
     );
   }
 
   return (
-    <form onSubmit={submit} className="card relative overflow-hidden p-5 sm:p-8">
+    <form onSubmit={submit} className={`${shell} p-5 sm:p-8`}>
+      <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-gold-400/10 blur-3xl" />
 
       {hotel && (
-        <div className="mb-5 grid gap-4 sm:grid-cols-2">
-          <div>
-            <label className="label" htmlFor="hotelName">Hôtel / entreprise *</label>
-            <input id="hotelName" name="hotelName" required className="field" placeholder="Nom de l'établissement" />
-          </div>
-          <div>
-            <label className="label" htmlFor="roomNumber">Chambre / référence client</label>
-            <input id="roomNumber" name="roomNumber" className="field" placeholder="Ex. 214" />
+        <div className="relative mb-7">
+          <Step n="✦" title="Établissement" />
+          <div className="grid gap-3 sm:grid-cols-2">
+            <div>
+              <label className={labelCls} htmlFor="hotelName">Hôtel / entreprise *</label>
+              <input id="hotelName" name="hotelName" required className={fieldCls} placeholder="Nom de l'établissement" />
+            </div>
+            <div>
+              <label className={labelCls} htmlFor="roomNumber">Chambre / référence client</label>
+              <input id="roomNumber" name="roomNumber" className={fieldCls} placeholder="Ex. 214" />
+            </div>
           </div>
         </div>
       )}
 
-      <div className="grid gap-4 sm:grid-cols-2">
-        <div>
-          <label className="label" htmlFor="pickup">Départ *</label>
-          <AddressInput id="pickup" name="pickup" required placeholder="Adresse, gare, aéroport…" value={pickup} onChange={setPickup} />
-        </div>
-        <div>
-          <label className="label" htmlFor="dropoff">Arrivée *</label>
-          <AddressInput id="dropoff" name="dropoff" required placeholder="Adresse, gare, aéroport…" value={dropoff} onChange={setDropoff} />
-        </div>
-        <div className="grid grid-cols-2 gap-3">
-          <div>
-            <label className="label" htmlFor="date">Date *</label>
-            <input id="date" name="date" type="date" required min={today} value={date} onChange={(e) => setDate(e.target.value)} className="field" />
+      {/* 1. Trajet */}
+      <div className="relative">
+        <Step n={1} title="Votre trajet" />
+        <div className="relative space-y-3">
+          <span className="pointer-events-none absolute bottom-[30px] left-[22px] top-[30px] w-px border-l-2 border-dotted border-gold-400/40" />
+          <div className="relative">
+            <span className="pointer-events-none absolute left-4 top-1/2 z-10 h-3.5 w-3.5 -translate-y-1/2 rounded-full border-2 border-gold-400 bg-ink-950" />
+            <label className="sr-only" htmlFor="pickup">Départ</label>
+            <AddressInput id="pickup" name="pickup" required placeholder="Départ : adresse, gare, aéroport…" value={pickup} onChange={setPickup} className={`${fieldCls} pl-11 pr-12`} />
           </div>
-          <div>
-            <label className="label" htmlFor="time">Heure *</label>
-            <input id="time" name="time" type="time" required value={time} onChange={(e) => setTime(e.target.value)} className="field" />
+          <div className="relative">
+            <span className="pointer-events-none absolute left-4 top-1/2 z-10 h-3.5 w-3.5 -translate-y-1/2 rounded-full bg-gold-400 shadow-[0_0_12px_rgba(216,180,103,0.7)]" />
+            <label className="sr-only" htmlFor="dropoff">Arrivée</label>
+            <AddressInput id="dropoff" name="dropoff" required placeholder="Arrivée : adresse, gare, aéroport…" value={dropoff} onChange={setDropoff} className={`${fieldCls} pl-11 pr-12`} />
           </div>
+          <button type="button" onClick={swap} aria-label="Inverser départ et arrivée" className="absolute right-3 top-1/2 z-10 grid h-9 w-9 -translate-y-1/2 place-items-center rounded-full border border-white/15 bg-ink-900 text-gold-300 transition hover:rotate-180 hover:border-gold-400/60">
+            <Svg d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3" />
+          </button>
         </div>
-        <div className="grid grid-cols-2 gap-3">
-          <div>
-            <label className="label" htmlFor="passengers">Passagers</label>
-            <select id="passengers" name="passengers" className="field" value={passengers} onChange={(e) => setPassengers(Number(e.target.value))}>
-              {[1, 2, 3, 4, 5, 6, 7].map((n) => <option key={n} value={n}>{n}</option>)}
-            </select>
-          </div>
-          <div>
-            <label className="label" htmlFor="luggage">Bagages</label>
-            <select id="luggage" name="luggage" className="field" defaultValue={4}>
-              {Array.from({ length: 11 }, (_, n) => <option key={n} value={n}>{n === 10 ? "10+" : n}</option>)}
-            </select>
-          </div>
+        <div className="mt-3 flex flex-wrap gap-2">
+          {QUICK.map((q) => (
+            <button key={q} type="button" onClick={() => fill(q)} className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-xs font-medium text-ink-300 transition hover:border-gold-400/50 hover:bg-gold-400/10 hover:text-gold-300">
+              {q.replace("Aéroport d'", "").replace("Aéroport ", "")}
+            </button>
+          ))}
         </div>
-        <div>
-          <label className="label" htmlFor="flightNumber">N° de vol / train</label>
-          <input id="flightNumber" name="flightNumber" className="field uppercase" placeholder="Ex. AF1234 / TGV 6201" />
-        </div>
-        <div>
-          <label className="label" htmlFor="name">Nom *</label>
-          <input id="name" name="name" required className="field" autoComplete="name" placeholder={hotel ? "Nom du client" : "Votre nom"} />
-        </div>
-        <div>
-          <label className="label" htmlFor="phone">Téléphone *</label>
-          <input id="phone" name="phone" type="tel" required className="field" autoComplete="tel" placeholder="06 12 34 56 78" />
-        </div>
-        <div>
-          <label className="label" htmlFor="email">E-mail</label>
-          <input id="email" name="email" type="email" className="field" autoComplete="email" placeholder="Pour la confirmation et la facture" />
-        </div>
-      </div>
 
-      <div className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink-300">
-        <label className="flex items-center gap-2"><input type="checkbox" name="nameBoard" className="size-4 accent-gold-400" /> Accueil pancarte nominative</label>
-        <label className="flex items-center gap-2"><input type="checkbox" name="childSeat" className="size-4 accent-gold-400" /> Siège enfant</label>
-        {pmrEnabled && <label className="flex items-center gap-2"><input type="checkbox" name="pmr" className="size-4 accent-gold-400" /> Passager en fauteuil roulant (van TPMR, 1 fauteuil + 5 passagers max)</label>}
-      </div>
-
-      <div className="mt-4">
-        <label className="label" htmlFor="notes">Précisions</label>
-        <textarea id="notes" name="notes" rows={2} className="field" placeholder="Étapes, poussette, bagages volumineux, facture au nom de…" />
+        <div className="mt-4 grid grid-cols-2 gap-3">
+          <div>
+            <label className={labelCls} htmlFor="date">Date *</label>
+            <input id="date" name="date" type="date" required min={today} value={date} onChange={(e) => setDate(e.target.value)} className={fieldCls} />
+          </div>
+          <div>
+            <label className={labelCls} htmlFor="time">Heure *</label>
+            <input id="time" name="time" type="time" required value={time} onChange={(e) => setTime(e.target.value)} className={fieldCls} />
+          </div>
+          <Stepper label="Passagers" name="passengers" value={passengers} set={setPassengers} min={1} max={7} />
+          <Stepper label="Bagages" name="luggage" value={luggage} set={setLuggage} min={0} max={10} suffix="+" />
+        </div>
       </div>
 
       {/* Estimation */}
-      <EstimateBox est={est} loading={loading} />
-      {est?.type === "COMPTEUR" && est.low != null && (
-        <p className="mt-2 text-xs text-ink-400">Course au compteur réglementé : le prix exact est celui du taximètre. Estimation calculée sur l&apos;itinéraire, l&apos;heure et les tarifs officiels.</p>
+      {(est || loading) && (
+        <div className={`relative mt-5 overflow-hidden rounded-2xl bg-gradient-to-br from-gold-400/15 via-gold-400/[0.06] to-transparent p-4 ring-1 ring-gold-400/25 transition-opacity sm:p-5 ${loading ? "opacity-60" : ""}`} aria-live="polite">
+          {!est ? (
+            <div className="flex items-center gap-3 text-sm text-ink-300">
+              <span className="h-5 w-5 animate-spin rounded-full border-2 border-gold-400/20 border-t-gold-400" /> Calcul de l&apos;itinéraire…
+            </div>
+          ) : (
+            <div className="flex flex-wrap items-end justify-between gap-3">
+              <div className="min-w-0">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-gold-400/15 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.1em] text-gold-300">
+                  <span className="h-1.5 w-1.5 rounded-full bg-gold-400" /> {fixed ? "Forfait officiel" : "Estimation au compteur"}
+                </span>
+                <p className="mt-2 text-sm text-ink-300">{fixed ? est.label : est.detail}</p>
+              </div>
+              <p className="font-display text-4xl font-bold leading-none tracking-tight text-white">
+                {fixed && est.amount != null ? eur(est.amount) : `${est.low}–${est.high} €`}
+              </p>
+            </div>
+          )}
+          {est && !fixed && (
+            <p className="mt-3 border-t border-white/[0.08] pt-3 text-xs text-ink-400">Course au compteur réglementé : le prix exact est celui du taximètre. Estimation calculée sur l&apos;itinéraire, l&apos;heure et les tarifs officiels.</p>
+          )}
+        </div>
       )}
 
-      {/* Mode de règlement */}
-      <fieldset className="mt-5">
-        <legend className="label">Mode de règlement</legend>
+      {/* 2. Détails */}
+      <div className="relative mt-8">
+        <Step n={2} title="Détails du voyage" />
+        <label className={labelCls} htmlFor="flightNumber">N° de vol / train</label>
+        <input id="flightNumber" name="flightNumber" className={`${fieldCls} uppercase placeholder:normal-case`} placeholder="Ex. AF1234 / TGV 6201" />
+        <div className="mt-4 flex flex-wrap gap-2">
+          <Toggle name="nameBoard">Accueil pancarte nominative</Toggle>
+          <Toggle name="childSeat">Siège enfant</Toggle>
+          {pmrEnabled && <Toggle name="pmr">Passager en fauteuil roulant</Toggle>}
+        </div>
+        {pmrEnabled && <p className="mt-2 text-xs text-ink-400">Van TPMR : 1 fauteuil roulant + 5 passagers maximum.</p>}
+        <label className={`${labelCls} mt-4`} htmlFor="notes">Précisions</label>
+        <textarea id="notes" name="notes" rows={2} className={`${fieldCls} resize-none`} placeholder="Étapes, poussette, bagages volumineux, facture au nom de…" />
+      </div>
+
+      {/* 3. Coordonnées */}
+      <div className="relative mt-8">
+        <Step n={3} title="Vos coordonnées" />
+        <div className="grid gap-3 sm:grid-cols-2">
+          <div className="sm:col-span-2">
+            <label className={labelCls} htmlFor="name">Nom *</label>
+            <input id="name" name="name" required className={fieldCls} autoComplete="name" placeholder={hotel ? "Nom du client" : "Votre nom"} />
+          </div>
+          <div>
+            <label className={labelCls} htmlFor="phone">Téléphone *</label>
+            <input id="phone" name="phone" type="tel" required className={fieldCls} autoComplete="tel" placeholder="06 12 34 56 78" />
+          </div>
+          <div>
+            <label className={labelCls} htmlFor="email">E-mail</label>
+            <input id="email" name="email" type="email" className={fieldCls} autoComplete="email" placeholder="Pour la confirmation et la facture" />
+          </div>
+        </div>
+      </div>
+
+      {/* 4. Règlement */}
+      <fieldset className="relative mt-8">
+        <legend className="w-full"><Step n={4} title="Mode de règlement" /></legend>
         <div className="grid gap-3 sm:grid-cols-2">
           <PayOption active={payment === "A_BORD"} onClick={() => setPayment("A_BORD")} title="Paiement à bord" desc="CB, sans contact, Apple/Google Pay ou espèces" />
           {onlinePayment && (
@@ -172,19 +268,27 @@ export function BookingForm({ tariffs, pmrEnabled, onlinePayment, hotel = false 
         </div>
       </fieldset>
 
-      <label className="mt-5 flex items-start gap-2 text-xs text-ink-400">
-        <input type="checkbox" required className="mt-0.5 size-4 accent-gold-400" />
+      <label className="relative mt-6 flex cursor-pointer items-start gap-3 text-xs leading-relaxed text-ink-400">
+        <input type="checkbox" required className="mt-0.5 size-4 shrink-0 rounded accent-gold-400" />
         J&apos;accepte que mes données soient utilisées pour traiter ma réservation (voir la politique de confidentialité et les CGV).
       </label>
       {/* anti-spam */}
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />
 
-      {state === "error" && <p className="mt-4 bg-rose-500/10 p-3 text-sm text-rose-300">{error}. Vous pouvez aussi nous appeler au {SITE.phoneDisplay}.</p>}
+      {state === "error" && <p className="relative mt-4 rounded-2xl bg-rose-500/10 p-3 text-sm text-rose-300 ring-1 ring-rose-400/20">{error}. Vous pouvez aussi nous appeler au {SITE.phoneDisplay}.</p>}
 
-      <button type="submit" disabled={state === "sending"} className="btn-primary mt-6 w-full !py-4 text-base">
-        {state === "sending" ? "Envoi…" : hotel ? "Envoyer la réservation prioritaire" : "Envoyer ma demande de réservation"}
+      <button
+        type="submit"
+        disabled={state === "sending"}
+        className="relative mt-6 flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-b from-gold-300 to-gold-500 px-5 py-4 text-sm font-bold uppercase tracking-[0.08em] text-ink-950 shadow-lg shadow-gold-500/25 transition hover:-translate-y-0.5 hover:shadow-gold-500/40 disabled:translate-y-0 disabled:opacity-70"
+      >
+        {state === "sending" ? (
+          <><span className="h-4 w-4 animate-spin rounded-full border-2 border-ink-950/30 border-t-ink-950" /> Envoi…</>
+        ) : (
+          <>{hotel ? "Envoyer la réservation prioritaire" : "Envoyer ma demande"} <Svg d="M5 12h14M13 6l6 6-6 6" /></>
+        )}
       </button>
-      <p className="mt-3 text-center text-xs text-ink-400">
+      <p className="relative mt-3 text-center text-xs text-ink-400">
         Course urgente ? <a href={SITE.phoneHref} className="font-semibold text-gold-400 underline-offset-2 hover:underline">Appelez le {SITE.phoneDisplay}</a>
       </p>
     </form>
@@ -197,15 +301,15 @@ function PayOption({ active, onClick, title, desc }: { active: boolean; onClick:
       type="button"
       onClick={onClick}
       aria-pressed={active}
-      className={`flex items-start gap-3 border p-4 text-left transition ${
-        active ? "border-gold-400/60 bg-gold-400/10" : "border-white/10 bg-white/[0.03] hover:border-white/20"
+      className={`flex items-start gap-3 rounded-2xl border p-4 text-left transition ${
+        active ? "border-gold-400/60 bg-gold-400/10 shadow-[0_0_0_4px_rgba(216,180,103,0.08)]" : "border-white/10 bg-white/[0.03] hover:border-white/20"
       }`}
     >
       <span className={`mt-0.5 grid size-5 shrink-0 place-items-center rounded-full border ${active ? "border-gold-400 bg-gold-400 text-ink-950" : "border-white/30"}`}>
         {active && <IconCheck size={12} strokeWidth={3} />}
       </span>
       <span>
-        <span className="flex items-center gap-2 font-medium text-white"><IconCard size={16} /> {title}</span>
+        <span className="flex items-center gap-2 font-semibold text-white"><IconCard size={16} /> {title}</span>
         <span className="mt-0.5 block text-xs text-ink-400">{desc}</span>
       </span>
     </button>

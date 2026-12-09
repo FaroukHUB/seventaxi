@@ -126,7 +126,7 @@ export default async function Home() {
               </span>
             </a>
           </div>
-          <div className="in-view theme-dark rounded-2xl p-1 shadow-[0_30px_80px_-30px_rgba(0,0,0,.55)]">
+          <div className="in-view">
             <BookingForm tariffs={s.tariffs} pmrEnabled={pmr} onlinePayment={s.features.onlinePaymentEnabled} />
           </div>
         </div>
