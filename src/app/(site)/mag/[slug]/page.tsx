@@ -28,7 +28,7 @@ const anchor = (s: string) =>
 
 function ExtLink({ l }: { l: MagLink }) {
   return (
-    <a href={l.href} target="_blank" rel="noopener" className="font-semibold text-gold-400 underline decoration-gold-500/40 underline-offset-4 hover:decoration-gold-500">
+    <a href={l.href} {...(l.href.startsWith("/") ? {} : { target: "_blank", rel: "noopener" })} className="font-semibold text-gold-400 underline decoration-gold-500/40 underline-offset-4 hover:decoration-gold-500">
       {l.label}
     </a>
   );
