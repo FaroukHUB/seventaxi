@@ -328,6 +328,9 @@ select option {
   56%, 100% { color: #4ee07f; box-shadow: 0 0 26px rgba(60, 207, 110, 0.5), inset 0 0 12px rgba(60, 207, 110, 0.25); border-color: #3ccf6e; text-shadow: 0 0 10px rgba(60, 207, 110, 0.8); }
 }
 
+.ev-sign { animation-delay: calc(var(--t0) + 1.25s); }
+.ev-sign svg { filter: drop-shadow(0 0 3px currentColor); }
+
 /* Titre : les mots arrivent un par un */
 .word {
   display: inline-block;

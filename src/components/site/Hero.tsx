@@ -74,6 +74,17 @@ export function Hero({ pmrEnabled }: { pmrEnabled: boolean }) {
         <div className="max-w-xl">
           <p className="flex flex-wrap items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.1em] text-ink-300">
             <span className="roof-sign rounded-md px-3 py-1.5 text-[13px] font-bold tracking-[0.16em]">Taxi libre</span>
+            <span className="roof-sign ev-sign grid h-[34px] place-items-center rounded-md px-2.5" role="img" aria-label="Véhicule 100 % électrique">
+              <svg viewBox="0 0 44 22" width="48" height="24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                <path d="M3 16v-4.5l3.5-1.2 5-5.3h11l5.5 5.3 3 .7V16" />
+                <path d="M7.5 16h1M15.5 16h7M28.5 16h3.5" />
+                <circle cx="12" cy="16.5" r="2.6" />
+                <circle cx="25" cy="16.5" r="2.6" />
+                <path d="M32 13h3.5" />
+                <rect x="35.5" y="10" width="3.5" height="6" rx="0.8" />
+                <path d="M39 11.6h2.5M39 14.4h2.5" />
+              </svg>
+            </span>
             <span className="reveal" style={{ ["--rd" as string]: "1.2s" }}>Paris · La Défense · aéroports</span>
           </p>
 

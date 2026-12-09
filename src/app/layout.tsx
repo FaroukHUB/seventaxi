@@ -22,11 +22,12 @@ export const metadata: Metadata = {
     "navette aéroport groupe", "taxi familial bagages", "taxi électrique Paris",
     "taxi PMR Paris", "taxi PMR Bezons", "taxi fauteuil roulant Île-de-France", "taxi 24h/24 Val-d'Oise",
   ],
+  twitter: { card: "summary_large_image" },
   openGraph: {
     type: "website",
     locale: "fr_FR",
     siteName: SITE.name,
-    images: [{ url: "/images/van-avant.jpg", width: 1280, height: 960, alt: "Van taxi Seven Taxi Peugeot e-Expert électrique" }],
+    images: [{ url: "/images/van-paris-nuit.jpg", width: 1280, height: 720, alt: "Van taxi Seven Taxi électrique de nuit à Paris" }],
   },
   alternates: { canonical: "/" },
 };

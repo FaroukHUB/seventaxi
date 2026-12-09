@@ -3,7 +3,9 @@
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { db } from "@/lib/db";
-import { checkCredentials, createSession, destroySession, requireAdmin, setAdminPassword } from "@/lib/auth";
+import { adminEmail, checkCredentials, checkResetToken, clearResetToken, createResetToken, createSession, destroySession, requireAdmin, setAdminPassword } from "@/lib/auth";
+import { mailConfigured, sendMail } from "@/lib/mail";
+import { SITE } from "@/lib/site";
 import { findOrCreateCustomer, nextBookingRef, normalizePhone } from "@/lib/bookings";
 import { computeTotals, nextInvoiceNumber, round, type InvoiceLine } from "@/lib/invoices";
 import { getSettings, saveSettings, type Settings } from "@/lib/settings";
@@ -49,6 +51,37 @@ export async function changePassword(_: unknown, fd: FormData) {
   await setAdminPassword(next);
   await createSession(session.email);
   return { ok: true };
+}
+
+let lastResetRequest = 0;
+
+export async function requestPasswordReset(_: unknown, fd: FormData) {
+  const email = (str(fd, "email") || "").toLowerCase();
+  const done = { ok: "Si cette adresse est celle de l'espace gestion, un e-mail vient d'être envoyé. Le lien est valable 1 heure." };
+  if (!mailConfigured()) return { error: "L'envoi d'e-mails n'est pas encore configuré sur le site." };
+  if (!email || email !== adminEmail()) return done;
+  if (Date.now() - lastResetRequest < 2 * 60_000) return done;
+  lastResetRequest = Date.now();
+  const token = await createResetToken();
+  const link = `${SITE.url}/admin/reinitialiser?token=${token}`;
+  const sent = await sendMail(
+    adminEmail(),
+    "Seven Taxi – Réinitialisation du mot de passe",
+    `Bonjour,\n\nPour choisir un nouveau mot de passe pour l'espace gestion Seven Taxi, ouvrez ce lien (valable 1 heure) :\n\n${link}\n\nSi vous n'êtes pas à l'origine de cette demande, ignorez cet e-mail : votre mot de passe actuel reste valable.`,
+  );
+  if (!sent) return { error: "L'e-mail n'a pas pu être envoyé. Réessayez dans quelques minutes." };
+  return done;
+}
+
+export async function resetPassword(_: unknown, fd: FormData) {
+  const raw = (k: string) => { const v = fd.get(k); return typeof v === "string" ? v : ""; };
+  const token = raw("token"), next = raw("next"), confirm = raw("confirm");
+  if (!(await checkResetToken(token))) return { error: "Ce lien n'est plus valable. Faites une nouvelle demande." };
+  if (next.length < 10) return { error: "Le nouveau mot de passe doit faire au moins 10 caractères." };
+  if (next !== confirm) return { error: "Les deux mots de passe ne sont pas identiques." };
+  await setAdminPassword(next);
+  await clearResetToken();
+  redirect("/admin/login?reinitialise=1");
 }
 
 export async function logout() {

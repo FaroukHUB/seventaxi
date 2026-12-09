@@ -3,7 +3,7 @@ import { SignJWT, jwtVerify } from "jose";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import bcrypt from "bcryptjs";
-import { createHash } from "node:crypto";
+import { createHash, randomBytes, timingSafeEqual } from "node:crypto";
 import { db } from "./db";
 
 const COOKIE = "st_session";
@@ -31,6 +31,36 @@ async function passwordVersion() {
 export async function setAdminPassword(password: string) {
   const hash = await bcrypt.hash(password, 12);
   await db.setting.upsert({ where: { key: PWD_KEY }, update: { value: hash }, create: { key: PWD_KEY, value: hash } });
+}
+
+const RESET_KEY = "admin_password_reset";
+const sha = (v: string) => createHash("sha256").update(v).digest("hex");
+
+export const adminEmail = () => (process.env.ADMIN_EMAIL || "").trim().toLowerCase();
+
+/** Crée un lien de réinitialisation valable 1 heure (un seul actif à la fois). */
+export async function createResetToken() {
+  const token = randomBytes(32).toString("hex");
+  const value = JSON.stringify({ h: sha(token), exp: Date.now() + 60 * 60_000 });
+  await db.setting.upsert({ where: { key: RESET_KEY }, update: { value }, create: { key: RESET_KEY, value } });
+  return token;
+}
+
+export async function checkResetToken(token: string) {
+  if (!/^[a-f0-9]{64}$/.test(token)) return false;
+  const row = await db.setting.findUnique({ where: { key: RESET_KEY } });
+  if (!row) return false;
+  try {
+    const { h, exp } = JSON.parse(row.value) as { h: string; exp: number };
+    if (Date.now() > exp) return false;
+    return timingSafeEqual(Buffer.from(h), Buffer.from(sha(token)));
+  } catch {
+    return false;
+  }
+}
+
+export async function clearResetToken() {
+  await db.setting.deleteMany({ where: { key: RESET_KEY } });
 }
 
 export async function checkCredentials(email: string, password: string) {
